@@ -1,6 +1,6 @@
 # Decisions
 
-**Working defaults** let work go on. They hold until the owner changes them. Reasons, sources and numbers are in [research](research/). **Owner questions** have a `needs-owner` issue each.
+**Working defaults** let work go on. They hold until the owner changes them. Reasons, sources and numbers are in [research](research/). What only the owner can do has a `needs-owner` issue.
 
 ## Working defaults
 
@@ -70,21 +70,33 @@
 | D35 | No open-source licence for now | |
 | D36 | The desert region is called **the Bonelight**, not the Dollars Desert | "Dollars" is tied to a film series |
 
-## Owner questions
-1. Monthly cost ceiling, and what happens when it is reached
-2. Is this repository to stay public, given the story spoilers in it?
-3. Money and choice of composer
-4. Company, public street address, lawyer, trademark search and insurance
-5. Minimum age of 16 and US first
-6. Which region the servers are in
-7. The final name and web address
-8. Test phones: an iPhone 12 or 13 and a three-year-old mid-range Android
-9. Who reviews newspapers and urgent reports, and when
-10. (Settled: we write everything ourselves, D38)
-11. How fast an unvisited town fades
-12. Standoffs without stakes, and what may be lost in the Territory
-13. Saying publicly that AI helped make the game
-14. Whether progress is wiped between tests
-15. How long a day in the game lasts, and the white token (D37)
-16. Whether to rename Mudwater. It is close to other western towns in name
-17. A second Cloudflare account for staging and load tests
+### Defaults chosen while planning
+Issues are written against these. Say so if you want one changed, and the issues change with it.
+
+| # | Decision |
+|---|---|
+| D39 | One character per account. Guests get a generated name and type their own once they add an email or passkey. A free rename every 30 days |
+| D40 | A game day lasts 2 real hours: 80 minutes light, 40 dark |
+| D41 | A town takes about 12 weeks without visits to reach its lowest stage. Keepers always stay, and any town can be rebuilt |
+| D42 | Rebuilt towns keep their names. Players choose the building and its colours on empty lots, and are named on a board |
+| D43 | Beaten enemies give up or run. No animal is killed. A beaten player outside the Territory loses only time |
+| D44 | In the Territory a robber takes half a grave, a hold-up costs 25% of carried goods, graves last 15 minutes, newcomers are protected for 30 minutes, and jail is 10 minutes at most |
+| D45 | A captured outlaw's fine comes from carried money, then banked money: at most 200 coins or 10%, never goods |
+| D46 | About 100 hours to master a skill, with no limit on how many. No Gambling skill for under-18s |
+| D47 | Agents may change an economy number by 10% a week and a source of money by 25% a month, never the market fee. More needs the owner |
+| D48 | Quests: at most 8 cards before the player acts. One agent drafts, another edits, and the owner reads what they like |
+| D49 | Wordless voices are allowed, recorded by real people with signed rights. No words, no AI voices |
+| D50 | Sound effects come from licensed free libraries, made up by agents. A designer is asked for only if testers find them weak |
+| D51 | Ledger files are kept 13 months, character snapshots 35 days |
+| D52 | Progress is wiped after the private test and the closed test, never from open beta on. 14 days' notice. Names and a keepsake stay |
+| D53 | Abuse: a warning, then 1, 7 and 30 days, then closing. Appeals are answered in 7 days, reports in 24 hours. Free chat closes when nobody is on duty |
+| D54 | The newspaper prints automatic articles only until someone is named to read what players write |
+| D55 | Servers in eastern North America. Confirmed once before production, because it can't be changed later |
+| D56 | A ceiling of $200 a month, with a waiting line when it is reached, until the owner sets the figure |
+| D57 | Published story stays public. New unreleased story goes in the private repository |
+| D58 | The credits say plainly what AI did and what people did. No paid age rating for the web version |
+| D59 | No community place of our own at first, only a contact address and a news page |
+| D60 | The outlaw camp No Name is not in version 1 |
+
+## What only the owner can do
+31 issues labelled [`needs-owner`](https://github.com/chz160/the-far-line/issues?q=is%3Aissue+is%3Aopen+label%3Aneeds-owner): money, accounts, legal papers, public steps and taste. Each says how long it takes, what the options are, what is recommended, and what happens without an answer. The first ones are the accounts and test phones, because the standoff can't be tested without them.
