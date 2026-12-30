@@ -170,4 +170,4 @@ Say before each step whether progress will be wiped.
 - How UK, EU and US rules apply to this game. That needs a lawyer.
 - The full text of Synty's and other paid licences. I saw extracts only.
 
-Checked: 2026-12-30, 72 claims checked, 24 corrected
+Checked: 2026-12-30, 72 claims checked, 24 corrected. Questions left open were then researched again from opened pages the same day.

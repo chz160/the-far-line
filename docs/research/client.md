@@ -17,7 +17,7 @@ Researched 30 December 2026. Web pages could be searched but mostly not opened, 
 11. **Vite 8, TypeScript 7, Oxlint, and plain HTML and CSS for the interface over the canvas.** Do not plan on ESLint's type-aware rules: `typescript-eslint` does not accept TypeScript 7. HTML gives real text input, selection and accessibility. *High.*
 12. **Only a real phone can pass a performance check.** *High.*
 13. **Support iOS 16.4+ and Chrome 111+, and show a plain message on anything older.** This is Vite 8's default build target and covers about 97% of tracked iOS Safari use. *Medium-high.*
-14. **Prompt a guest to save their character before they install to an iPhone Home Screen.** The installed app does not share Safari's sign-in, so an unsaved guest would appear to lose everything. *High.*
+14. **Prompt a guest to save their character before they install to an iPhone Home Screen.** Its storage is separate from Safari. Safari 17.2 and later copies cookies when the icon is made, so our sign-in may well carry over, but nobody has tested our kind of cookie and iOS 16 has no copy. *High on saving first.*
 
 ## Budgets
 
@@ -80,7 +80,8 @@ Download, compressed:
 
 ### Memory
 - We found no published iOS page limit. An Apple engineer's forum answer says it is not a set number and depends on device memory and load. Pages with heavy WebGL use [are killed and reloaded](https://bugs.webkit.org/show_bug.cgi?id=300782).
-- Lost graphics contexts after backgrounding were [reported on iOS 17](https://bugs.webkit.org/show_bug.cgi?id=261331). A separate iOS 18 bug lost the context [while uploading data](https://bugs.webkit.org/show_bug.cgi?id=289601), and no new one could be made until the browser was killed. It was merged into [a bug marked fixed](https://bugs.webkit.org/show_bug.cgi?id=286297). So a page reload may not always recover; tell the player to restart the browser if it fails twice.
+- Losing the graphics context after backgrounding was [fixed in iOS 17.1](https://bugs.webkit.org/show_bug.cgi?id=261313), and no open iOS 26 or 27 report of it was found. A separate [shader bug](https://bugs.webkit.org/show_bug.cgi?id=289601) was fixed in 18.5. Pages with many textures can still be [killed for memory](https://bugs.webkit.org/show_bug.cgi?id=300782), so handle a lost context and a full reload, and tell the player to restart the browser if it fails twice.
+- Clearing a drawing target that nothing has drawn into (`invalidateFramebuffer`) [cost 4.1 ms a frame on Safari 27.0](https://bugs.webkit.org/show_bug.cgi?id=328158). It is fixed in the source, but the release is not known. Look for it when profiling.
 
 ### Heat and frame rate
 - A 2020 paper says a phone can shed [about 3.5 W for long, while its chip can draw over 7 W](https://eprints.soton.ac.uk/439709/1/tus_accepted_paper.pdf). An older test on a 2015 phone saw games lose [up to about a third of their frame rate](https://arxiv.org/pdf/1904.09814) when throttled.
@@ -104,15 +105,15 @@ Support from [MDN data](https://github.com/mdn/browser-compat-data):
 
 - The iPhone fullscreen request is unresolved: a March 2026 repeat was [merged into it](https://bugs.webkit.org/show_bug.cgi?id=310661), and a commenter found nothing in the Safari 27 beta notes.
 - Since iOS 26, a site added to the Home Screen [opens as a web app by default](https://webkit.org/?p=17333). This is the only way to remove Safari's bars.
-- Safari can delete script-written storage after [seven days of browser use without a visit](https://groups.google.com/g/tiddlywiki/c/-SX3TiRPVaY/m/Bd39oeP7AgAJ). Cookies set by our own server [are not capped](https://bugs.webkit.org/show_bug.cgi?id=237350), unless the name is [aliased to a third party](https://bugs.webkit.org/show_bug.cgi?id=237474). Sign-in should use an HttpOnly cookie from the game's own domain.
-- Home Screen apps [do not share storage with Safari](https://bugs.webkit.org/show_bug.cgi?id=181849) (2018 report; test on current iOS). Expect the player to sign in again, and expect an unsaved guest to start from nothing.
+- Safari deletes script-written storage after [seven days without use of the site](https://webkit.org/tracking-prevention/). Home Screen apps are exempt. Cookies set by our own server [are not capped](https://bugs.webkit.org/show_bug.cgi?id=237350), unless the name is [aliased to a third party](https://bugs.webkit.org/show_bug.cgi?id=237474). Sign-in should use an HttpOnly cookie from the game's own domain.
+- Home Screen apps keep their data [apart from Safari's](https://webkit.org/tracking-prevention/), but Safari 17.2 began [copying cookies when the icon is made](https://developer.apple.com/documentation/safari-release-notes/safari-17_2-release-notes). Assume other storage is not copied. After a copy, Safari and the app hold the same sign-in, and sites that treat a reused token as theft [sign the player out of both](https://bugs.webkit.org/show_bug.cgi?id=325412). Ours must accept two holders.
 
 ### Portrait or landscape
 - Old School RuneScape's team said in 2022 that its landscape panels meant portrait [would need extensive redesign](https://oldschool.runescape.wiki/w/Update:Updated_Proposed_Mobile_UI_Changes). Starting from the narrow shape avoids that trap.
 - **(proposal)** In portrait, put chat and actions in the bottom 40%, within one thumb's reach. Show the standoff as a letterboxed strip with controls below, and suggest rotating without requiring it.
 
 ### Connection and background
-- iOS usually [suspends apps soon after they leave the screen](https://developer.apple.com/forums/thread/716118), and Safari's [sockets close with them](https://developer.apple.com/forums/thread/696310). One Safari 26.3 report found new sockets on return could [hang with no events](https://bugs.webkit.org/show_bug.cgi?id=308073) until the page reloaded. It used an unencrypted local server, and other browsers on the same phone were fine, so it may not affect us. Plan for it anyway.
+- iOS usually [suspends apps soon after they leave the screen](https://developer.apple.com/forums/thread/716118), and Safari's [sockets close with them](https://developer.apple.com/forums/thread/696310). One Safari 26.3 report found new sockets on return could [hang with no events](https://bugs.webkit.org/show_bug.cgi?id=308073) until the page reloaded. It used an unencrypted local server, so it probably does not affect us. Separately, one company saw iCloud Private Relay [cut long-lived sockets](https://bugs.webkit.org/show_bug.cgi?id=328953) for some players on iOS 17 to 27, rarely where the relay left through Cloudflare. So: a time limit on connecting, retries, our own heartbeat and a full refresh on return.
 - Chrome on Android freezes hidden pages [after one minute since version 139; it was five](https://developer.chrome.com/release-notes/139). Android 15 also [blocks background network use after a minute](https://groups.google.com/a/chromium.org/g/blink-dev/c/NXZ_aTNzR2w).
 - Cloudflare says to [reconnect with backoff and jitter and restore state](https://developers.cloudflare.com/durable-objects/best-practices/websockets/). Code updates are deferred for [up to 300 seconds](https://developers.cloudflare.com/durable-objects/best-practices/architecture-guidance/) waiting for an object to sleep. A zone that ticks constantly will not sleep, so expect a deploy to drop its players. The wait can be set [from 0 to 24 hours](https://developers.cloudflare.com/durable-objects/deployments/durable-objects-code-updates/), but it is best effort. Old zones can therefore meet new clients: put a protocol version in the first message.
 - `setWebSocketAutoResponse` can [answer heartbeats without waking the object](https://developers.cloudflare.com/durable-objects/api/state/).
@@ -127,7 +128,7 @@ Support from [MDN data](https://github.com/mdn/browser-compat-data):
 
 ### Keyboard and chat
 - `interactive-widget`, which controls resizing for the keyboard, works in Chrome for Android 108+ but only reached iOS in Safari 27.3 on 14 December 2026 ([MDN data](https://github.com/mdn/browser-compat-data)). The VirtualKeyboard API is not in Safari.
-- Older iPhones need `visualViewport`. On iOS 26 its offset [sometimes stays wrong after the keyboard closes](https://developer.apple.com/forums/thread/800125). One tester said the 26.1 beta fixed it.
+- Older iPhones need `visualViewport`. On iOS 26 its offset [sometimes stays wrong after the keyboard closes](https://developer.apple.com/forums/thread/800125). 26.1 fixed only part of it. Reports go on for [tabs](https://bugs.webkit.org/show_bug.cgi?id=297779) and for Home Screen apps [on 27.2](https://bugs.webkit.org/show_bug.cgi?id=329518) and [27.3](https://bugs.webkit.org/show_bug.cgi?id=336381), so reset the layout ourselves when the keyboard closes.
 
 ### Build and hosting
 - Current versions: [Vite 8.4.6](https://www.npmjs.com/package/vite), needing Node 20.19+ or 22.12+; [TypeScript 7.1.2](https://www.npmjs.com/package/typescript).
@@ -176,14 +177,14 @@ Support from [MDN data](https://github.com/mdn/browser-compat-data):
 
 - Real frame rates for this design on any phone. The budgets are starting points until the benchmark runs.
 - WebGPU against WebGL speed on iPhones.
-- Two crowd-animation sources (GPU Gems and the forum thread on bone cost) and the exact seven-day storage wording were not reopened in this check.
-- Current iOS memory limits in MB.
+- Two crowd-animation sources (GPU Gems and the forum thread on bone cost) were not reopened in this check.
+- An official iOS memory limit. A WebKit engineer said [1.5 GB for most iPhones](https://bugs.webkit.org/show_bug.cgi?id=268816) in March 2024.
 - The forum page behind "not a set number": seen only as a search extract, without its address.
 - Whether antialiasing is affordable at our resolution.
 - Whether Chrome on Android really runs our game at 90 or 120 Hz; the evidence is bug comments.
 - How sign-in behaves inside chat and social apps' built-in browsers.
-- Whether current iOS still keeps Home Screen and Safari storage apart.
-- Whether iOS 27 still has the socket hang, lost-context or keyboard-offset bugs.
+- Whether our own sign-in cookie reaches the Home Screen app. Test on a real iPhone.
+- How reconnecting and the keyboard behave on real phones with iOS 26 and 27. The bug reports are open, which is not proof that the fault still happens.
 - Whether Workers static assets compress `.glb` files; the documented list suggests not. Check with one deployed file.
 
-Checked: 2026-12-30, 65 claims checked, 17 corrected
+Checked: 2026-12-30, 65 claims checked, 17 corrected. Questions left open were then researched again from opened pages the same day.

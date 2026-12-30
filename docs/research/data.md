@@ -108,9 +108,9 @@ In November 2021 *New World* [disabled every form of player wealth transfer](htt
 **Guests and sessions**
 
 - Safari deletes [script-written storage after seven days of browser use](https://webkit.org/blog/10218/full-third-party-cookie-blocking-and-more/) without interaction on the site. Server-set first-party cookies are [not capped that way](https://bugs.webkit.org/show_bug.cgi?id=237350). The exception is a [server hidden behind another company's address](https://webkit.org/blog/11338/cname-cloaking-and-web-privacy/), which is also capped at seven days. Serve the game and sign-in from the same host. Keep the guest key in a server cookie, never in localStorage.
-- A Home Screen app on iPhone has [storage separate from Safari](https://dzone.com/articles/pwa-on-ios-part-7), so a guest who installs it looks like a new player. The same probably happens when leaving an in-app browser. A one-time transfer code fixes both.
+- A Home Screen app on iPhone has [storage separate from Safari](https://webkit.org/tracking-prevention/). Since Safari 17.2 [cookies are copied when the icon is made](https://developer.apple.com/documentation/safari-release-notes/safari-17_2-release-notes), so a guest may carry over, but this is untested for us and does not cover iOS 16. An in-app browser probably shares nothing. A one-time transfer code covers all of these. Because two places can then hold one cookie, never treat a second holder as theft: sites that did [signed people out of both](https://bugs.webkit.org/show_bug.cgi?id=325412).
 - Browsers send cookies when opening a WebSocket from any site. [Check the Origin header](https://cheatsheetseries.owasp.org/cheatsheets/WebSocket_Security_Cheat_Sheet) and set `SameSite`, or another site could play as the visitor.
-- `__Host-` cookies must be [Secure, have path `/` and no Domain](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie). Chrome caps cookies at [400 days](https://developer.chrome.com/blog/cookie-max-age-expires); renew them on visits.
+- `__Host-` cookies must be [Secure, have path `/` and no Domain](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie). Chrome caps cookies at [400 days](https://developer.chrome.com/blog/cookie-max-age-expires); Firefox has done [the same since version 132](https://bugzilla.mozilla.org/show_bug.cgi?id=1913161). Renew them on visits.
 
 **Passkeys**
 
@@ -189,11 +189,11 @@ Limits here are *design* starting values.
 - Real Bank speed and row cost. Rows and bytes per operation are guesses.
 - Whether an object restore can undo `deleteAll()`. Test it in staging.
 - Current Safari and in-app browser behaviour. The WebKit sources date from 2020 to 2022; passkey reports are mostly from vendors.
-- Whether Safari and Firefox also cap cookies at 400 days, and how iOS 26 treats Home Screen cookies. Test on real phones.
+- Whether Safari also caps cookies at 400 days, and whether our cookie is copied to the Home Screen app. Test on real phones.
 - SimpleWebAuthn 14 running in Workers. Not tested.
 - That EU data exports must be "machine-readable" (GDPR Article 20). This is from memory; the search did not return the text. JSON would meet it.
 - How much trimming adds to a real bill. It depends on the final tables.
 - How children's privacy law applies to chat and guest cookies. This needs legal advice.
 - The *New World* points rest on press reports; no official technical account was found.
 
-Checked: 2026-12-30, 59 claims checked, 11 corrected
+Checked: 2026-12-30, 59 claims checked, 11 corrected. Questions left open were then researched again from opened pages the same day.

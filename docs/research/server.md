@@ -215,4 +215,4 @@ There may be a later way out: on 3 December 2026 Cloudflare announced experiment
 - An official Colyseus players-per-process figure. It says to load-test.
 - Non-Cloudflare pages other than the price pages were seen only as search extracts.
 
-Checked: 2026-12-30, 62 claims checked, 16 corrected
+Checked: 2026-12-30, 62 claims checked, 16 corrected. Questions left open were then researched again from opened pages the same day.

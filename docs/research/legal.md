@@ -203,4 +203,4 @@ Two duties have no size test that we found:
 - Rules in Canada, Asia and elsewhere.
 - Not re-checked in the second pass: insurance, company form, US ratings, the poker game's PEGI change, the FAR series, the UK toolkit links and the points still marked **[M]**.
 
-Checked: 2026-12-30, 40 claims checked, 17 corrected
+Checked: 2026-12-30, 40 claims checked, 17 corrected. Questions left open were then researched again from opened pages the same day.

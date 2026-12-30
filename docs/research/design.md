@@ -157,4 +157,4 @@ Rows may not add to 100% because of rounding. What this shows:
 - Not rechecked: Koster's remark on a single reputation scale, the Death Stranding article, and the 27-student test above.
 - Whether staked standoffs are simulated gambling in any country.
 
-Checked: 2026-12-30, 52 claims checked, 9 corrected
+Checked: 2026-12-30, 52 claims checked, 9 corrected. Questions left open were then researched again from opened pages the same day.

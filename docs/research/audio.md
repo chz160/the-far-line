@@ -25,24 +25,24 @@ Checked 30 December 2026. Most pages could not be opened, so linked facts come f
 
 ### Sound delay
 
-- `outputLatency` estimates the delay from the hardware, [including Bluetooth earbuds](https://web.dev/articles/audio-output-latency). iPhone Safari has it [from 18.4](https://caniuse.com/mdn-api_audiocontext_outputlatency). It [fluctuates](https://developer.mozilla.org/docs/Web/API/AudioContext/outputLatency), so smooth it. On older iPhones, fall back to the player's own delay setting.
-- Bluetooth delay is large. RTINGS measured true wireless earbuds on the SBC codec at an average of [259.8 ms](https://www.rtings.com/headphones/learn/research/latency). That is five products, about three years ago. iPhones normally use a different codec, AAC, which it did not measure.
+- `outputLatency` estimates the delay from the hardware, [including Bluetooth earbuds](https://web.dev/articles/audio-output-latency). iPhone Safari has it [from 18.4](https://caniuse.com/mdn-api_audiocontext_outputlatency). On iPhone it is [the system's own estimate](https://github.com/WebKit/WebKit/blob/main/Source/WebCore/platform/audio/ios/AudioSessionIOS.mm), which may be low: one developer saw [about 160 ms reported against 215 to 220 ms measured](https://developer.apple.com/forums/thread/679274) with AirPods 2 (a native app, seen as an extract). Always offer the player's own slider. On older iPhones, fall back to the player's own delay setting.
+- Bluetooth delay is large. RTINGS measured true wireless earbuds on the SBC codec at an average of [259.8 ms](https://www.rtings.com/headphones/learn/research/latency). That is five products, about three years ago. iPhones normally use a different codec, AAC, which it did not measure. A 2019 test from tap to sound, touch delay included, gave [274 ms for the first AirPods, 178 for the second and 144 for AirPods Pro](https://www.macrumors.com/2019/12/23/airpods-pro-bluetooth-latency/).
 - People notice sound about [45 ms early or 125 ms late](https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf) against the picture. This is a 1998 television standard; most people accept up to about 90 ms early or 185 ms late.
 
 ### Unlocking sound and the silent switch
 
 - Chrome suspends audio until the page calls [`resume()` after a user action](https://developer.chrome.com/blog/web-audio-autoplay). On iOS, use [`touchend`](https://bugs.webkit.org/show_bug.cgi?id=149367), not `touchstart`, which has [worked unevenly](https://developer.apple.com/forums/thread/23499).
 - iPhone audio can become ["interrupted"](https://bugs.webkit.org/show_bug.cgi?id=273511). One reported fix is to [suspend and resume when the page is visible again](https://bugs.webkit.org/show_bug.cgi?id=276016), but [resume can hang](https://bugs.webkit.org/show_bug.cgi?id=281566). Then retry on the next tap, and finally rebuild the audio.
-- Web Audio on iOS is "ambient": it [mixes with other apps but obeys the mute switch](https://bugs.webkit.org/show_bug.cgi?id=237322). Setting `navigator.audioSession.type = "playback"` ignores the switch, and may stop the player's own music. Only [Safari 16.4 and later](https://caniuse.com/mdn-api_audiosession_type) has it.
+- Web Audio on iOS is "ambient": it [mixes with other apps but obeys the mute switch](https://bugs.webkit.org/show_bug.cgi?id=237322). Setting `navigator.audioSession.type = "playback"` ignores the switch, and may stop the player's own music. Only [Safari 16.4 and later](https://caniuse.com/mdn-api_audiosession_type) has it. The [background bug](https://bugs.webkit.org/show_bug.cgi?id=261554) was fixed in March 2024, so we treat it as reliable from iOS 18. Sound can still come back [marked as running but silent](https://bugs.webkit.org/show_bug.cgi?id=276687): check that the clock moves, and try again on the next tap. On iOS 27 the browser's own speech feature [silences Web Audio until a reload](https://bugs.webkit.org/show_bug.cgi?id=325274), so never use it.
 - HTML `<audio>` elements [ignore the switch](https://bugs.webkit.org/show_bug.cgi?id=252746). Play everything through Web Audio, or half the game will stay audible on a silenced phone.
 - iPhone Safari has [no web vibration](https://caniuse.com/vibration), so vibration can only be an extra on Android.
 
 ### Formats
 
 - Opus in WebM was reported as [consistent across iOS and macOS from Safari 17.4](https://bugs.webkit.org/show_bug.cgi?id=238546). Another report says loading it [from a blob address still failed in 17.4](https://bugs.webkit.org/show_bug.cgi?id=245428). Fetch the file and decode the bytes, and test by decoding.
-- Avoid Ogg. Sources conflict on when Safari added it, and one tester found it [still incomplete in 18.4](https://frequal.com/java/OggOpusStillNotWorkingInSafari18_4.html).
+- Avoid Ogg. Safari has read it [since 18.4](https://developer.apple.com/documentation/safari-release-notes/safari-18_4-release-notes), but a report on 27.2 found it [cutting up to 44 ms from the start](https://bugs.webkit.org/show_bug.cgi?id=328809) of nearly every Ogg Vorbis file.
 - Avoid multichannel Opus: an October 2026 WebKit report says a Safari 27.0 preview [refused all 16 test streams](https://bugs.webkit.org/show_bug.cgi?id=327697) in one decoding route. The same report says even stereo Opus in fragmented MP4 failed on iOS 18. Use one mono WebM file per layer.
-- AAC adds silence at the start, [2,112 samples by Apple's old assumption](https://developer.apple.com/documentation/quicktime-file-format/appendix_g_audio_priming_handling_encoder_delay_in_aac.md) (44 ms at 48 kHz), and [other encoders differ](https://github.com/uupaa/AAC.js/wiki/EncoderDelay). Browsers have had [trimming](https://bugs.webkit.org/show_bug.cgi?id=328491) and [looping](https://bugzilla.mozilla.org/show_bug.cgi?id=1669166) bugs. Never rely on a compressed file looping cleanly: overlap two copies, each with its own tail.
+- AAC adds silence at the start, [2,112 samples by Apple's old assumption](https://developer.apple.com/documentation/quicktime-file-format/appendix_g_audio_priming_handling_encoder_delay_in_aac.md) (44 ms at 48 kHz), and [other encoders differ](https://github.com/uupaa/AAC.js/wiki/EncoderDelay). Browsers don't agree on [trimming it](https://bugs.webkit.org/show_bug.cgi?id=337281) (one reporter, Safari 27.2 on a Mac), so use plain MP4 files, not fragmented ones, with an edit list and a short known silence at the start, and check the offset with a test click when the game loads. They have also had [looping](https://bugzilla.mozilla.org/show_bug.cgi?id=1669166) bugs. Never rely on a compressed file looping cleanly: overlap two copies, each with its own tail.
 - Files can sit with the game. Cloudflare static files may be [25 MiB each](https://developers.cloudflare.com/workers/platform/limits/), and requests for them are [free and unlimited](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), unless [Workers Caching](https://developers.cloudflare.com/workers/platform/pricing/) is turned on, when each is billed.
 - Two Cloudflare defaults to handle. Browsers are told to [re-check every file each time](https://developers.cloudflare.com/workers/static-assets/headers/), so give audio files hashed names and a long cache rule. Static files also [do not support partial downloads](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/), which streaming through an `<audio>` element may need. Fetching whole short files avoids that.
 
@@ -216,12 +216,12 @@ The contract needs:
 ## Not confirmed
 
 - Links not re-checked in the second pass: the 0.1–0.15 s lookahead, Chrome's autoplay rule, the Federal Register registration rule, Karplus-Strong, AudioWorklet and the layering talk. We found nothing against them.
-- How accurate `outputLatency` is with Bluetooth on current phones, and any AirPods figure.
+- How accurate `outputLatency` is with Bluetooth in iPhone Safari or on Android. No measurement was found.
 - A safe decoded-audio limit on low-memory phones, or an official iOS page limit. The 840 MB and 1.5 GB figures are from WebKit bug reports.
 - A current AAC support table. We expect wide support, but each target browser needs testing.
-- The iOS version where the "playback" setting became reliable. It exists from 16.4, but bugs with sound in the background were reported up to 17.5.
+- That the "playback" setting is reliable from iOS 18. This is our reading of the bug reports.
 - Whether the older WebKit bugs cited here are fixed. We saw extracts, not current status.
-- When Safari first supported Ogg fully, and whether sound from AAC files is trimmed the same way in every browser.
+- Whether sound from AAC files is trimmed the same way in every browser. Probably not.
 - The 2025 survey rates at source. We saw them quoted by others only.
 - Suno's reported wording changes in December 2025, and the detail of the second lawsuit. Sources are secondary.
 - Delay added by current phones between a touch and the server hearing of it.
@@ -231,4 +231,4 @@ The contract needs:
 - Whether music in a browser game counts as public performance, any royalty society fees, and prices for whistlers.
 - Whether a two-bar motif is long enough to be protected on its own.
 
-Checked: 2026-12-30, 63 claims checked, 22 corrected
+Checked: 2026-12-30, 63 claims checked, 22 corrected. Questions left open were then researched again from opened pages the same day.
