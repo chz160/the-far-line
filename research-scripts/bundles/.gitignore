@@ -1,0 +1,4 @@
+node_modules/
+o_*/
+e_*.mjs
+v.mjs

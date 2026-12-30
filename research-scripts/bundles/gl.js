@@ -1,0 +1,2 @@
+import * as T from 'three';import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js';
+const r=new T.WebGLRenderer();r.shadowMap.enabled=true;r.shadowMap.type=T.BasicShadowMap;const s=new T.Scene(),c=new T.PerspectiveCamera();const l=new T.DirectionalLight();l.castShadow=true;s.add(l,new T.HemisphereLight(),new T.InstancedMesh(new T.BoxGeometry(),new T.MeshLambertMaterial({vertexColors:true}),5),new T.SkinnedMesh());s.fog=new T.Fog(0);new T.AnimationMixer(s);new GLTFLoader().load('a',g=>s.add(g.scene));r.setAnimationLoop(()=>r.render(s,c));

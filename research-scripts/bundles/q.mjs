@@ -1,0 +1,6 @@
+import fs from 'fs';const b=JSON.parse(fs.readFileSync('node_modules/@mdn/browser-compat-data/data.json'));
+console.log(b.__meta, b.browsers.safari_ios.releases['27.3'],b.browsers.safari_ios.releases['18.4'],b.browsers.safari_ios.releases['26.5']);
+const g=p=>p.split('/').reduce((o,k)=>o?.[k],b);
+for(const p of ['api/GPU','api/WebGL2RenderingContext','api/WEBGL_multi_draw','api/EXT_disjoint_timer_query_webgl2','api/EXT_disjoint_timer_query','api/PressureObserver','api/Element/requestFullscreen','api/ScreenOrientation/lock','manifests/webapp/orientation','manifests/webapp/display','manifests/webapp/display/fullscreen','api/BeforeInstallPromptEvent','api/WakeLock','api/Navigator/vibrate','api/VirtualKeyboard','api/WebTransport','html/elements/meta/name/viewport/interactive-widget','html/elements/meta/name/viewport','api/WEBGL_lose_context','api/Navigator/deviceMemory','api/Document/freeze_event','css/properties/user-select','css/types/length/viewport_percentage_units_dynamic']){
+ const s=g(p)?.__compat?.support; if(!s){console.log(p,'NONE',Object.keys(g(p)||{}).slice(0,40));continue}
+ console.log('\n'+p);for(const k of['safari_ios','chrome_android','firefox_android','samsunginternet_android'])console.log(' ',k,JSON.stringify(s[k]).slice(0,700))}

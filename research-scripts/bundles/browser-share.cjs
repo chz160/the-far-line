@@ -1,0 +1,1 @@
+const {feature,features,agents}=require('caniuse-lite');for(const f of['webgl2','webgpu']){const s=feature(features[f]).stats;for(const b of['ios_saf','and_chr','samsung','and_ff','android','and_uc'])if(s[b])console.log(f,b,Object.entries(s[b]).slice(-3),Object.values(agents[b].usage_global).reduce((a,x)=>a+x,0))}
