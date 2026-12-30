@@ -94,7 +94,8 @@ The story has all three: every named outlaw can be killed or spared, and at leas
 
 A tick is 600 ms (D3). Buttons: cover, next target, heal, leave. **Nerve** only makes computer characters run or beg.
 
-- **Stretch the wait.** A shot that can kill is announced three ticks (1.8 seconds) ahead, never under two. At 300 ms round trip plus 50 to 200 ms of phone delay, that leaves about 1.3 to 1.45 seconds to choose **[calc]**.
+- **Stretch the wait.** A shot that can kill is announced three ticks (1.8 seconds) ahead, never under two. At 300 ms round trip plus 50 to 200 ms of phone delay, that leaves about 1.3 to 1.45 seconds to choose **[calc]**. A shot already on its way, or landing in the same tick as the hit that took the last grit, was not announced, so it neither wounds nor kills.
+- **Fists put people on the floor** for 10 seconds, and then can't put the same person down again for 60 seconds, so that nobody is held there. The 60 is a starting value.
 - **Double deaths.** In simulated even duels both died in 5 to 8% when firing out of step, 15% in step **[calc]**. Nobody chooses or takes goods: both bleed out unless rescued, and each mound keeps everything. Standoffs keep D16.
 
 ### Finishing scenes

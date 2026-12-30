@@ -111,7 +111,7 @@ Issues are written against these. Say so if you want one changed, and the issues
 | D67 | The lost war is our own: the Counties War, with the Lower Counties in butternut brown. No real flag or name appears, because this world has no real nations |
 | D68 | Wanted posters can show an alias. It is on for under-18s, and adults are offered the same setting, so an alias tells nobody an age. Needs a lawyer |
 | D69 | After putting a player down in the Territory, the winner has 8 seconds (20 with the more-time setting) to kill, spare, or leave them to their fate. The goods lost are the same for all three, none pays extra, and the loser can let go at any moment. A rope is used only on somebody who agreed beforehand. Leaving ships only if it passes its test. In an agreed fight elsewhere there is only kill or spare, and no goods are lost. *For the owner to confirm.* [death](research/death.md) |
-| D70 | A fight is grit, wounds, cover and counted bullets. Once grit is gone, the next hit kills or wounds, and a second always kills. A shot that can kill is announced 3 ticks ahead |
+| D70 | A fight is grit, wounds, cover and counted bullets. Once grit is gone, the next hit kills or wounds, and a second always kills. A shot that can kill is announced 3 ticks ahead, and one that was not announced doesn't kill |
 | D71 | Finishing scenes last 2 to 5 seconds, only for standoffs, named outlaws, story deaths and player kills. Only the people in the fight see them, the world doesn't wait, and one tap skips them |
 | D72 | Bodies stay 5 minutes in the wild and 2 in town, or 5 where the town is Dilapidated or worse. A player's body stays 90 seconds, then a mound with the goods. Less blood is a setting, off to begin with |
 
