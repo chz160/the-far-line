@@ -239,7 +239,7 @@ The name means *the ones on this slope*. The company writes Hassock, and once se
 
 # Rules for making them
 
-- Say Orrimay, Tolvat or Hessik. Use "the nations" only for all three. The Railway may get the names wrong, and somebody corrects it.
+- Say Orrimay, Tolvat or Hessik. Use "the nations" only for all three. The Railway and the companies may get the names wrong, and somebody corrects it.
 - They speak as plainly as anyone. Each nation has its own language. Write "she says it in Hessik" and invent no words for it.
 - Faces, skin, build and age vary as in any country. Most people are brown-skinned. There are mixed families everywhere, and Chinese, Black and Mexican citizens of all three.
 - Put them in crowds, shops, queues, card games and posses in every region. A player hears one being petty before hearing one being wise.

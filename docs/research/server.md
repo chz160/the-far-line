@@ -187,7 +187,7 @@ There may be a later way out: on 3 December 2026 Cloudflare announced experiment
 - **Client connection manager.** *Test: on a real iPhone and Android phone, play resumes within 5 seconds of unlocking or switching from Wi-Fi to mobile data.*
 - **Walking prediction.** *Test: at 300 ms round trip, a tap shows a response within 100 ms, and correct walking never snaps back.*
 - **Standoff steps and clock.** *Test: with 50, 300 and 800 ms delays and one dropped player, everyone sees the same result.*
-- **Drain before deploy.** Announce, block new standoffs, wait up to 60 seconds for the running ones, save, sleep, then update. From the pause until a player is back, or 60 seconds have passed, nobody can hurt or kill their character. From the pause until a player is back, or 60 seconds have passed, nobody can hurt or kill their character. *Test: 300 bots return within 60 seconds with no lost items.*
+- **Drain before deploy.** Announce, block new standoffs, wait up to 60 seconds for the running ones, save, sleep, then update. From the pause until a player is back, or 60 seconds have passed, nobody can hurt or kill their character. *Test: 300 bots return within 60 seconds with no lost items.*
 - **Load test on Cloudflare.** *Test: 60 players in one zone for 2 hours, then 1,000 across zones; 99% of ticks within 50 ms of schedule, and under 60 MB of memory per isolate.*
 - **Limits on input.** *Test: a client sending more than 10 messages a second is slowed, then dropped.*
 - **Cost panel** showing live zones, messages and rows per player-hour. *Test: forecast within 15% of Cloudflare's usage page; alerts at 50%, 80% and 100% of the owner's figure.*

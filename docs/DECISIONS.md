@@ -58,7 +58,7 @@
 | D26 | Text only: no player images, links, uploads or voice | |
 | D27 | Card games use game money that can't be bought, sold or cashed out, and are for 18+ | |
 | D28 | Guests play at once, after one question about their age and with no other form. They need an email or passkey before trade, market or free chat | |
-| D29 | Report, block, remove, appeal and a chat off-switch exist before free chat does. Free text between strangers stays closed for everybody, adults too, until a lawyer has approved the child safety steps in writing (#1179). Free text between strangers stays closed for everybody, adults too, until a lawyer has approved the child safety steps in writing (#1179) | |
+| D29 | Report, block, remove, appeal and a chat off-switch exist before free chat does. Free text between strangers stays closed for everybody, adults too, until a lawyer has approved the child safety steps in writing (#1179) | |
 
 ### Sound and art
 | # | Decision | Why |
@@ -99,7 +99,7 @@ Issues are written against these. Say so if you want one changed, and the issues
 | D50 | Sound effects come from licensed free libraries, made up by agents. A designer is asked for only if testers find them weak |
 | D51 | Ledger files are kept 13 months, character snapshots 35 days |
 | D52 | Progress is wiped after the private test and the closed test, never from open beta on. 14 days' notice. Names and a keepsake stay |
-| D53 | Abuse: a warning, then 1, 7 and 30 days, then closing. Appeals are answered in 7 days, reports in 24 hours. Free chat closes when nobody is on duty |
+| D53 | Abuse: a warning, then 1, 7 and 30 days, then closing. Appeals are answered in 7 days, reports in 24 hours. Free text between strangers closes when nobody is on duty; friends and posses keep theirs |
 | D54 | The newspaper prints automatic articles only until someone is named to read what players write |
 | D55 | Servers in eastern North America. Confirmed once before production, because it can't be changed later |
 | D56 | A ceiling of $200 a month, with a waiting line when it is reached, until the owner sets the figure |

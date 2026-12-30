@@ -174,7 +174,7 @@ Limits here are *design* starting values.
 
 ## Risks and traps
 
-- **The Bank is a single point of failure.** If it is down, let people walk, talk and explore; queue rewards and refuse trades. Let nobody new into the Territory. A player put down there stays down and safe, and loses nothing, until the Bank answers. Let nobody new into the Territory. A player put down there stays down and safe, and loses nothing, until the Bank answers. Never let a zone guess a balance.
+- **The Bank is a single point of failure.** If it is down, let people walk, talk and explore; queue rewards and refuse trades. Let nobody new into the Territory. A player put down there stays down and safe, and loses nothing, until the Bank answers. Never let a zone guess a balance.
 - **Slow calls inside a transaction.** Collect information first, then check and write without waiting. Other requests can slip in during any wait.
 - **Rolling back code does not roll back data.** Each release must be able to read what the next one wrote, or be marked as one-way.
 - **Automatic bans.** People may hold duplicated goods innocently. Freeze the goods first.

@@ -235,7 +235,7 @@ Ximena is setting an anniversary poster and has a gap where the reason should go
 
 ### One Supper
 
-Doña Remedios is tired of cooking the same meal on Tuesday and Thursday. She wants Captain Ferrer and Commander Roque at one table on a Wednesday. If they have already sat through the reading of the list, she says that was lunch, and nobody tasted it. If they have already sat through the reading of the list, she says that was lunch, and nobody tasted it. The dish is goat in chilli, which takes two days, so nobody is to die before it is ready. You are to arrange it and not mention it to either.
+Doña Remedios is tired of cooking the same meal on Tuesday and Thursday. She wants Captain Ferrer and Commander Roque at one table on a Wednesday. If they have already sat through the reading of the list, she says that was lunch, and nobody tasted it. The dish is goat in chilli, which takes two days, so nobody is to die before it is ready. You are to arrange it and not mention it to either.
 
 - **From:** Doña Remedios, El Descanso
 - **The turn:** Both come at once. They have been playing cards by note for four years, for prisoners. Their escorts do not know that. Nazario Lobo's father was tenth in a line the Captain counted. Corporal Urrutia's brother was in the Commander's wagon. Both have guns out.

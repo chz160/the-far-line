@@ -4,7 +4,7 @@ Researched 30 December 2026. **[opened]**: page read, mostly through a summarisi
 
 ## Short answer
 
-- **A killed player is dead to the world: body, blood, killer's name, a line in the paper.** Later they walk back in, unexplained. They lose time and, in the Territory, carried goods. Never skills, story, worn gear, named guns or the bank. The one exception is an outlaw's fine, which can come from banked money (D45). The one exception is an outlaw's fine, which can come from banked money (D45).
+- **A killed player is dead to the world: body, blood, killer's name, a line in the paper.** Later they walk back in, unexplained. They lose time and, in the Territory, carried goods. Never skills, story, worn gear, named guns or the bank. The one exception is an outlaw's fine, which can come from banked money (D45).
 - **The winner may kill, spare, or leave them to their fate**, within 8 seconds. All three cost the loser the same goods, and none pays extra.
 - **A fight is grit plus three things:** wounds, cover, counted bullets.
 - **Everyone else who dies stays dead.**
@@ -61,11 +61,11 @@ The story has all three: every named outlaw can be killed or spared, and at leas
 
 **Working default: all three, in two steps** (decision 2), in every fight between players in the Territory. Agreed fights elsewhere offer kill or spare and cost no goods. Standoffs have no such choice. Computer enemies, animals and falls kill at once.
 
-**Who is who.** The *winner* is whoever landed the killing hit, and chooses alone. The *winner's side* is everyone who hurt the loser in the last 30 seconds, plus their posses at that moment.
+**Who is who.** The *winner* is whoever landed the killing hit, and chooses alone. The *winner's side* is everyone who hurt the loser in the last 30 seconds, plus their parties and posses at that moment.
 
 1. A killing hit puts the loser **down**. Only the winner can finish them. Up to half their carried goods and money goes to the winner at once. The rest lies there 15 minutes for the owner, and that clock stops while they are offline, for 24 hours at most. Strangers may open it after 5 minutes (#660), the winner's side never.
 2. **Kill:** one more shot, on the next tick. If the winner does nothing for 8 seconds, disconnects or is also down, the loser bleeds out, recorded as killed. The more-time setting (#121) makes it 20.
-3. **Spare:** you stop the bleeding. They stand up there with half grit and no wounds. If they have an open crime and you are a hunter or lawman, they go to a cell instead. If they have an open crime and you are a hunter or lawman, they go to a cell instead. Your whole side can't attack them for 10 minutes. After 30 seconds they can attack you. Doing so, or helping against you, ends their protection.
+3. **Spare:** you stop the bleeding. They stand up there with half grit and no wounds. If they have an open crime and you are a hunter or lawman, they go to a cell instead. Your whole side can't attack them for 10 minutes. After 30 seconds they can attack you. Doing so, or helping against you, ends their protection.
 4. **Leave:** the place decides the fate. Version 1 has two: tied to a wagon wheel, or the grave marker and rope. Anyone who refused the rope gets the wheel. Some places never have a rope, so the wheel tells nobody anything. The loser may hang on up to 60 seconds, in case the winner or a stranger frees them or shoots the rope from afar. They then stand as if rescued.
 5. **Rescue:** before the winner chooses, anyone outside the winner's side can stop the bleeding by reaching the loser and staying unhurt for three ticks. The loser then stands as if spared, without protection.
 

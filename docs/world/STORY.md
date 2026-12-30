@@ -50,7 +50,7 @@ Eight chapters, about 5 hours 40 minutes to 7 hours. Every chapter can be finish
 - **Late.** Every giver is a Keeper or stands in a Keeper's building, so chapters work whether a town is Thriving or Gone.
 - **Together.** A posse can be on different chapters. Each player makes their own choice.
 - **In the Territory.** From your first visit to Truce, Halloran issues a white token. While you carry it you cannot rob, shoot or be shot, by players or by computer gangs. You also cannot pick up anything except story items, which include the timber and nails in chapter 7. Drop it whenever you like. It covers the shared world only. Story fights happen in a private copy, so the ones in chapter 7 go ahead with a token in your pocket. By Tolvat law, a person who sells nothing and takes nothing may cross. *Working default D37 in [DECISIONS](../DECISIONS.md).*
-- **Private copies.** The killings in this story happen in a private copy of the place: the woodpile, the street, the pine, the train, the beam and the road at Lastly, the Round Yard, every named outlaw. Friends on the same chapter can share it. Nobody else in the town sees anything, and nobody has to queue for a murder.
+- **Private copies.** The killings in this story happen in a private copy of the place: the street, the pine, the train, the beam and the road at Lastly, the Round Yard, every named outlaw. Friends on the same chapter can share it. The woodpile in chapter 1 is a scene in the shared town that only you and your party can see. Nobody else in the town sees anything, and nobody has to queue for a murder.
 - **On a phone.** One thumb moves and one acts, held upright. Anything heard is also drawn, shots included. A chapter can be put down between any two steps and picked up at the last one.
 - **Guests.** A story character who has moved because of your choice may be drawn for you alone. They never block a path or run a shop. Players are never hidden from each other.
 - **The dead.** People killed in this story stay dead in your story. A friend who has not got that far still meets them, and your screen marks them *their story*. Keepers can't be killed. If you are, you are *reported dead*, by the rule in [SPINE](SPINE.md).
@@ -83,7 +83,7 @@ The third is late. Cully Pardoe is their brother, nineteen, and holds his pistol
 **The choice.** Zenobia prints arrivals, and Illiam copies them. What does yours say: that you came from Harrow, that you came looking for work, or that you declined to comment?
 **Its lasting effect.** It becomes the first line of your record in the paper. Strangers in all eight towns greet you by it.
 
-**The other choice.** Nobody says that Cully is one. Shoot him, and the book says graves, three. Take him to Marshal Fry, and you learn in chapter 4 what that meant. Or tell him to go, and by chapter 3 he is digging for Lull, to pay for his brothers' boards. He does not speak to you.
+**The other choice.** Nobody says that Cully is one. Shoot him, and the book says graves, three. Take him to Marshal Fry, and you learn in chapter 4 what that meant. Or tell him to go, and by chapter 3 he is digging for Lull, to pay for his brothers' boards. He does not speak to you. Walking away from him counts as letting him go.
 
 **Learned.** Harrow was on a map, and somebody took trouble over the pasting.
 **Late.** Trains arrive every few minutes, so the platform always has new people on it. **Group.** Friends take the other two places in the breakfast standoff.
