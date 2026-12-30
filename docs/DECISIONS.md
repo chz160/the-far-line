@@ -9,6 +9,8 @@
 | D63 | It is made for adults who enjoyed older MMOs and love hard westerns. 16 and 17-year-olds are welcome and get the same world |
 | D64 | Homage to the films, books and games we love is welcome when a fan can see it and it is still ours. Copying isn't. This replaces the old list of banned images |
 | D65 | Mechanics come first. Luck running out (grit) stays, as one mechanic of a fight among others. A long fight can end in a short, sudden, film-like death |
+| D73 | There are six named guns, and one of each on the whole server. Whoever carries one can be attacked by anybody, anywhere, and it is no crime. The Territory's losses go with them. It can't be banked. When the carrier is killed it stays on the body until somebody takes it. Nobody holds more than two. If the owner stays away from the game for 14 days, it is stolen and turns up on an outlaw. [STORY](world/STORY.md#the-six-named-guns) |
+| D74 | We have no lawyer, and nothing waits for one. We read the laws that apply, follow them, and decide the rest ourselves. [legal](research/legal.md) |
 | D38 | We write everything ourselves, including the Native nations, La Frontera and San Perdido. No content waits for anybody. We research well and do our best. What to do and avoid is in [SPINE](world/SPINE.md) |
 
 **Working defaults** let work go on. They hold until the owner changes them. Reasons, sources and numbers are in [research](research/). What only the owner can do has a `needs-owner` issue.
@@ -42,9 +44,9 @@
 |---|---|---|
 | D15 | A standoff is decided by the last target the server confirmed before the draw. No reaction speed | Fair whatever the phone or connection |
 | D16 | Shots go one at a time in a hidden random order. Equal 70% hit chance. A survivor who was aimed at, and killed none of the players aiming at them, gets 25% less. A second draw happens only if two or three are still standing. At most two draws: usually under 45 seconds, never over 50, counted to the last shot. The finishing scene comes on top | Without the reward, choosing a target doesn't matter. [design](research/design.md) |
-| D17 | Ranked standoffs are free to enter and pay only fame. No stakes in v1. Friends can share only unranked ones | Staking may count as gambling, and friends could collude |
+| D17 | Ranked standoffs are free to enter and pay only fame. No stakes in v1. A named gun is the exception everywhere: whoever is shot with one on them loses it, here too (D73). Friends can share only unranked ones | Friends could collude, and staking money may count as gambling |
 | D18 | Emptying a gun beforehand happens only in story and unranked play | Ranked must be fair |
-| D19 | A player who is killed is dead to the world: a body, the killer's name, a line in the paper. Later they walk back in, and nobody can explain it. They lose time, and in the Territory can lose the goods and money they carried. Skills, story, worn gear, named guns and banked goods are safe. Their own horse, ridden into the Territory, can be killed, and the gate says so. The first trip uses a lent kit. No permanent death for players in version 1 | *For the owner to confirm.* Four options are compared in [death](research/death.md) |
+| D19 | A player who is killed is dead to the world: a body, the killer's name, a line in the paper. Later they walk back in, and nobody can explain it. They lose time, and in the Territory can lose the goods and money they carried. Skills, story, worn gear, story guns and banked goods are safe. The six named guns are not (D73). Their own horse, ridden into the Territory, can be killed, and the gate says so. The first trip uses a lent kit. No permanent death for players in version 1 | Decided by the owner. Four options are compared in [death](research/death.md) |
 | D20 | Bounties that players post come only from posted money, pay at most 20% of value destroyed, priced from a fixed table | Never by market price: that has been farmed before. Computer bounties pay a fixed wage from a listed source |
 | D21 | 2% market fee, destroyed | |
 | D22 | Computer drifters are clearly labelled, fill empty seats and never enter rankings | |
@@ -53,12 +55,12 @@
 ### People and law
 | # | Decision | Why |
 |---|---|---|
-| D24 | 16 and over. Under 18: free text only with mutual friends, card tables off, profile private | [legal](research/legal.md). Needs a lawyer |
-| D25 | Opens in the United States first, then country by country. New York stays closed, tests included, until a lawyer says what its Safe by Design Act needs | That law doesn't accept a typed birthday, even for adults. [legal](research/legal.md) |
+| D24 | 16 and over. Under 18: free text only with mutual friends, card tables off, profile private | [legal](research/legal.md) |
+| D25 | Opens in the United States first, then country by country. New York stays closed, tests included, until we have an age check that its Safe by Design Act accepts | That law doesn't accept a typed birthday, even for adults. [legal](research/legal.md) |
 | D26 | Text only: no player images, links, uploads or voice | |
 | D27 | Card games use game money that can't be bought, sold or cashed out, and are for 18+ | |
 | D28 | Guests play at once, after one question about their age and with no other form. They need an email or passkey before trade, market or free chat | |
-| D29 | Report, block, remove, appeal and a chat off-switch exist before free chat does. Free text between strangers stays closed for everybody, adults too, until a lawyer has approved the child safety steps in writing (#1179) | |
+| D29 | Report, block, remove, appeal and a chat off-switch exist before free chat does. Free text between strangers stays closed for everybody, adults too, until the child safety steps are written and rehearsed and we are registered to file reports, because the law asks for that (#1178, #1179) | |
 
 ### Sound and art
 | # | Decision | Why |
@@ -71,7 +73,7 @@
 ### Story in a shared world
 | # | Decision | Why |
 |---|---|---|
-| D37 | The Territory's player fighting pauses for a story step: a player carrying the white token can't attack or be attacked, by players or by computer gangs, and can pick up only story items. It covers the shared world: the player's own story fights go ahead in a private copy | Act 1 must be playable alone. [STORY](world/STORY.md) |
+| D37 | The Territory's player fighting pauses for a story step: a player carrying the white token can't attack or be attacked, by players or by computer gangs, and can pick up only story items. It doesn't cover anybody who carries a named gun. It covers the shared world: the player's own story fights go ahead in a private copy | Act 1 must be playable alone. [STORY](world/STORY.md) |
 
 ### The project
 | # | Decision | Why |
@@ -91,7 +93,7 @@ Issues are written against these. Say so if you want one changed, and the issues
 | D42 | Rebuilt towns keep their names. Players choose the building and its colours on empty lots, and are named on a board |
 | D43 | Enemies and animals die, for everyone, and the next one is somebody else. Each named outlaw is killed, spared or left to their fate once, in each player's own story. Story characters who die do so there too. Keepers can't be attacked, and the game says why. A player killed outside the Territory loses only time |
 | D44 | In the Territory the winner takes up to half the carried goods and half the carried money at once. The rest lies in the grave for its owner for 15 minutes, not counting time offline (#660). After 5 a stranger may open it, and the winner's side never may. A hold-up costs 25% of carried goods and money, newcomers are protected for 30 minutes or until they carry more than $10 of goods, and jail is 10 minutes at most |
-| D45 | The fine for an outlaw brought in, dead or alive, comes from carried money, then banked money: at most $20 or 10%, whichever is less. The fine never takes goods. Goods marked stolen are seized separately |
+| D45 | *(Owner.)* The fine for an outlaw brought in, dead or alive, comes from carried money, then banked money: at most $20 or 10%, whichever is less. The fine never takes goods. Goods marked stolen are seized separately |
 | D46 | About 100 hours to master a skill, with no limit on how many. No Gambling skill for under-18s |
 | D47 | Agents may change an economy number by 10% a week and a source of money by 25% a month, never the market fee. More needs the owner |
 | D48 | Quests: at most 8 cards before the player acts. One agent drafts, another edits, and the owner reads what they like |
@@ -107,13 +109,13 @@ Issues are written against these. Say so if you want one changed, and the issues
 | D58 | The credits say plainly what AI did and what people did. No paid age rating for the web version. A plain content note comes before play |
 | D59 | No community place of our own at first, only a contact address and a news page |
 | D60 | The outlaw camp No Name is not in version 1. The one moving camp is Second Finger Camp |
-| D66 | Money is dollars and cents. A player's bounty on somebody is $1 to $50 |
-| D67 | The lost war is our own: the Counties War, with the Lower Counties in butternut brown. No real flag or name appears, because this world has no real nations |
-| D68 | Wanted posters can show an alias. It is on for under-18s, and adults are offered the same setting, so an alias tells nobody an age. Needs a lawyer |
-| D69 | After putting a player down in the Territory, the winner has 8 seconds (20 with the more-time setting) to kill, spare, or leave them to their fate. The goods lost are the same for all three, none pays extra, and the loser can let go at any moment. A rope is used only on somebody who agreed beforehand. Leaving ships only if it passes its test. In an agreed fight elsewhere there is only kill or spare, and no goods are lost. *For the owner to confirm.* [death](research/death.md) |
+| D66 | *(Owner.)* Money is dollars and cents. A player's bounty on somebody is $1 to $50 |
+| D67 | *(Owner.)* The lost war is our own: the Counties War, with the Lower Counties in butternut brown. No real flag or name appears, because this world has no real nations |
+| D68 | *(Owner.)* Wanted posters and the newspaper show the character's name. There are no aliases, because that name is made up already |
+| D69 | *(Owner.)* After putting a player down in the Territory, the winner has 8 seconds (20 with the more-time setting) to kill, spare, or leave them to their fate. The goods lost are the same for all three, none pays extra, and the loser can let go at any moment. All three are in version 1. The rope is on for everybody. Whoever doesn't want it turns it off in the settings, and gets a wagon wheel instead. In an agreed fight elsewhere there is only kill or spare, and no goods are lost. [death](research/death.md) |
 | D70 | A fight is grit, wounds, cover and counted bullets. Once grit is gone, the next hit kills or wounds, and a second always kills. A shot that can kill is announced 3 ticks ahead, and one that was not announced doesn't kill |
 | D71 | Finishing scenes last 2 to 5 seconds, only for standoffs, named outlaws, story deaths and player kills. Only the people in the fight see them, the world doesn't wait, and one tap skips them |
 | D72 | Bodies stay 5 minutes in the wild and 2 in town, or 5 where the town is Dilapidated or worse. A player's body stays 90 seconds, then a mound with the goods. Less blood is a setting, off to begin with |
 
 ## What only the owner can do
-33 issues labelled [`needs-owner`](https://github.com/chz160/the-far-line/issues?q=is%3Aissue+is%3Aopen+label%3Aneeds-owner): money, accounts, legal papers, public steps and taste. Six rules in the tables above also wait for a yes, and hold until then: D19, D45, D66, D67, D68 and D69. They are together in one of these issues, [#1391](https://github.com/chz160/the-far-line/issues/1391). Each issue says how long it takes, what the options are, what is recommended, and what happens without an answer. The first ones are the accounts and test phones, because the standoff can't be tested without them.
+31 issues labelled [`needs-owner`](https://github.com/chz160/the-far-line/issues?q=is%3Aissue+is%3Aopen+label%3Aneeds-owner): money, accounts, papers to sign, public steps and taste. Each issue says how long it takes, what the options are, what is recommended, and what happens without an answer. The first ones are the accounts and test phones, because the standoff can't be tested without them.

@@ -10,7 +10,7 @@ Researched and independently rechecked 30 December 2026. Most sites blocked page
 4. **Friends may share a standoff, but never a ranked one.** Nothing is staked in version 1. Two colluders beat the third about nine times in ten. *Very sure.* With ten people online, three willing strangers will be rare, so open ranked play at announced hours, not all day. *Fairly sure.*
 5. **Label computer drifters clearly, and use them everywhere.** They fill seats, never pose as people. *Sure on honesty; moderately sure on the effect.*
 6. **Combat runs on a 0.6-second tick, but the client answers every tap at once.** A tick is 600 ms, everywhere. A step is 100 ms, in standoffs only. A beat is a beat of the music, also 600 ms at 100 BPM. *Fairly sure.*
-7. **Death is common and shown. What it costs a player is small: time, and goods carried in the Territory.** Skills, story, worn gear, named guns and banked goods are safe. A horse ridden into the Territory can be killed. The first trip uses a lent kit. *Fairly sure; the owner confirms (D19).*
+7. **Death is common and shown. What it costs a player is small: time, and goods carried in the Territory.** Skills, story, worn gear, story guns and banked goods are safe. The six named guns are lost (D73). A horse ridden into the Territory can be killed. The first trip uses a lent kit. *Decided (D19).*
 8. **A bounty posted by a player pays at most 20% of the value destroyed, from money already posted.** Never new money. Looted goods do not count as destroyed. Computer bounties pay a fixed wage from a listed source (D20). A player may post $1 to $50 on one target. Value losses by a fixed cost table, never by market price, which players can fake. *Very sure on both principles; 20% is borrowed from EVE.*
 9. **A 2% market fee, destroyed on sale, and a weekly health sheet for the economy.** *Fairly sure.*
 10. **Epitaphs are built from templates. Newspapers are free text, held for review before publishing.** *Fairly sure.*
@@ -138,7 +138,7 @@ Rows may not add to 100% because of rounding. What this shows:
 
 ## Risks and traps
 
-- **Staked standoffs may count as gambling.** Players would put up game money on a result decided partly by chance. `legal.md` closes card tables to 16 and 17-year-olds and notes that Australia rates even minor simulated gambling R 18+, whatever the currency. It does not cover standoffs. Until a lawyer answers, launch with free entry and a fixed prize of fame, no stakes and no "raise".
+- **Staked standoffs may count as gambling.** Players would put up game money on a result decided partly by chance. `legal.md` closes card tables to 16 and 17-year-olds and notes that Australia rates even minor simulated gambling R 18+, whatever the currency. It does not cover standoffs. So we launch with free entry and a fixed prize of fame, no money stakes and no "raise". A named gun is the one thing that can be lost at the table (D73).
 - **The order of fire looks unfair.** "I was shot before I fired" will annoy people. Show the order clearly and playtest it against simultaneous fire.
 - **Fame paints a target.** Even with equal guns, players may gang up on the famous. Watch their win rate.
 - **Second accounts defeat every pair rule.** Value-destroying payouts are the real defence; detection only helps.

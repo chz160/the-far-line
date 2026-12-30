@@ -1,22 +1,22 @@
 # Death, mercy and how a fight ends
 
-Researched 30 December 2026. **[opened]**: page read, mostly through a summarising reader. **[extract]**: seen only in search results. **[calc]**: our own sum. Recommendations are **working defaults** until the owner decides. Unsourced numbers are starting values.
+Researched 30 December 2026. **[opened]**: page read, mostly through a summarising reader. **[extract]**: seen only in search results. **[calc]**: our own sum. The owner decided the main questions on 30 December 2026 (D19, D69, D73). The rest are **working defaults**. Unsourced numbers are starting values.
 
 ## Short answer
 
-- **A killed player is dead to the world: body, blood, killer's name, a line in the paper.** Later they walk back in, unexplained. They lose time and, in the Territory, carried goods. Never skills, story, worn gear, named guns or the bank. The one exception is an outlaw's fine, which can come from banked money (D45).
+- **A killed player is dead to the world: body, blood, killer's name, a line in the paper.** Later they walk back in, unexplained. They lose time and, in the Territory, carried goods. Never skills, story, worn gear, story guns or the bank. The six named guns are lost (D73). The one exception is an outlaw's fine, which can come from banked money (D45).
 - **The winner may kill, spare, or leave them to their fate**, within 8 seconds. All three cost the loser the same goods, and none pays extra.
 - **A fight is grit plus three things:** wounds, cover, counted bullets.
 - **Everyone else who dies stays dead.**
 
-## Decisions to take
+## Decisions
 
-1. A player's death: option A. *Fairly sure.*
-2. After beating a player: kill and spare from the first playtest; "leave" joins version 1 if it passes its test. *Unsure.*
-3. Rope between players only with a yes beforehand. *Sure.*
+1. A player's death: option A. **Decided.**
+2. After putting a player down: kill, spare or leave, all three in version 1. **Decided.**
+3. The rope between players is on for everybody, and can be turned off in the settings. **Decided.**
 4. Double deaths in open fights, never in standoffs. *Moderately sure.*
 5. Bosses die once per player. *Fairly sure.*
-6. Your own horse, ridden into the Territory, can be killed for good. *Unsure.*
+6. Your own horse, ridden into the Territory, can be killed for good. **Decided.**
 
 ## Findings
 
@@ -48,8 +48,8 @@ Researched 30 December 2026. **[opened]**: page read, mostly through a summarisi
 - **In a standoff** they are shot dead too, then back in the yard at once, free.
 - **Nobody explains it.** Characters notice: "I dug that hole myself."
 - **The kill stands** on record. The killer hears, once: "Somebody saw the one you buried, eating breakfast." Never where.
-- **Two graves.** The mound with goods lasts 15 minutes (D44). A memorial needs the player's yes, uses template words (D23), names the killer by poster alias, and weathers if unvisited. One each.
-- **The paper** prints automatic lines, uses the poster alias, names a player once a day at most and never counts or ranks kills. Jagex limited death notices because [offensive names were being shown off](https://oldschool.runescape.wiki/w/Update:Hardcore_Worlds_-_OUT_TODAY) **[opened]**.
+- **Two graves.** The mound with goods lasts 15 minutes (D44). A memorial needs the player's yes, uses template words (D23), names the killer, and weathers if unvisited. One each.
+- **The paper** prints automatic lines, names a player once a day at most and never counts or ranks kills. Jagex limited death notices because [offensive names were being shown off](https://oldschool.runescape.wiki/w/Update:Hardcore_Worlds_-_OUT_TODAY) **[opened]**.
 
 ### A one-life mode, later, would need
 
@@ -59,19 +59,19 @@ A second character slot (D39), a roll with [struck-through names](https://oldsch
 
 The story has all three: every named outlaw can be killed or spared, and at least one left on a rope. People react. No text judges.
 
-**Working default: all three, in two steps** (decision 2), in every fight between players in the Territory. Agreed fights elsewhere offer kill or spare and cost no goods. Standoffs have no such choice. Computer enemies, animals and falls kill at once.
+All three are in version 1, in every fight between players in the Territory. Agreed fights elsewhere offer kill or spare and cost no goods. Standoffs have no such choice. Computer enemies, animals and falls kill at once.
 
 **Who is who.** The *winner* is whoever landed the killing hit, and chooses alone. The *winner's side* is everyone who hurt the loser in the last 30 seconds, plus their parties and posses at that moment.
 
 1. A killing hit puts the loser **down**. Only the winner can finish them. Up to half their carried goods and money goes to the winner at once. The rest lies there 15 minutes for the owner, and that clock stops while they are offline, for 24 hours at most. Strangers may open it after 5 minutes (#660), the winner's side never.
 2. **Kill:** one more shot, on the next tick. If the winner does nothing for 8 seconds, disconnects or is also down, the loser bleeds out, recorded as killed. The more-time setting (#121) makes it 20.
 3. **Spare:** you stop the bleeding. They stand up there with half grit and no wounds. If they have an open crime and you are a hunter or lawman, they go to a cell instead. Your whole side can't attack them for 10 minutes. After 30 seconds they can attack you. Doing so, or helping against you, ends their protection.
-4. **Leave:** the place decides the fate. Version 1 has two: tied to a wagon wheel, or the grave marker and rope. Anyone who refused the rope gets the wheel. Some places never have a rope, so the wheel tells nobody anything. The loser may hang on up to 60 seconds, in case the winner or a stranger frees them or shoots the rope from afar. They then stand as if rescued.
+4. **Leave:** the place decides the fate. Version 1 has two: tied to a wagon wheel, or the grave marker and rope. Anyone who turned the rope off in the settings gets the wheel. Some places never have a rope. The loser may hang on up to 60 seconds, in case the winner or a stranger frees them or shoots the rope from afar. They then stand as if rescued.
 5. **Rescue:** before the winner chooses, anyone outside the winner's side can stop the bleeding by reaching the loser and staying unhurt for three ticks. The loser then stands as if spared, without protection.
 
 **The loser's rights**
 - "Let go" works from the first second and beats any choice made in the same tick. If the winner had not chosen before that tick, it is recorded as "died before anyone chose", so nobody who meant mercy is blamed. On the rope or the wheel it is recorded as "left". One set phrase is allowed: beg, spit or joke.
-- The Territory gate asks, with nothing preselected: "May other players leave you on a rope?" It can be changed outside a fight. Winners never learn the answer.
+- The rope is on for everybody. A setting, "Other players can leave me on a rope", turns it off. It can be changed outside a fight, and winners never learn the answer. The game doesn't bring it up.
 - After any ending, from the first time: a 10-minute truce with the winner's side, binding both ways; report; block; or the offer of an unranked standoff. Nobody with an open crime can use a truce against hunters.
 
 **Against harassment**
@@ -127,7 +127,7 @@ Each screen draws the nearest 12 bodies and 30 stains, until D13's benchmark say
 
 - **Gore.** Wounds look like wounds. Limbs come off only in written scenes and blasts, for cost.
 - **"Less blood"** is a switch, off to begin with. It removes spray, pools and open wounds, never a death.
-- **Content note,** before play: *"This game is very violent. People and animals are killed, with blood, bodies and hangings. It also has alcohol, tobacco, gambling with game money, and chat with others. This is our own advice, not an official rating."* It gives no age, because it can be read before the age question. Hanging scenes get an optional warning and a skip, as [Microsoft suggests](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/123) **[opened]**.
+- **Content note,** before play: *"This game is very violent. People and animals are killed, with blood, bodies and hangings. It also has alcohol, tobacco, gambling with game money, and chat with others. This is our own advice, not an official rating."* It gives no age, because it can be read before the age question.
 
 ## Everyone else dies for real
 
@@ -145,7 +145,7 @@ Each screen draws the nearest 12 bodies and 30 stains, until D13's benchmark say
 
 ## What v1 needs built
 
-In this order. Leave can be cut alone.
+In this order.
 
 - **Death record.** *Test:* one death, one record, even with two killing shots in one tick.
 - **Return.** *Test:* walking within 15 seconds of dying; no skill, story step or safe item changes; ten killers can't stop a return to safe ground.
@@ -154,16 +154,16 @@ In this order. Leave can be cut alone.
 - **Fight.** *Test:* four of five new players can say what killed them; the first wounded still wins 20% of simulated fights.
 - **Scenes and less blood.** *Test:* 20 scenes at once leave the zone tick unchanged; skip answers in 100 ms; less blood changes no event, sound or text.
 - **The dead stay dead.** *Test:* no character speaks to a player for whom they are dead.
-- **Leave.** *Test:* 16 of 20 losers would accept it again; no rope without a yes in 10,000 tries. Otherwise ship without it.
+- **Leave.** *Test:* nobody who turned the rope off is on one in 10,000 tries; a playtest tunes how long it lasts and where.
 
-The decisions and issues follow these rules already, as working defaults. If the owner changes one, D19, D43, D69 to D72 and the issues that name them change with it.
+If one of these rules changes, D19, D43, D69 to D73 and the issues that name them change with it.
 
 ## Risks
 
 - **Returning cheapens killing.** If testers shrug, lengthen the walk.
 - **Second accounts** beat pair rules, so nothing pays.
-- **Outlaws promoted for killing players** may touch [a patent listed as active to 2036](https://patents.google.com/patent/US10926179B2/en) **[opened]**. Ask a lawyer first.
-- **Europe.** PEGI rated both Red Dead Redemptions 18, partly for [violence against defenceless characters](https://pegi.info/search-pegi?q=Red+Dead+Redemption) **[opened]**. That would clash with our 16+ line. Lawyer's pack, with the rope question for 16 and 17-year-olds.
+- **Outlaws promoted for killing players** may touch [a patent listed as active to 2036](https://patents.google.com/patent/US10926179B2/en) **[opened]**. We read the claims ourselves before building ranks for outlaws.
+- **Europe.** PEGI rated both Red Dead Redemptions 18, partly for [violence against defenceless characters](https://pegi.info/search-pegi?q=Red+Dead+Redemption) **[opened]**. It matters only for a store version, or in a country that requires a rating.
 
 ## Not confirmed
 

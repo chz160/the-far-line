@@ -12,6 +12,7 @@ The parts marked **Decided** came from the owner on 30 December 2026. The rest a
 - **Nobody tells the player who was right.**
 - **Mechanics come first, and cinematics serve them.** A fight may run long and still end in one sudden shot.
 - **Homage is welcome. Copying isn't.**
+- **It is a hard game with hard features.** Don't soften one to be safe, don't hedge it with warnings, and don't ask permission for it inside the game. A setting is enough.
 
 ## What we love
 
@@ -58,7 +59,7 @@ It pays a debt, takes revenge, and saves a life, with one bullet. The film never
 - Racial terror as decoration, entertainment or a joke. Bigotry exists in people here. It is never the game's own voice.
 - Slurs from the real world.
 - Harming a child on screen. Children die in this world, and we see who is left.
-- Torture as a game activity. Leaving another player on a rope or a wheel is not that: a rope needs a yes beforehand, it lasts a minute at most, and they can let go at any moment.
+- Torture as a game activity. Leaving another player on a rope or a wheel is not that: it lasts a minute at most, and they can let go at any moment. It is on for everybody. A setting turns it off, and nothing in the game apologises for it or points to the setting.
 
 ## Humour
 
@@ -96,7 +97,7 @@ Ask two questions of anything that nods to a film, book or game:
 | A gang whose leader is losing his grip | That leader, that gang, those lines |
 | A ghost town with a horse thief who quotes the dead | Lines from the film |
 
-Never use real film, book or character names in the game, exact lines, existing melodies, or an actor's face. The more obvious the homage, the more a lawyer should see it. The standoff yard, the rope shot at Fry's pine in chapter 4 and any poncho-and-cigar figure go in the lawyer's pack. An echo is spent if it is used too often: in the scenes we write, a rope is shot through twice, and no more. What players do for each other under [research/death.md](research/death.md) doesn't count.
+Never use real film, book or character names in the game, exact lines, existing melodies, or an actor's face. The more obvious the homage, the harder we ask the two questions. An echo is spent if it is used too often: in the scenes we write, a rope is shot through twice, and no more. What players do for each other under [research/death.md](research/death.md) doesn't count.
 
 ## The lost war
 
@@ -110,4 +111,4 @@ Never use real film, book or character names in the game, exact lines, existing 
 
 - 16 and over. The violence and the story are the same for everybody. Under 18, the card tables and the Gambling skill are closed, and free text is with mutual friends only. That is about real people and real law, not about the world being too hard for them.
 - The title page has a plain content note before play, which names no age because the age question comes after it: strong violence, blood, death, hanging, alcohol, tobacco, gambling with game money, and chat with others.
-- A **less blood** setting and a **skip finishing scenes** setting exist for those who want them. Both are off to begin with.
+- A **less blood** setting and a **skip finishing scenes** setting exist for those who want them. Both are off to begin with. There are no other warnings. Somebody who doesn't like this game doesn't have to play it.

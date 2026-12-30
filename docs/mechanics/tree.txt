@@ -29,7 +29,7 @@
 ### Prestige goals
 - Capes for reaching the top level in a skill
 - Titles, trophies and account-wide achievements
-## Loot and rarity | L | Named guns from named outlaws, with a history attached.
+## Loot and rarity | L | Six named guns, one of each on the whole server, passed on by killing whoever has one.
 ### Drop rates
 - A 1 in 4,095 drop takes 2,838 kills for a coin-flip chance @osrsdrop
 - Past bad luck doesn't improve the next roll @osrsdrop

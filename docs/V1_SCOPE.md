@@ -25,7 +25,7 @@ A free browser MMO, comfortable on a phone, where players live a western life ac
 | Lives | All six are playable: gunslinger, outlaw, drifter, builder, storyteller, and gambler from 18 |
 | Enemies | 10 types and 4 named outlaw bosses |
 | Animals | 8, including rideable horses. They can be hunted, and they can be killed under you |
-| Weapons | 12, plus 6 named guns with histories |
+| Weapons | 12, plus 6 story guns that every player can earn, and the 6 named guns, one of each on the whole server (D73) |
 | Items | About 200 |
 | Crafting recipes | 60 |
 | Town buildings | 14 types that can fall into ruin and be rebuilt |
@@ -46,7 +46,7 @@ Accounts and characters; zones with handoff and copies; quests; skills; items, t
 | Frame rate | 60 target, 30 floor, on a mid-range phone |
 | First load | About 6 MB compressed to walk in the first town; the build fails at 8 MB |
 | Running cost | A monthly ceiling, alarmed: $200 until the owner sets the figure (D56). The upper estimate for 300 is above that, so the waiting line may open before 300. Estimates: about $30 at 10 online all month, $125 to $306 at 300, $402 to $1,007 at 1,000 |
-| Who and where | 16 and over (decided, D63). United States first, without New York until a lawyer clears it *(owner)* |
+| Who and where | 16 and over (decided, D63). United States first. New York stays closed until we have an age check its law accepts *(owner)* |
 
 ## Not in v1
 Payments, shops for real money or paid membership; app stores; the other six regions; Acts 2 and 3; player-owned land and housing; posse wars over territory; raids; seasons; voice chat; free-form player building; languages other than English, though text must be ready to translate; controllers.

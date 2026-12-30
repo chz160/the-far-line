@@ -1,23 +1,23 @@
 # Law and safety
 
-Researched 30 December 2026. This is research, not legal advice. **[LAWYER]** marks what needs a real lawyer.
+Researched 30 December 2026. This is research, not legal advice. We have no lawyer and nothing waits for one (D74). **[CHECK]** marks a rule that we read again at its source before the step it touches.
 
 Most pages could not be opened, so findings come from search extracts of the linked pages. **[M]** means from memory, not confirmed in this research. Read the source before relying on an exact number or date. A second pass on the same day re-searched the claims that decisions rest on. It also worked from search extracts, not full pages. A third pass opened the laws and official papers behind the US state laws, the UK and EU child safety rules and the EU AI Act. Those parts are marked **[opened]**; what they mean for this game is still our reading, not advice.
 
 ## Decisions
 
-1. **Set the minimum age at 16, not 13.** It clears the US under-13 rules and the highest EU consent age. It does not by itself escape UK or EU plans, because a typed birthday does not count there as an effective age check. It costs some players. *Fairly sure.* **[LAWYER]** to confirm.
+1. **Set the minimum age at 16, not 13.** It clears the US under-13 rules and the highest EU consent age. It does not by itself escape UK or EU plans, because a typed birthday does not count there as an effective age check. It costs some players. *Fairly sure.*
 2. **Treat 16 and 17-year-olds as minors.** Free text only with mutual friends (D24), private by default, no gambling, and no data use beyond what the game needs. The violence and the story are the same for them as for everybody (D63). What changes is who can reach them, and that the card tables are shut. New York already limits data on known under-18s, whatever the firm's size as far as we found. *Sure.*
 3. **Ask birth month and year neutrally, before collecting anything else.** *Sure.*
-4. **Open in the United States first, without New York, then country by country.** New York's Safe by Design Act does not accept a typed birthday, for adults either. Keep that state closed until a lawyer says what would satisfy it. Then the EU and UK each bring paperwork and paid representatives. Brazil also needs a local representative. Australia's gambling rule catches even minor card tables. Build the switch to work by US state too. *Fairly sure; the owner decides, because the goal is a global game.*
+4. **Open in the United States first, without New York, then country by country.** New York's Safe by Design Act does not accept a typed birthday, for adults either. Keep that state closed until we have an age check it accepts. Then the EU and UK each bring paperwork and paid representatives. Brazil also needs a local representative. Australia's gambling rule catches even minor card tables. Build the switch to work by US state too. *Fairly sure; the owner decides, because the goal is a global game.*
 5. **Text only: no player images, links, uploads or voice in v1.** This removes the worst abuse route. *Sure.*
 6. **Keep card games on game money that can never be bought, sold or cashed out, for 18+ only.** *Sure on the first part; fairly sure on 18+.*
 7. **Ship reporting, blocking, removal and appeals before opening chat.** One system can serve US, UK and EU duties. *Sure.*
 8. **Register a copyright agent before launch.** It costs $6 until 4 January 2027 and $25 from 5 January 2027. Do not rush to save $19: the form needs the company's legal name and street address, and each change costs another fee. *Sure.*
-9. **Form a company and get insurance quotes before strangers play.** *Fairly sure.* **[LAWYER]**
+9. **Form a company and get insurance quotes before strangers play.** *Fairly sure.*
 10. **The Dollars Desert is now the Bonelight.** Done as a precaution. The US registrations found for "A Fistful of Dollars" on games are cancelled, but a dead registration does not end every claim.
-11. **Get a professional trademark search before spending on the title.** This is urgent: a Steam game called FARLINE came out on 18 December 2026. *Sure.* **[LAWYER]**
-12. **Make chat usable by disabled players from the first version.** US communications law covers text chat in games. Being small is no defence by itself. *Sure on the rule; how far it goes for a game this size needs a* **[LAWYER]**
+11. **Search the trademark registers before spending on the title.** This is urgent: a Steam game called FARLINE came out on 18 December 2026. *Sure.*
+12. **Make chat usable by disabled players from the first version.** US communications law covers text chat in games. Being small is no defence by itself. *Sure on the rule; less sure how far it goes for a game this size.*
 
 ## Findings
 
@@ -43,13 +43,13 @@ Most pages could not be opened, so findings come from search extracts of the lin
 
 ### US state laws
 
-These change monthly. Re-check at launch. **[LAWYER]**
+These change monthly. Re-check at launch. **[CHECK]**
 
 | Law | State of play | Effect on a browser game |
 |---|---|---|
 | California AB 1043 | Starts [1 January 2027](https://sourcepoint.com/blog/texas-app-store-accountability-act-injunction-lifted-and-calprivacy-issues-consumer-guidance/) | The 2026 amendment, AB 1856, was [signed on 10 September 2026](https://lexlint.io/l/us-ca-assembly-bill-1856-2025-2026-regular-sessi). It [dropped browsers and website operators](https://billtexts.s3.amazonaws.com/ca/ca-analysishttps-leginfo-legislature-ca-gov-faces-billAnalysisClient-xhtml-bill-id-202520260AB1856-ca-analysis-405548.pdf). An app store version would be covered |
 | New York Child Data Protection Act | In force since [20 June 2025](https://ag.ny.gov/child-data-protection-act-guidance) | Applies when the operator knows a user is under 18. For 13 to 17, use only data that is [strictly necessary](https://ag.ny.gov/sites/default/files/2024-08/child-data-protection-act.pdf) or that the teen agrees to. No size limit was found. Asking age creates that knowledge |
-| New York Safe by Design Act **[opened]** | Signed 26 May 2026, starts 1 January 2027 | **The hardest one for us.** It covers a service used by a minor in New York that has [profiles, private messages between users, and posts others can answer](https://www.nysenate.gov/legislation/laws/GBS/1539). "Media" includes text, so having no pictures and no purchases does not take us out. No size limit. An [unconnected adult may not](https://www.nysenate.gov/legislation/laws/GBS/1540) message a minor, see the full profile, or answer what they post, and only a parent may change that. These features need an age check for everyone, and typing a birthday does not count. Up to [$5,000 per violation](https://www.nysenate.gov/legislation/laws/GBS/1547). It does not ban public chat outright. With no private channel at all we would probably be outside; whether party or posse chat is "private" is not defined. No official guidance or court challenge was found. **[LAWYER]** |
+| New York Safe by Design Act **[opened]** | Signed 26 May 2026, starts 1 January 2027 | **The hardest one for us.** It covers a service used by a minor in New York that has [profiles, private messages between users, and posts others can answer](https://www.nysenate.gov/legislation/laws/GBS/1539). "Media" includes text, so having no pictures and no purchases does not take us out. No size limit. An [unconnected adult may not](https://www.nysenate.gov/legislation/laws/GBS/1540) message a minor, see the full profile, or answer what they post, and only a parent may change that. These features need an age check for everyone, and typing a birthday does not count. Up to [$5,000 per violation](https://www.nysenate.gov/legislation/laws/GBS/1547). It does not ban public chat outright. With no private channel at all we would probably be outside; whether party or posse chat is "private" is not defined. No official guidance or court challenge was found. **[CHECK]** |
 | New York SAFE for Kids Act | Starts [25 January 2027](https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules) | Aimed at [algorithmic feeds](https://www.crowell.com/en/insights/client-alerts/new-york-becomes-first-state-to-restrict-addictive-social-media-features-for-minors). Do not build one and it should not matter |
 | App store laws: Texas, Utah, Alabama, Louisiana **[opened, except Louisiana]** | Texas: [in force during an appeal](https://www.ca5.uscourts.gov/opinions/pub/26/26-50001-CV0.pdf); no decision found by 6 December 2026. Alabama: starts 1 January 2027, but [one news report](https://aldailynews.com/judge-grants-stay-in-app-store-age-verification-lawsuit-as-marshall-seeks-public-input-on-developing-rules/) says it won't be enforced before rules exist, perhaps July 2027. Utah: [6 May 2027](https://le.utah.gov/Session/2026/bills/enrolled/HB0498.pdf). Louisiana: 1 July 2027 | A game played only in a browser appears to be outside. [Alabama](https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/HB161-enr.pdf) is clear about it; [Texas](https://capitol.texas.gov/tlodocs/89R/billtext/html/SB02420F.htm) less so. A store version or a direct Android file would change that, and a Home Screen install might be argued to. Ask |
 | Vermont design code **[opened]** | Starts 1 January 2027. A [request to block it](https://netchoice.org/wp-content/uploads/2026/12/Vermoint-PI-Brief.pdf) is waiting | Covers firms earning [most of their revenue online](https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT063/ACT063%20As%20Enacted.pdf), if minors are likely to use the service. No minimum size. With no revenue we are probably outside, but the first online income could bring us in |
@@ -68,9 +68,9 @@ Two duties have no size test that we found:
 - **Child sexual abuse material.** On learning of it, a provider must report to NCMEC's CyberTipline. Since 2024 the duty also covers [child sex trafficking and online enticement](https://www.wsgr.com/en/insights/new-minor-safety-obligations-for-online-services-report-act-expands-child-sexual-exploitation-reporting-requirements.html). Grooming in text chat can therefore trigger it.
 - The report's contents must be [kept for one year](https://www.congress.gov/118/plaws/publ59/PLAW-118publ59.htm), secured and with limited access.
 - For services under 100 million monthly users, knowing and wilful failure to report costs up to [$600,000 the first time and $850,000 after](https://uscode.house.gov/us/usc/t18/s2258A/).
-- The law [does not demand that a service monitor or search for it](https://www.law.cornell.edu/uscode/text/18/2258A). **[LAWYER]** should approve the written steps, because mishandling the material is itself a crime.
+- The law [does not demand that a service monitor or search for it](https://www.law.cornell.edu/uscode/text/18/2258A). We follow the reporting centre's own published steps to the letter, because mishandling the material is itself a crime. **[CHECK]**
 - Cloudflare's [scanning tool](https://developers.cloudflare.com/cache/reference/csam-scanning/) checks cached content against known lists. It [hashes images](https://developers.cloudflare.com/cache/changelog/), so it adds little without player images and cannot read chat.
-- **Take It Down Act.** Since 19 May 2026, covered platforms must [remove intimate images shared without consent within 48 hours](https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act) of a valid request. The law covers services that [primarily host user content](https://www.law.cornell.edu/uscode/text/47/223a), and the regulator names gaming platforms, with the same $53,088 maximum. The [law itself](https://www.congress.gov/119/plaws/publ12/PLAW-119publ12.htm) **[opened]** leaves out services made mostly of the provider's own content where chat is a side feature. That is a good argument for us, though untested. A text-only game has little to remove, but the form is cheap. **[LAWYER]** to confirm.
+- **Take It Down Act.** Since 19 May 2026, covered platforms must [remove intimate images shared without consent within 48 hours](https://www.ftc.gov/business-guidance/resources/complying-take-it-down-act) of a valid request. The law covers services that [primarily host user content](https://www.law.cornell.edu/uscode/text/47/223a), and the regulator names gaming platforms, with the same $53,088 maximum. The [law itself](https://www.congress.gov/119/plaws/publ12/PLAW-119publ12.htm) **[opened]** leaves out services made mostly of the provider's own content where chat is a side feature. That is a good argument for us, though untested. A text-only game has little to remove, but the form is cheap, so we have one.
 - **Section 230** generally protects a service from liability for what players write **[M]**. Repeal bills exist, including one with a [31 December 2026 end date](https://www.congress.gov/119/bills/hr6746/BILLS-119hr6746ih.htm); the last action found was its introduction in December 2025, so nothing suggests protection ends then. Check on 1 January 2027.
 
 ### Copyright takedowns
@@ -104,7 +104,7 @@ Two duties have no size test that we found:
 
 - Micro and small firms, with [fewer than 50 staff and no more than €10 million](https://actonline.org/wp-content/uploads/Digital-Services-Act-Explainer-for-Members_Final-002.pdf), skip [most platform duties](https://streamlex.eu/articles/dsa-en-art-19/) and [yearly transparency reports](https://www.akos-rs.si/en/digital-services/explore/for-service-providers/translate-to-english-izjeme-za-mikro-in-majhne-ponudnike).
 - They still owe the [basic hosting duties](https://prighter.com/resources/laws/dsa/quick-access): contact points (Articles 11 and 12), clear terms (14), a notice route (16), reasons for each removal (17) and reports of serious crime (18).
-- A non-EU service must also name an [EU legal representative](https://www.bipt.be/operators/publication/providers-of-intermediary-services-without-an-establishment-in-the-eu-appointment-of-a-legal-representative); no small-firm exemption was found. This is separate from the GDPR one. **[LAWYER]**
+- A non-EU service must also name an [EU legal representative](https://www.bipt.be/operators/publication/providers-of-intermediary-services-without-an-establishment-in-the-eu-appointment-of-a-legal-representative); no small-firm exemption was found. This is separate from the GDPR one. **[CHECK]**
 - **Proposed KIDS Act.** On 17 September 2026 the Commission [proposed new child safety rules that cover online games](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A52026PC0681). Other users could not [contact a minor directly without approval](https://www.jonesday.com/en/insights/2026/11/eu-kids-act-minimum-age-15-safebydefault-design-and-mandatory-age-verification), and a game would either protect every player as a minor or check ages. It is not law and may change. **[opened]** The [proposal](https://data.consilium.europa.eu/doc/document/ST-13321-2026-INIT/en/pdf) gives small firms no exemption, does not accept a typed birthday, and would forbid punishing players for not returning regularly, so avoid daily streaks. It would apply six months after becoming law; Parliament's changes are [due by 16 February 2027](https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0286(COD)).
 - **The safe design for both.** No direct messages from anyone who isn't a friend, for every player not shown to be an adult, not only for those who say they are 16 or 17.
 
@@ -125,10 +125,10 @@ Two duties have no size test that we found:
 ### Card games and ratings
 
 - US courts found purchasable chips with no cash value to be ["a thing of value"](https://law.justia.com/cases/federal/appellate-courts/ca9/16-35010/16-35010-2018-03-28.html), making a casino app illegal gambling in Washington State. The court [left the free-chips argument undecided](https://www.beneschlaw.com/insight/no-win-situation-the-ninth-circuit-finds-mobile-casino-applications-can-be-gambling-despite-no-cash-out-mechanism/). Free chips look much safer, but no ruling on them was found. In February 2026 the state [sued two makers over 16 casino apps](https://www.atg.wa.gov/news/news-releases/ag-s-office-sues-illegal-gambling-apps-have-taken-more-225-million), so it is actively enforcing.
-- Later payments change this. If any money ever buys something convertible to game money, cards must be reviewed again. **[LAWYER]**
+- Later payments change this. If any money ever buys something convertible to game money, cards must be reviewed again. **[CHECK]**
 - Australia requires [R 18+ for simulated gambling](https://www.classification.gov.au/about-us/media-and-news/news/new-mandatory-minimum-classifications-gambling-games-content) in games classified since 22 September 2024. Its guidance says this [covers a small gambling feature inside a role-playing game, whatever the currency](https://www.classification.gov.au/sites/default/files/documents/game-guidelines-for-gambling-like-content-faq.pdf).
 - PEGI has rated games that teach or glamorise gambling 18, though a poker-themed game was [cut from 18 to 12 on review](https://gameranx.com/updates/id/529938/article/pegi-changes-balatro-rating-from-18-to-12-as-they-revise-their-rules-around-depictions-of-gambling/). Since June 2026, chat [without blocking or reporting also means PEGI 18](https://www.lewissilkin.com/insights/2026/03/18/pegi-announces-major-update-to-age-rating-criteria-what-games-businesses-need-to-102mn9y).
-- **Violence.** The world is very violent on purpose ([TONE](../TONE.md)). PEGI rated both *Red Dead Redemption* games 18, partly for [violence against defenceless characters](https://pegi.info/search-pegi?q=Red+Dead+Redemption) (opened for [death.md](death.md)). On our reading, a rated version of this game could get the same, which would sit badly with 16+. The web version carries its own plain content note and no rating (D58), so this matters for a store version, or for any country that requires a rating. **[LAWYER]**
+- **Violence.** The world is very violent on purpose ([TONE](../TONE.md)). PEGI rated both *Red Dead Redemption* games 18, partly for [violence against defenceless characters](https://pegi.info/search-pegi?q=Red+Dead+Redemption) (opened for [death.md](death.md)). On our reading, a rated version of this game could get the same, which would sit badly with 16+. The web version carries its own plain content note and no rating (D58), so this matters for a store version, or for any country that requires a rating. **[CHECK]**
 - US ratings are [voluntary, though stores often require one](https://www.esrb.org/faqs/).
 
 ### Names
@@ -141,26 +141,26 @@ Two duties have no size test that we found:
   - Not searched: consoles, the Epic store, web addresses and registers outside the US.
 - **"Dollars Desert".** "Dollars" is the common name of [Sergio Leone's film trilogy](https://www.wikipedia.org/wiki/Dollar_trilogy). A single film title [cannot normally be registered](https://www.uspto.gov/trademarks/laws/title-single-work-refusal-and-how-overcome-refusal) in the US; a series title can. "A Fistful of Dollars" was [registered for clothing, toys and video game machines](https://tsdr.uspto.gov/statusview/sn79144794), but that was cancelled in 2022. MGM's [registration for slot machines](https://tsdr.uspto.gov/statusview/sn78099600) was cancelled in November 2025 **[opened]**. "The Man With No Name" is [still live for clothing](https://tsdr.uspto.gov/statusview/sn79144793), so keep it off merchandise.
 - One word is weak ground for a claim, but "Dollars" beside a three-way graveyard standoff and Morricone-style music invites a story of copying. The film's producers do sue: they fought over a look-alike character in *Rango* and [lost at every level](https://www.advant-nctm.com/en/news/when-a-fictional-character-becomes-identified-with-the-actor-the-italian-supreme-court-on-the-limits-of-copyright-protection-for-the-man-with-no-name), ending in Italy's Supreme Court on 1 May 2026. That helps general western types. It does not clear copying a scene, music or a title.
-- Homage is welcome and copying is not: [TONE](../TONE.md#homage) has the test. Ponchos, cigars, black towers and nooses are common to the genre, and ours to use in our own way. Keep "Sad Hill", "Dark Tower" and film, character or composer names out of the game and its adverts. **[LAWYER]** should see the standoff arena beside the film scene, and any figure in a poncho with a cigar.
+- Homage is welcome and copying is not: [TONE](../TONE.md#homage) has the test. Ponchos, cigars, black towers and nooses are common to the genre, and ours to use in our own way. Keep "Sad Hill", "Dark Tower" and film, character or composer names out of the game and its adverts.
 
 ### Business form and insurance
 
 - A sole proprietor has [unlimited personal liability](https://www.sba.gov/business-guide/launch-your-business/choose-business-structure). An LLC is a [separate legal entity](https://www.chase.com/business/knowledge-center/start/sole-proprietorship-vs-llc) and needs its own bank account. It does not cover the owner's own wrongful acts **[M]**.
 - Game studios commonly combine [cyber, technology errors and media liability cover](https://www.marketresearch.com/LP-Information-Inc-v4134/Global-Games-Developer-Publisher-Insurance-44899206/). General policies [may leave gaps](https://webiis08.mondaq.com/unitedstates/data-protection/341976/pax-dev-insurance-101-for-video-game-developers-and-publishers).
 
-**Take these to the lawyer:**
+**What we decided ourselves** (D74). Each can change when a rule or the facts do:
 
-1. Which state should the LLC be in, and how do the domain, code and accounts move into it?
-2. Who owns work made largely by AI agents? The Copyright Office says [prompts alone do not make the user an author](https://www.copyright.gov/newsnet/2025/1060.html), and the Supreme Court [declined to review the human-author rule](https://www.hklaw.com/en/insights/publications/2026/03/the-final-word-supreme-court-refuses-to-hear-case-on-ai-authorship) in March 2026. Parts of the game may have no copyright, so keep records of human design, writing and editing.
-3. What would New York's Safe by Design Act need from us: an outside age check, no private channel between players, or staying closed there? Are party and posse chat "private"? Do Vermont, Nebraska and South Carolina reach a free game with no revenue?
-4. Is 16+ with a typed birthday reasonable, and what if a player admits to being younger?
-5. Is country blocking by IP address effective enough to keep UK and EU duties away?
-6. Are the terms enforceable by a tap, including against 16 and 17-year-olds, and do arbitration and liability limits hold?
-7. Are the NCMEC steps safe?
-8. Is the title clear, and are the standoff arena and any poncho-and-cigar figure far enough from the films?
-9. Is a very violent game, with blood and hangings, sound at 16+ with only our own content note? That includes a player leaving another on a rope, which needs a yes beforehand (D69).
-10. Do wanted posters that name real players, or show an alias (D68), raise a privacy or defamation problem?
-11. Does [the patent named in death.md](death.md#risks) touch outlaws who rise by killing players?
+1. **Company.** An LLC in the owner's home state, unless there is a reason for another. Domain, code and accounts move into it by a signed one-page transfer.
+2. **Work made by AI.** The Copyright Office says [prompts alone do not make the user an author](https://www.copyright.gov/newsnet/2025/1060.html), and the Supreme Court [declined to review the human-author rule](https://www.hklaw.com/en/insights/publications/2026/03/the-final-word-supreme-court-refuses-to-hear-case-on-ai-authorship) in March 2026. Parts of the game may have no copyright. We keep records of human design, writing and editing.
+3. **New York** stays closed. It opens when we have an age check that its Safe by Design Act accepts, or when nothing private is left between players. Vermont, Nebraska and South Carolina are read again before the open beta. **[CHECK]**
+4. **Age.** 16 and over with a typed birthday, in the places we open. A player who admits to being younger is closed out and their data deleted.
+5. **Countries** are blocked by IP address, and the terms say where the game is open.
+6. **Terms** are agreed by a tap, in plain words, and don't lean on arbitration or on clauses against 16 and 17-year-olds.
+7. **Child safety reports** follow the reporting centre's own steps, after we have registered. **[CHECK]**
+8. **The title** is searched by us in the public registers, with two spares ready. The standoff yard and any poncho-and-cigar figure pass the two questions in [TONE](../TONE.md#homage).
+9. **Violence.** 16 and over, with our own content note. The rope between players is on for everybody (D69).
+10. **Wanted posters** show the character's name (D68). It is made up, and the name rules refuse a real person's.
+11. **The patent** named in [death.md](death.md#risks): we read its claims before outlaws get any rank for killing players.
 
 **Ask the insurer about:** defamation by players, copyright, breaches, regulator fines, minors, AI-made content and foreign claims.
 
@@ -168,7 +168,7 @@ Two duties have no size test that we found:
 
 - **Age gate.** Typed month and year, nothing pre-filled, no hint of the required age. *Test: every field starts empty; an under-16 answer creates no account or server record; going back or reloading in the same browser does not allow a second try.*
 - **Minimal age storage.** Keep only the month a player turns 18, then delete it. *Test: no full birth date in database or logs.*
-- **Teen defaults.** For 16 and 17: free text and private messages only with mutual friends, profile private, card tables closed, wanted posters under an alias, optional analytics off. Adults are offered the same alias setting, so an alias tells nobody an age. *Test: server refuses each, even from a changed client; an unconnected adult cannot message, open the profile, or answer something the minor wrote; minors are never suggested to adults; no optional analytics event is sent for a minor.*
+- **Teen defaults.** For 16 and 17: free text and private messages only with mutual friends, profile private, card tables closed, optional analytics off. *Test: server refuses each, even from a changed client; an unconnected adult cannot message, open the profile, or answer something the minor wrote; minors are never suggested to adults; no optional analytics event is sent for a minor.*
 - **Content note.** Strong violence, blood, death, hanging, alcohol, tobacco, gambling with game money, and chat with others. The wording is in [death.md](death.md). *Test: everybody sees it on the title page before play; it names no age, because the age question comes later; it says that it is our own advice and not an official rating.*
 - **Accessible chat.** Screen reader labels, keyboard use, scalable text, enough contrast. *Test: a player can read, send, report and block using only a phone's screen reader.*
 - **Underage reports.** *Test: "under 16" is a report reason; a confirmed case locks the account and deletes its data under a written schedule.*
@@ -184,7 +184,7 @@ Two duties have no size test that we found:
 - **Download and delete my data.** *Test: self-service; deletion replaces names in graves (other people's too), songs, newspapers, posters, records of killings and logs; trade records keep only an anonymous reference.*
 - **Retention jobs.** Suggested: chat 30 days unless reported, IP addresses 30 days, moderation records one year. *Test: automated checks find nothing older.*
 - **Closed money loop.** *Test: no path in or out for money, codes or gifts; terms ban real-money trading.*
-- **Documents.** Terms, privacy notice, community rules, copyright policy, retention policy, cookie list, risk assessments. *Test: linked from sign-in and settings; versioned; changes ask for a fresh yes.* **[LAWYER]** reviews the first two.
+- **Documents.** Terms, privacy notice, community rules, copyright policy, retention policy, cookie list, risk assessments. *Test: linked from sign-in and settings; versioned; changes ask for a fresh yes.*
 - **Chat kill switch.** *Test: the owner can stop all free text in under a minute from a phone; the game stays playable with set phrases.*
 
 ## Risks and traps
@@ -204,7 +204,7 @@ Two duties have no size test that we found:
 - Whether the Take It Down Act's exception for side chat covers this game. No ruling or guidance was found.
 - Whether a free browser game must be classified in Australia at all, and what a German rating would be.
 - Whether our title is free to use. No full trademark search was done, and no foreign register was checked.
-- Costs of representatives, lawyers and insurance.
+- Costs of representatives and insurance.
 - Rules in Canada, Asia and elsewhere.
 - Not re-checked in the second pass: insurance, company form, US ratings, the poker game's PEGI change, the FAR series, the UK toolkit links and the points still marked **[M]**.
 

@@ -1,6 +1,6 @@
 # Building and running the game
 
-Researched 30 December 2026. Pages could not be opened, so facts come from search extracts, including Cloudflare's documentation search. "Judgement" marks my own view. Legal points are leads for a lawyer, not advice.
+Researched 30 December 2026. Pages could not be opened, so facts come from search extracts, including Cloudflare's documentation search. "Judgement" marks my own view. Legal points are our own reading, not advice.
 
 ## Decisions
 
@@ -167,7 +167,7 @@ Progress is wiped after steps 1 and 2, with 14 days' notice, and never from the 
 - Any classifier's error rate on game chat, and whether Cloudflare would raise its call limits for us. We must measure it.
 - How many simulated players fit on one free runner.
 - Four minor points were not rechecked: Tiled's format page, KTX2 against JPEG download size, the comment-started job warning, and the Blender link reports.
-- How UK, EU and US rules apply to this game. That needs a lawyer.
+- How UK, EU and US rules apply to this game. We read them country by country before opening there (D74).
 - The full text of Synty's and other paid licences. I saw extracts only.
 
 Checked: 2026-12-30, 72 claims checked, 24 corrected. Questions left open were then researched again from opened pages the same day.

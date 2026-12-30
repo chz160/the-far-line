@@ -85,7 +85,7 @@ You arrive with a ticket and a gap where your past should be. Never explain the 
 - Characters may notice: "I dug that hole myself." They never explain it, and nobody calls the player immortal.
 - The train, the ticket and Harrow are never offered as the reason.
 - It happens to players only. Everyone else who dies stays dead. The one exception is the standoff: a labelled drifter shot in one is back in the yard for the next match, as a player is, and nobody can explain that either.
-- What it costs and how it plays is in [research/death.md](../research/death.md), for the owner to confirm.
+- What it costs and how it plays is in [research/death.md](../research/death.md).
 
 ## Rare visitors
 Appear without warning, never on a schedule, never needed for the story: **the Devil** (courteous, always loses the first hand), **the Photographer** (whose pictures show who is missing), **the Salesman** (sells things you have already lost), **the Horse With No Rider**, **the Boy With the Wet Posters** (pastes up notices for things that have not happened yet, and will not say who ordered them).

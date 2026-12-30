@@ -41,8 +41,8 @@ You do things and become known for them: gunslinger, outlaw, drifter, builder, g
 Low-poly 3D, flat colours and hard ink-black shadows. A high camera in normal play drops to the ground and goes widescreen for a standoff. Each region has one bold palette.
 
 ### Danger
-- Death is common, for everyone. What it costs a player is set out in [research/death.md](research/death.md), for the owner to confirm.
-- In the Territory players can attack each other, because its law leaves visitors to themselves. Everywhere else, fighting another player needs consent.
+- Death is common, for everyone. What it costs a player is set out in [research/death.md](research/death.md).
+- In the Territory players can attack each other, because its law leaves visitors to themselves. Everywhere else, both have to agree to a fight. Whoever carries one of the six named guns can be attacked anywhere, by anybody.
 - Attackers get wanted posters, whether they kill or not. Fighting back is never a crime. Bounties must never pay out in a way friends can farm. The penalty is a fine, jail and the loss of anything stolen. Honest goods are never taken.
 - Shots graze and splinter and wear down *grit*, which is luck. When it runs out, the next hit kills or wounds, and a second always kills.
 

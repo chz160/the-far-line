@@ -28,7 +28,7 @@ Being dead is not the same as being forgotten. A dead man who is talked about is
 
 ## The shape of the world
 
-The Territory sits in the middle. The railroad loops around it, and other players can't shoot you on the loop without your consent. So every shortcut is a gamble. The Far Line is the one track that runs on past the edge of the map. Mesas and mountains should be visible hours before you reach them.
+The Territory sits in the middle. The railroad loops around it, and other players can't shoot you on the loop unless you agreed to the fight, or carry a named gun. So every shortcut is a gamble. The Far Line is the one track that runs on past the edge of the map. Mesas and mountains should be visible hours before you reach them.
 
 Working size is about 3,000 by 2,000 tiles: 15 minutes to run across at RuneScape's speed.
 

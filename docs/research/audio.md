@@ -176,7 +176,7 @@ The contract needs:
 - Separate layers, dry recordings, note files, tempo map and project files.
 - Use in game, trailers and soundtrack; credit; revisions; stage payments.
 - A promise of originality, a list of sample libraries, and no generated music without written consent.
-- Any royalty society membership. ASCAP members can give a [direct licence](https://www.ascap.com/help/ascap-licensing); ask for one covering play in the game, and ask a lawyer about composers in other countries.
+- Any royalty society membership. ASCAP members can give a [direct licence](https://www.ascap.com/help/ascap-licensing); ask for one covering play in the game. A composer in another country signs the same transfer of rights.
 
 ### Style against copying
 
@@ -227,7 +227,7 @@ The contract needs:
 - Delay added by current phones between a touch and the server hearing of it.
 - Prices for sound effects work. We found none we trust.
 - How sample companies treat separate layers in a browser game. Ask each in writing.
-- Whether a US game score always qualifies as a commissioned "work made for hire", and how authors' personal rights apply abroad. Ask a lawyer.
+- Whether a US game score always qualifies as a commissioned "work made for hire", and how authors' personal rights apply abroad.
 - Whether music in a browser game counts as public performance, any royalty society fees, and prices for whistlers.
 - Whether a two-bar motif is long enough to be protected on its own.
 

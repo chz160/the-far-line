@@ -484,9 +484,28 @@ Thirty people. The region files have fuller entries, and [NATIONS.md](NATIONS.md
 
 ---
 
-## Six named guns for version 1
+## The six named guns
 
-A flaw is part of the gun and can't be crafted away. Any player can earn any of them. None is stronger than a well-made plain gun of its class.
+There is one of each. Not one for each player: one. Everybody knows their names, and somebody has them. A named gun is no stronger than a well-made plain gun of its class. It is only the most famous thing you can have in your hand.
+
+**The price.** Whoever carries one can be attacked by anybody, anywhere, at any time, and no marshal minds. It can't be banked, sold or sent. Halloran won't hold one at the gate, and a white token does nothing for whoever carries it. In short, the Territory goes where you go: you lose what you would lose there. When you go down, whatever put you there, it lies on your body, and then in your grave, until somebody takes it. Nobody carries more than two. Somebody who has two and finds a third may swap. Stay away for fourteen days and it is stolen, and an outlaw somewhere has a new gun and is telling people about it.
+
+**The history.** The gun keeps every name: who had it, for how long, and how they lost it. The list is the point. *D73 in [DECISIONS](../DECISIONS.md).*
+
+| Gun | What people say about it | Flaw | Had by, on the first day |
+|---|---|---|---|
+| **Tell My Mother**, a revolver | The first man it killed was nineteen, at a card table. He said it twice, and nobody there knew her name. The man who shot him cut the words into the barrel. Eleven people have asked him about them since. He shot ten | The trigger is so light that it sometimes fires before you mean it to | The eleventh, Dewey Strickland. Mudwater Hills |
+| **Late Thunder**, a long rifle | An Upper Counties sharpshooter carried it in the Counties War. At eleven hundred yards the man is dead before the sound gets there. The sharpshooter counted the gap aloud. His daughter says that he did it in his sleep for twenty years | The smoke hangs in the air and shows everybody where you are | Lettie Kincaid, who does not count. Mudwater Hills |
+| **Thirty Pieces**, a carbine | Thirty silver dollars are hammered into the stock. The Railway paid them to a man for telling it where his friend slept. The friend's sister did the silverwork, and brought it to him muzzle first | It shines. Whoever carries it can't hide, by day or by night | Bram Loveless, who has tried mud. The Bonelight |
+| **Old Testament**, a double-barrel | A preacher carried it after nine men burned his church with the congregation inside. He found all nine. He read to each of them first, and did not skip the long parts | It always fires both barrels | Absalom Creed, who can't read. The Bonelight |
+| **Widow's Arithmetic**, a heavy single-shot rifle | Fourteen men came to a farm for one. His widow cut fourteen notches, one at a time, over six years. One has been filed off again. He was not one of them | Reloading takes twice as long as it should | Corliss Sayer, who has added none and says so. The Territory |
+| **Amen**, a pocket pistol | A hangman's. He kept it in his sleeve for the ones the rope did not finish. Nobody has ever said anything after it | It holds one bullet | Zillah Vesper, who doesn't talk either. The Territory |
+
+---
+
+## Six story guns for version 1
+
+Smaller names, with a story each. A flaw is part of the gun and can't be crafted away. Every player can earn their own copy of each, and it is safe when they are killed. None is stronger than a well-made plain gun of its class.
 
 | Gun | Maker | History | Flaw |
 |---|---|---|---|
