@@ -1,9 +1,9 @@
 {
  "name": "Big Grass",
- "summary": "Cattle country. The grass is taller than a dog and shorter than a horse, and you can watch your next appointment coming for an hour. People here agree on nothing about water and everything about manners. Thirty years ago a range war ended without anyone winning. A town was built to make peace, and that town is now missing. The cattle remember the way to it. The people say they don't.",
+ "summary": "Cattle country. The grass is taller than a dog and shorter than a horse, and you can watch your next appointment coming for an hour. People here agree on nothing about water and everything about manners. The western half belongs to the Tolvat, who let it by the season and count the cattle themselves. Thirty years ago a range war ended without anyone winning. A town was built to make peace, and that town is now missing. The cattle remember the way to it. The people say they don't.",
  "approach": "By rail you come down out of the Mudwater cuttings and the walls of the valley simply stop. Passengers go quiet, then somebody makes a remark about hats. Halter is visible forty minutes before you arrive, first as dust, then as noise. On foot from Fencepost you come in under the last strand of wire, and a dog looks at your boots.",
- "layout": "Three towns and three roads. The Count Road runs from Halter to Halfwater Junction beside the railway. The Wire Road follows the long fence from Halfwater to Fencepost, with the Territory in view on the open side. The Old Drive leaves Halter, passes Thunder Hollow and the Burnt Mile, and heads for a market nobody will name. The Church Without a Town stands at the end of it. The Bone Corral is an hour's walk from Fencepost by daylight. The Long Table sits where the Old Drive comes nearest the road to Coldwater. There are few trees, so landmarks work as signposts. The tallest thing in the region is a windmill.",
- "history": "[Nations: to be created with Native writers] This grass had peoples, roads and law before the first herd was driven onto it, and has them now. That history is not drafted here, and nothing below should be read as the start of the story. The cattle families came in with the railway. The Marshes backed the rails and the Dunns backed the drives. Hollis Cade would not join either side, or the Drovers' Table. In the dry year the quarrel over water became the Line War. It lasted nineteen days. It ended the night the Burnt Mile burned and three people died: Everett Marsh, Walter Dunn, who was seventeen, and a cook called Amos Hobbs who had gone back for the mules. Everyone blamed Cade. Cade said he had not done it, then spent all his money building a town halfway between the two families, with a church, a market and two of every kind of door. He called it Amends. People took that as a confession. The town did well for twenty years. Cade died. Then the storekeeper signed a paper from the Meridian & Far Railway that he understood to be about a siding. The name was sold. The market went, then the street, then the subject.",
+ "layout": "Three towns and three roads. The Count Road runs from Halter to Halfwater Junction beside the railway. The Wire Road follows the long fence from Halfwater to Fencepost, with the Territory in view on the open side. The Tolvat, whose country that is, call it This Side. The Old Drive leaves Halter, passes Thunder Hollow and the Burnt Mile, and heads for a market nobody will name. The Church Without a Town stands at the end of it. The Bone Corral is an hour's walk from Fencepost by daylight. The Long Table sits where the Old Drive comes nearest the road to Coldwater. There are few trees, so landmarks work as signposts. The tallest thing in the region is a windmill.",
+ "history": "The west of the grass is Tolvat, and always has been. They ran horses and sheep on it, dug the well at what is now Halfwater, and put gates on everything. The Old Drive was the salt road then. Orrimay traders and Hessik wool carts used it too, and complained about each other's wheels. The cattle families came in with the railway, as lessees. They pay the Tolvat grass money every season, and it keeps the schools across the wire. They have been saying \"our land\" for so long that the bill still comes as a surprise. The Marshes backed the rails and the Dunns backed the drives. Hollis Cade would not join either side, or the Drovers' Table. In the dry year the quarrel over water became the Line War. It lasted nineteen days. It ended the night the Burnt Mile burned and three people died: Everett Marsh, Walter Dunn, who was seventeen, and a cook called Amos Hobbs who had gone back for the mules. The Tolvat sent a bill for a mile of grass, made out to whoever lit it. Everyone blamed Cade. Cade said he had not done it, then spent all his money building a town halfway between the two families. He paid the Tolvat for the ground in advance and gave the town a church, a market and two of every kind of door. He called it Amends. People took that as a confession. The town did well for twenty years. Cade died. Then the storekeeper signed a paper from the Meridian & Far Railway that he understood to be about a siding. The name was sold. The market went, then the street, then the subject. The Tolvat land office in Steddar still has the receipt for the ground. There is a smooth place on it where the tenant should be.",
  "forgetting": "Herds follow trails to towns that are no longer there. A trail boss counts nine hundred head out of Halter and finds them at dawn standing in a neat line, facing nothing, waiting for a gate. People cover for it. They say the cattle are stupid. Ask why the Old Drive is worn so deep and they talk about the weather. Near the church the crickets stop in a square, four streets by three.",
  "dangers": [
   "Stampedes, which show as a dust line on the horizon a full minute early",
@@ -25,7 +25,7 @@
  "goods": [
   "Beef, hides and tallow",
   "Saddle horses and draught horses",
-  "Rope, tack and branding irons",
+  "Rope, tack, branding irons and Tolvat locks",
   "Fence wire, sold by the mile and stolen by the yard",
   "Butter and milk for the Mudwater train",
   "Pie",
@@ -42,7 +42,7 @@
  "music": "Harmonica, slow strings, brushed hoof percussion, and a long gap before anyone comes in. The key is G mixolydian at 76 bpm for walking and 112 bpm for a drive. The main motif is four notes: up a fifth, up a second, then a slow fall of a fourth that is held too long, like someone looking at a horizon. Halter adds a fast repeated two-note figure on a muted fiddle, which is the auction. Halfwater has two melodies a minor third apart that never land together, except on the train whistle. Fencepost has one harmonica and one low plucked string at 60 bpm, with a hammer on beat three. Along the Old Drive the walking bass keeps turning towards E minor and is pulled back. Near the church the last note of the motif is missing, and the ribbon on screen shows the gap.",
  "phrases": [
   "\"That's a Marsh answer.\" (True, and no help.)",
-  "\"I'll water that when I see it.\" (I don't believe you.)",
+  "\"Two ends and a last day.\" (Get to the point. Taken from Tolvat lease forms.)",
   "\"Going, going, stayed.\" (Said of a guest who won't leave.)",
   "\"He's all gate and no fence.\" (He talks well.)",
   "\"Follow the cow.\" (You are lost, and so am I.)"
@@ -51,12 +51,12 @@
   {
    "name": "Halter",
    "pitch": "The cattle market, where the auction never quite stops. It runs through meals, sermons and at least one birth, for which the bidding on a brown heifer was held for almost a minute.",
-   "layout": "One round auction ring with the town built around it like benches. Eight pens lie to the east, joined by plank walkways above the cattle, and most people cross town that way. The livery is long and low on the west side. The rail platform is level with a cow, not a passenger, so everyone steps down. The bank faces the ring so the banker can see who is bidding.",
+   "layout": "One round auction ring with the town built around it like benches. Eight pens lie to the east, joined by plank walkways above the cattle, and most people cross town that way. The livery is long and low on the west side. The rail platform is level with a cow, not a passenger, so everyone steps down. The bank faces the ring so the banker can see who is bidding. The grass window faces it too, so the Tolvat can see who has bought cattle and not mentioned it.",
    "services": [
     "Cattle and horse auction, which is also the region's player market",
     "Livery and horse breeding",
     "Saddler and smith",
-    "Bank",
+    "Bank, and beside it the grass window, where Dravit Stenn takes the Tolvat rents and corrects the family's own count of its cattle",
     "The Gavel saloon, with card tables",
     "Drive board, where trail crews hire",
     "Horse doctor",
@@ -164,7 +164,7 @@
    "services": [
     "Wire, staples and timber at the lowest price in the region",
     "The Strand, a saloon with one side open to the weather",
-    "Smith and gun repair",
+    "Smith and gun repair, by Nathan Brough, who makes gate hinges for a town that has one gate and sells the rest across the wire",
     "Last bank box before the Territory",
     "Guides, escorts and one honest warning",
     "Kennel, occupied by choice"
@@ -188,7 +188,7 @@
    "people": [
     "Milo Teasdale, who guides people into the Territory, and is also what they are being guided past.",
     "Zadie Crowe, runs the Strand and keeps a slate of who went out, with a space beside each name for who came back.",
-    "Nathan Brough, smith, who makes gate hinges for a town that has one gate.",
+    "Sabrit Tove, Tolvat road warden, twenty-three, who patrols the far side of the wire and eats at the Strand. She wants to drive a train. She has written to Lin Baozhen four times and had back four lists of corrections, which she has framed and hidden from her mother, who wants every gate shut and the railway gone. \"There's a bell on the wire. In all these years not one of you has rung it. You just stand there being brave.\"",
     "Vashti Coe, retired brand clerk, who walks with a white stick and changes the subject."
    ],
    "fade": {
@@ -212,7 +212,7 @@
    "name": "The Bone Corral",
    "see": "A round pen with walls of cattle ribs, set upright and wired together, white from a distance and yellow up close. The gate is a jawbone on a leather hinge. A tin sign says 200 HEAD. There is nothing inside but short grass.",
    "question": "What was it built to hold?",
-   "answer": "An audit. In the dry year the Drovers' Table needed two hundred head on this ground to keep the grazing right it claimed over the other cattle families, and all two hundred were dead. The cook, Amos Hobbs, stood the ribs up in a ring and invited the inspector to count. The inspector, a young brand clerk called Vashti Coe, wrote down 200, because nobody had told her they had to be alive. The right holds for as long as somebody counts it once a year. The count is now one short.",
+   "answer": "An audit. In the dry year the Drovers' Table needed two hundred head on this ground to keep the grazing right it claimed over the other cattle families, and all two hundred were dead. The cook, Amos Hobbs, stood the ribs up in a ring and invited the inspector to count. The inspector, a young brand clerk called Vashti Coe, wrote down 200, because nobody had told her they had to be alive. The Tolvat, who own the ground, held their own count that week. They got none, and charged for none. Among the cattle families the right holds for as long as somebody counts it once a year. The count is now one short.",
    "connects": [
     "Fencepost",
     "The Drovers' Table",
@@ -260,7 +260,7 @@
    "name": "The Burnt Mile",
    "see": "A black strip a mile long and forty paces wide, with straight edges. The grass on both sides is waist high. On the strip there is ash, some fence stakes, and three plain markers.",
    "question": "Who lit it?",
-   "answer": "Both sides, each believing it was putting a fire out. On the last night of the Line War a rumour of fire reached the Marshes and the Dunns within the same hour. Each family lit a backfire to stop the other's. There was no first fire. The two backfires met in the middle, with three people between them. Hollis Cade was only the man who rode to warn them. Nothing regrows because each family reseeds the strip every spring, and each pulls up the other's seedlings as an insult.",
+   "answer": "Both sides, each believing it was putting a fire out. On the last night of the Line War a rumour of fire reached the Marshes and the Dunns within the same hour. Each family lit a backfire to stop the other's. There was no first fire. The two backfires met in the middle, with three people between them. Hollis Cade was only the man who rode to warn them. The grass was Tolvat, let to both families, and the bill for it has come every spring since with the interest added. Each family thinks it is the only one that knows who should pay. Nothing regrows because each family reseeds the strip every spring, and each pulls up the other's seedlings as an insult.",
    "connects": [
     "Church Without a Town",
     "The Drovers' Table",
@@ -426,9 +426,9 @@
   },
   {
    "name": "The Kept Hailstone",
-   "see": "A turf cellar with an admission sign. Inside, in straw, is a hailstone the size of a saddle. A pencil line on the wall marks how big it was last year. It was smaller.",
+   "see": "A turf cellar with an admission sign. Inside, in straw, is a hailstone the size of a saddle. A pencil line on the wall marks how big it was last year. It was smaller. Kassin Olla, a Hessik ice carter, found it on his round. He sells ice for a living and calls it unfair competition.",
    "question": "Why is it growing?",
-   "do": "Pay a nickel and chip off a piece. Ice keeps meat fresh for Cooking and brings down a fever for Doctoring.",
+   "do": "Pay Olla a nickel and chip off a piece. Ice keeps meat fresh for Cooking and brings down a fever for Doctoring. He would like you to take a bigger piece.",
    "connects": [
     "Coldwater"
    ],
@@ -447,9 +447,9 @@
   },
   {
    "name": "The Walking Boundary",
-   "see": "A boundary stone at the front end of a long furrow. It has moved nine feet since spring. Both neighbours have an alibi and a grudge.",
+   "see": "A Tolvat lease stone at the front end of a long furrow, with a number cut in it. It has moved nine feet since spring. The tenants on either side each have an alibi and a grudge. Dravit Stenn, who has ridden out from the grass window with a tape, has a sandwich.",
    "question": "Who pushes it?",
-   "do": "Measure the drift with the Tracking skill, then set the stone back where one neighbour wants it, or the other, or where the furrow began.",
+   "do": "Measure the drift with the Tracking skill, then set the stone back where one tenant wants it, or the other, or where the furrow began. Dravit writes down whichever you choose and charges both of them for the nine feet.",
    "connects": [
     "Slowly",
     "Halfwater Junction"
@@ -458,9 +458,9 @@
   },
   {
    "name": "The Snake Letter Box",
-   "see": "A letter box on a post, with a rattlesnake in it. The carrier put her there to stop people reading each other's post. Her name is Registered.",
+   "see": "A letter box on a post, with a rattlesnake in it. The carrier put her there to stop people reading each other's post. Her name is Registered. Sabrit Tove has her railway letters sent here on purpose, because her mother will not go near the box.",
    "question": "How does the carrier get the letters out?",
-   "do": "Lift her out with the stick provided and take a delivery job from the bundle beneath. Steady hands matter more than speed.",
+   "do": "Lift her out with the stick provided and take a delivery job from the bundle beneath. Steady hands matter more than speed. Carry Sabrit's to her at Fencepost and she reads you the corrections aloud, with pride.",
    "connects": [
     "Echo Post Office",
     "Fencepost"
@@ -667,9 +667,9 @@
   },
   {
    "name": "The Swallowed Buggy",
-   "see": "A round sinkhole with a smart black buggy sitting upright at the bottom. There is a lunch basket on the seat. The bread is fresh.",
+   "see": "A round sinkhole with a smart black buggy sitting upright at the bottom. There is a lunch basket on the seat. The bread is fresh. Marelle Ayle, an Orrimay insurer in a good striped jacket, stands at the edge with a form. Her firm covers boats. She has ruled that it sank.",
    "question": "Whose lunch?",
-   "do": "Climb down on a rope and bring up what you can before the edge gives. The Building skill lets you brace it and take your time.",
+   "do": "Climb down on a rope and bring up what you can before the edge gives. The Building skill lets you brace it and take your time. Marelle pays salvage on anything you land, and wants the lunch entered as cargo.",
    "connects": [
     "The Bottomless Claim",
     "Thunder Hollow"
@@ -728,7 +728,7 @@
    "name": "The Third Rope",
    "where": "On the lip of the well at Halfwater Junction, under the painted line.",
    "found_by": "Two grooves are worn in the stone by the two ropes. Clean the paint and there is a third, deeper and older. Stand in it, look where a rope would run, and you are looking at the signal box. Ask Abel why he limps on his left foot only when it rains.",
-   "truth": "The deed gives the well to whoever keeps the signals. That is Pim, who has never been told, because both families are afraid he would be fair about it.",
+   "truth": "The Tolvat dug the well, and the third groove was worn by their well-keeper. The signal box stands where her hut did. When the railway came they gave the well to whoever keeps the signals, because the clerk who drew up the deed had met both families. That is Pim, who has never been told, because both families are afraid he would be fair about it.",
    "reward": "Pim lends you a brass guard's whistle that brings your horse from any distance. Water is free from both buckets.",
    "connects": [
     "Halfwater Junction",
@@ -740,7 +740,7 @@
    "name": "The Five O'Clock Cut",
    "where": "The third post out from Fencepost, on the inside of the wire.",
    "found_by": "The cut ends of the wire are always bent outward, so the cutter stands inside. Each has the same small nick on one side. Borrow Ansel's pliers for any job and look at the jaw.",
-   "truth": "Ansel cuts his own fence every night. He believes that a town with nothing to mend is finished, and he has one winter's evidence.",
+   "truth": "Ansel cuts his own fence every night. He believes that a town with nothing to mend is finished, and he has one winter's evidence. Sabrit Tove has watched him from the other side for two years. She enters it in the wardens' log as wind.",
    "reward": "Staple walks with you for an hour a day and barks once before an ambush in the Territory.",
    "connects": [
     "Fencepost",
@@ -827,7 +827,7 @@
    "where": "The Bone Corral, on the side away from the road.",
    "found_by": "The sign says 200 HEAD. Tie a thread to each post of rib as you count and you finish at 199, beside an empty socket. Vashti Coe at Fencepost walks with a white stick that has a slight curve to it.",
    "truth": "Vashti was the inspector. She took a rib the day she worked out what she had signed, so she could end the grazing right if the Drovers ever deserved it. She has not decided yet.",
-   "reward": "Vashti hands over the rib. Put it back, keep it, or return it to her, and settle whether the Drovers' Table can go on claiming this right against the other cattle families. It settles nothing about whose land it is. [Nations: to be created with Native writers]",
+   "reward": "Vashti hands over the rib. Put it back, keep it, or return it to her, and settle whether the Drovers' Table can go on using this grazing ahead of the other cattle families. The land is Tolvat either way. The lease has its own count, done by Tolvat clerks on live cattle, and Dravit Stenn moves the rent to whichever name you leave standing.",
    "connects": [
     "The Bone Corral",
     "Fencepost"
@@ -970,9 +970,9 @@
   {
    "name": "Who Lit The Mile",
    "giver": "Honoria Tillery, chair of the Drovers' Table, Halter",
-   "hook": "Honoria wants a line for the Table's history: WHO LIT IT. She already has the line for who to blame. She wants it signed by somebody from outside.",
-   "turn": "Both families confess to you, separately, and each believes it was the only one. There never was a first fire. Hollis Cade had ridden through the smoke to warn them, and he let himself be blamed because it stopped the shooting.",
-   "choice": "Clear Cade by name, and the Table loses face and some of its land. Write that both families lit it, and they must speak to each other. Or write that nobody knows, and the peace holds, on top of a lie.",
+   "hook": "The Tolvat own the grass under the Burnt Mile, and after thirty years they want paying for it. Sabrit Tove has ridden in with the bill, made out to WHOEVER LIT IT. Honoria would like it to go to Hollis Cade, who is dead and cannot object. She wants that signed by somebody from outside.",
+   "turn": "Both families confess to you, separately, and each believes it was the only one. There never was a first fire. Hollis Cade had ridden through the smoke to warn them, and he let himself be blamed because it stopped the shooting. Sabrit does not mind who pays. She minds that the bill has to have a true name on it, and that hers goes underneath.",
+   "choice": "Clear Cade by name, and the Table loses face and pays the bill in grazing it was fond of. Write that both families lit it, and they must split the bill, which means speaking to each other. Or write that nobody knows, and the peace holds, on top of a lie. Sabrit takes the bill home, and it comes back next spring with interest.",
    "lives": [
     "storyteller",
     "gunslinger",
@@ -1070,7 +1070,7 @@
    "giver": "Milo Teasdale, Fencepost",
    "hook": "Milo has sixty head to move into the Territory by dawn and no questions to answer. The pay is good. The cattle have a brand that you look at, and then find you haven't.",
    "turn": "The brand was a family's name, and the Railway bought it along with the farm. The family followed the herd here on foot. They know the cows one by one, and cannot say whose they are.",
-   "choice": "Finish the job and be paid. Turn the herd round, give it back and fight Milo's buyers at the wire. Or cut them a new brand at the Marking Fire, which makes the herd theirs in law and means they must choose what to be called.",
+   "choice": "Finish the job and be paid. Turn the herd round, give it back and fight Milo's buyers at the wire. Ring the bell first and Sabrit Tove comes to hold the Tolvat side, delighted, because nobody ever has. Or cut them a new brand at the Marking Fire, which makes the herd theirs in law and means they must choose what to be called.",
    "lives": [
     "outlaw",
     "gunslinger",

@@ -3,7 +3,7 @@
  "summary": "Swamp and pinewood at the low end of the map, where a river arrives and does not leave. The dead here keep their appointments. They are courteous, damp and tired, and they would mostly like to go. The living keep calling them back. Everywhere else in the world the trouble is forgetting. Here it is the other half of the same rule: a memory can be a grip.",
  "approach": "The day train sets you down at Candlewick Halt at dusk. The train is on time by the timetable, and dusk comes early here to meet it. Lin Baozhen has complained about it in writing. You smell pine tar first, then cold water. The road out of the station is a plank causeway with a candle every thirty paces. A boy walks past you counting them aloud, and does not stop to say hello until he reaches a round number.",
  "layout": "A shallow bowl. Pine ridges stand on the north and east, where the ground is dry enough to plough. Candlewick sits on the eastern ridge with the railway. The Pew Road runs west along the slope to Saint Nobody. The Lake Trail from White Pass comes down through the ridge pines. Below all this is the swamp, and through it the river Tarry, wide and brown and nearly still. Gallows Ferry is at the bottom, where the Ferry Road goes into the water and comes out again on the other side. The trails are causeways, so most journeys are lines with something alarming on each side. Skiffs cut the corners.",
- "history": "[Nations: to be created with Native writers] The people whose land this is belong at the start of this account, and it is unfinished without them. Later settlers came for pine tar and stayed for the soil. A fever summer gave them a parish and a saint. Nineteen years ago came the Long Rise. The Tarry was a creek with a ferry on it. A whole river arrived in it in a week, ten feet of water, and never went down. It took the farms, the lower road and the Fairweather Opera House. Most people got out, because twenty-two farmers on their own horses had ridden to warn them. The farmers did not get out. The valley grieved hard, and has gone on doing it. People here say good night to their dead by name, every night. The dead were brought up to answer when spoken to.",
+ "history": "The Tarry was a creek, and the Lower Landings of the Orrimay farmed both sides of it. They had orchards, a brickworks, a rope walk and a ferry. They let the pine ground above to settlers who came for the tar, at one barrel in thirty, and the rent is still paid. Some of the tar people stayed for the soil and some married it. A fever summer gave them all a parish and a saint. Nineteen years ago came the Long Rise. A whole river arrived in the creek in a week, ten feet of water, and never went down. It took the farms, the lower road and the Fairweather Opera House. Most people got out, because twenty-two farmers on their own horses, nine of them Orrimay, had ridden to warn them. The farmers did not get out. The Orrimay of the Lower Landings knew whose river it was by the second morning. It was their own, from the Upper Landings, across the desert. Under Orrimay law the first sixty paces of bank belong to the nation, and the bank had just moved. So they lost their farms and became the landlords of Gallows Ferry in the same week. The Upper Landings want the river back. The Lower Landings have built on it and buried people beside it. The two are suing each other over whether a flood is a theft or a delivery. Ask an Orrimay here about it and you get \"We don't do that one in front of company.\" The valley grieved hard, and has gone on doing it. People here say good night to their dead by name, every night. The dead were brought up to answer when spoken to.",
  "forgetting": "The Hollow hardly forgets anybody, and that is what is wrong with it. A person called back every night cannot leave. After some years they grow thin, then short-tempered, and then they are a revenant, which is grief with its boots on. The Hush does come here, but only in patches, and the patches are very clean: a gap in a row of houses, a hook with no lamp. The local cure is hard to learn. You tell the whole story, including the end, and then you stop calling.",
  "dangers": "Revenants, who can be fought down to nothing but come back the next night unless somebody lets them go. Liar lamps, which lead you off the causeway. Snakes. Bargains, which are always kept. Ambushes at the fords. And the Lodger, which is what people call the thing under the water. It has never been seen whole. It takes hold of a boat and pulls, and it always pulls the same way.",
  "animals": "Herons, bullfrogs, eels, cottonmouths, gar, pine martens, half-wild hogs, ferry mules who will not board after dark, fireflies that blink in threes, and one candle-lit cat. A catfish here can weigh more than a deputy.",
@@ -28,7 +28,7 @@
   {
    "name": "Gallows Ferry",
    "pitch": "A river crossing that takes the living one way and the dead the other. It is named for the road that ran through it to the scaffold on the next rise. Five people rode over on that errand, and the town can tell you all their names. The fare is a nickel. The dead pay in whatever was in their pockets, so the till is mostly buttons.",
-   "layout": "One street of tarred plank houses on stilts, running straight down into the Tarry. Two landings face each other at the bottom. The left one has a bell and a bench. The right one has only a bench, made from the crossbeam of the Mudwater scaffold. Mother Quill would not have it in town until the twelve names were cut along the back. She reads them when the river is slow. The ferry is a flat raft on a rope as thick as a wrist. Behind the street are the skiff sheds, the eel smokehouse and a boarding house called the Dry Bed.",
+   "layout": "One street of tarred plank houses on stilts, running straight down into the Tarry. The two oldest are Orrimay houses, brick below and timber above, with the front door upstairs. They only had to move the doormat. Two landings face each other at the bottom. The left one has a bell and a bench. The right one has only a bench, made from the crossbeam of the Mudwater scaffold. Mother Quill would not have it in town until the twelve names were cut along the back. She reads them when the river is slow. The ferry is a flat raft on a rope as thick as a wrist. Behind the street are the skiff sheds, the eel smokehouse and a boarding house called the Dry Bed.",
    "services": [
     "Ferry crossing",
     "Boarding house",
@@ -56,7 +56,7 @@
    "people": [
     "Dr. Tam Yuk-lin, the doctor, who has a door for each kind of patient and charges the dead double for wasting her evening",
     "Eusebio Rentería, boatbuilder, who signs each skiff on the bottom, where only fish and the unlucky will read it",
-    "Verbena Coates, who runs the Dry Bed and changes the sheets in rooms nobody has paid for",
+    "Verbena Coates, who runs the Dry Bed and changes the sheets in rooms nobody has paid for, and her upstairs lodger Loramy Ismere, Reader for the Lower Landings of the Orrimay, who collects the bank dues at a dollar a stilt and is the reason most houses here have too few",
     "Marshal Ike Treadway, who has arrested the same revenant four times for the same trespass"
    ],
    "fade": {
@@ -154,7 +154,7 @@
    "people": [
     "Rosalind Achebe, stationmaster, who holds the last train until its passengers can see the ground",
     "Lucio Baptiste, fiddle maker, who strings them with whatever the swamp provides and will not discuss it",
-    "Prudence Yeo, owner of the hotel, the bank and the opinion that both are badly run",
+    "Prudence Yeo, owner of the hotel, the bank and the opinion that both are badly run, and her best depositor, Sorrimer Esk, a retired Orrimay landing-keeper of eighty and excellent company, whose house below the ring stands one yard above the flood line and was bought the month before the flood",
     "Old Jem Whittle, night watch, who is afraid of the dark and thinks that makes him the best man for it"
    ],
    "fade": {
@@ -248,8 +248,8 @@
   {
    "name": "Chin-Deep Signpost",
    "see": "A signpost standing in water up to its lowest arm. Four arms are readable. The fifth, under the surface, points straight down.",
-   "question": "What is down there that needed a sign?",
-   "do": "Row out and scrape the moss off an arm with Telling. A cleaned arm shows its town to everyone on the road until the moss returns.",
+   "question": "What is down there that still needs a sign?",
+   "do": "Row out and scrape the moss off an arm with Telling. A cleaned arm shows its town to everyone on the road until the moss returns. The fifth says ISMERE LANDING, MIND THE STEP. It is an Orrimay village of nine houses, straight below you, and the sign is accurate. Dive and you can knock on an upstairs door.",
    "connects": [
     "Gallows Ferry",
     "The First Signpost"
@@ -281,7 +281,7 @@
    "name": "The Frog Bench",
    "see": "Twelve bullfrogs on twelve stumps and a thirteenth on an upturned bucket. They croak while you talk. They stop when you lie.",
    "question": "Who swore them in?",
-   "do": "Tell them a tall tale with Telling. Each sentence that keeps them croaking raises the pay, and one false note clears the court.",
+   "do": "Tell them a tall tale with Telling. Each sentence that keeps them croaking raises the pay, and one false note clears the court. In the week before the spring reading you may have to queue. Loramy Ismere rehearses the Orrimay law on them, all nine days of it, and they have twice gone quiet during the marine insurance.",
    "connects": [
     "Gallows Ferry",
     "The Tellers"
@@ -385,7 +385,7 @@
    "name": "The Pear Tops",
    "see": "The crowns of an orchard sticking out of the river in rows. The trees still fruit. A ladder is tied to one of them, going down.",
    "question": "Who is picking the lower branches?",
-   "do": "Pole a skiff between the rows and gather river pears for Cooking. Baskets left on the ladder overnight come up full.",
+   "do": "Pole a skiff between the rows and gather river pears for Cooking. The orchard belongs to Rilla Lisle, an Orrimay grower who was six when it went under. She takes one basket in four and sells them as cellar-ripened. Baskets left on the ladder overnight come up full. She pays that picker the usual wage, in a jar, and has complained down the ladder about bruising.",
    "connects": [
     "Gallows Ferry"
    ],
@@ -499,7 +499,7 @@
    "name": "The Ankle Slot",
    "see": "A toll house two feet high with a coin slot at the level of your ankle. A notice asks the recently buried to have exact change.",
    "question": "Who collects?",
-   "do": "Pay for someone who can't, or lie on your stomach and rob it with Safecracking. The collector is a hen marten, who keeps the shiny ones and gives receipts of a kind.",
+   "do": "Pay for someone who can't, or lie on your stomach and rob it with Safecracking. The lock is Tolvat work, from Steddar, so bring a cushion. The collector is a hen marten, who keeps the shiny ones and gives receipts of a kind.",
    "connects": [
     "Gallows Ferry"
    ],
@@ -568,9 +568,9 @@
   },
   {
    "name": "Nineshare Kettle",
-   "see": "A pine-tar camp with one great iron kettle and nine hammocks. The nine people who work it also own it, and vote on lunch.",
+   "see": "A pine-tar camp with one great iron kettle and nine hammocks. The nine people who work it also own it, and vote on lunch. One barrel in thirty stands apart, chalked RENT.",
    "question": "What happens when they tie?",
-   "do": "Keep the kettle under the boil for a full shift, then use the tar on boats, boots and gun cases. If the vote is even, which it can't be, they ask a stranger.",
+   "do": "Keep the kettle under the boil for a full shift, then use the tar on boats, boots and gun cases. If the vote is even, which it can't be, they ask a stranger. On rent day, roll the thirtieth barrel down to the Lower Landings' clerk at Gallows Ferry and bring back the receipt. Three of the nine are Orrimay. They are the ones who say it's too much.",
    "connects": [
     "Candlewick"
    ],
@@ -667,7 +667,7 @@
    "name": "Where the Lodger Pulls",
    "where": "A choked channel at the south edge of the swamp, behind a wall of drift timber.",
    "found_by": "Every boat the Lodger grabs is dragged the same way. Let it take you three times from three places, and draw the lines on your map. They cross here.",
-   "truth": "There is no creature. The Lodger is a second current inside the Tarry, and it is a river that used to cross the desert. Its name was sold, and it went looking for somebody to call it. The people here were standing on the bank calling everyone they had ever lost, and it answered. Now it is being kept like everybody else, and it is trying to go home.",
+   "truth": "There is no creature. The Lodger is a second current inside the Tarry, and it is the Orrimay river that used to cross the desert. Its name was in a landing register, and Sorrimer Esk of Candlewick sold the register to the Railway. The river went looking for somebody to call it. The people here were standing on the bank calling everyone they had ever lost, and it answered. Now it is being kept like everybody else, and it is trying to go home. The Upper Landings say in court that it was stolen, and the Lower that it came of its own accord. Your three lines are the first evidence from the river.",
    "reward": "A one-person skiff run that ends on dry sand near the desert, open for an hour after each rain.",
    "connects": [
     "The Stranded Riverboat",
@@ -1021,9 +1021,9 @@
   {
    "name": "An Inch on the River",
    "giver": "Verbena Coates, at the Dry Bed",
-   "hook": "The water is at the third step of the boarding house, and it was at the fourth in spring. The town has raised money for a memorial wall to everyone it has ever lost. Verbena wants the street lifted instead. She needs a builder who can count steps.",
-   "turn": "The two jobs are the same job. The Tarry rises an inch for each fresh mourning, and the wall would restart four hundred of them. The mason, Isidro Vela, has lost two sons and knows this. He has been cutting the stones as slowly as he can.",
-   "choice": "Raise the street and store the stones, build the wall and move the town uphill behind it, or build one low wall with every name and an end date, to be read aloud once and never again. The last is the hardest to sell. If it is read, the river drops nine inches overnight, and by morning there are doorsteps nobody has seen in nineteen years.",
+   "hook": "The water is at the third step of the boarding house, and it was at the fourth in spring. The town has raised money for a memorial wall to everyone it has ever lost. Verbena wants the street lifted instead. She needs a builder who can count steps, and a signature from Loramy Ismere upstairs, because the street stands on Orrimay bank. Loramy has had both plans on her desk since March and says she is reading them.",
+   "turn": "The two jobs are the same job. The Tarry rises an inch for each fresh mourning, and the wall would restart four hundred of them. The mason, Isidro Vela, has lost two sons and knows this. He has been cutting the stones as slowly as he can. Loramy knows it too. Eighty-six of the names are from her landings. Every spring she calls the vote to put them down in the Lapse Book, and every spring she reads as far as her husband, Marlow, and adjourns for soup.",
+   "choice": "Raise the street and store the stones, build the wall and move the town uphill behind it, or build one low wall with every name and an end date, to be read aloud once and never again. Loramy signs the first at once, since she charges by the stilt. She fights the second, because uphill is past her sixty paces and pays her nothing. The last is the hardest to sell, to her above all. If it is read, she reads her eighty-six and hands you the page when she gets to Marlow. The river drops nine inches overnight, and by morning there are doorsteps nobody has seen in nineteen years. By noon there is a letter from the Upper Landings, asking where the nine inches went.",
    "lives": [
     "builder",
     "drifter"
@@ -1034,7 +1034,7 @@
     "Where the Lodger Pulls",
     "The Stranded Riverboat"
    ],
-   "solo": "Timber can be sawn and hauled over several days with a hired mule. Isidro and Eusebio lift the far end of anything that has one.",
+   "solo": "The argument with Loramy can be won over several evenings, and she keeps her place in it. Timber can be sawn and hauled over several days with a hired mule. Isidro and Eusebio lift the far end of anything that has one.",
    "v1": false
   }
  ]

@@ -60,4 +60,4 @@ Low-poly 3D, flat colours and hard ink-black shadows. A high camera in normal pl
 3. Is permanent death an optional mode, or only something that happens in special places?
 4. How does it pay for itself? Leaning towards membership and cosmetics, never power.
 5. Is *The Far Line* the final name? It has had a quick web search only, not a trademark check.
-6. Who are the Native writers and advisers? See the world bible.
+6. (Settled: we write everything ourselves. See D38 in [DECISIONS](DECISIONS.md).)

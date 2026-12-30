@@ -3,8 +3,8 @@
  "summary": "A wet valley of mines, mills and company scales, run by people you would lend a shovel but not a dollar. Everyone starts here, and by supper everyone owes somebody. It teaches work, debt, cards, grit and the first standoff. Then it lets you notice that nobody on the train remembers where they got on.",
  "approach": "By rail, on the day train, which stops at Mudwater for nine minutes and never ten. You see the Leaning Headframe before you see the town. Then you smell wet pine and lamp oil, and hear a piano with one bad key. The platform ends two planks short, so the first thing anyone does here is step in mud.",
  "layout": "One valley with the River Umber down the middle. Mudwater sits at the low end by the rails. Last Pan is at the high end, Assay on the far bank. Five trails join them, with a stop about every 30 seconds. The Plank Walk runs from Mudwater over Gallows Bridge to Assay: the Boot Bank, Perpetua's Cold Forge, the Apology Fence, Nine-Fourteen Tank, the Left Luggage Shed, Slack Banjo Porch, the Goose at Plank Nine, the Piano in the Ditch. The Lamp Road climbs from Mudwater to Last Pan, the Leaning Headframe and the Bottomless Claim: the Optimist's Milestones, the Canary Retirement, Knock Back Adit, Shovel Fence, the Bean Truce, the Three-Legged Mill, Oil Ring Steps, Shortchange Ledge. The Tally Road follows the river from Assay past the Stuck Dredge: Fair Weight Toll, the Scrip Kiln, Blank Row, Mott's Eel Line, the Drowned Ladder, the Warm Bench, Magpie Court, the Duck Ponds. The High Cut goes over the ridge from Last Pan to the Key Oak: the Butter Crack, Splinter Flume, the Stump Parliament, the Yellow Coat Line, Two Mule Ledge, the Fogwright's Cabin, the Lock Shop With No Doors, the Rod Field. The Low Road leaves Mudwater for Paymaster's Rock and the Territory: the Second-to-Last Drink, the Stake Thicket, Short Paces, the Sleeping Wagon, Fipple Grave, Pole Forty-Two, the Slow Checkers, Turnback Post. From Turnback Post the road runs on to Truce.",
- "history": "This valley was somebody's home long before the mines, and it still is. [Nations: to be created with Native writers]. The boom began when a cook washing pots in the Umber found colour in the pan and kept quiet for nearly an hour. Last Pan went up in a week. The Assay Company came next, with scales, and the Meridian & Far Railway after that, with a timetable. Mudwater grew where the rails met the mud because nobody could push a wagon any further. The gold thinned. The debts did not. One winter Mudwater hanged a man for stealing a horse, and in the morning the horse walked home. The town took its scaffold down and built a bridge with it.",
- "forgetting": "New arrivals can't remember which town they left. They pat their pockets, find a ticket stamped HARROW, and change the subject. Locals are used to it. Odessa Pike asks for a name and never for a place. Further out it shows in small ways: number plates gone smooth, an echo that comes back a word short, a luggage shed with more trunks than there were ever passengers.",
+ "history": "The valley floor is Orrimay ground and the ridges are Hessik. Orrimay boats worked the Umber and tied up where the station is now. The Hessik cut the High Cut to bring wool and timber down to them, and the two have argued about the landing fee ever since. Neither nation sold. They let. The boom began when a cook washing pots in the Umber found colour in the pan and kept quiet for nearly an hour. Last Pan went up in a week, and the Hessik houses on that slope had somebody down with a lease by the end of the second. The Assay Company came next, with scales. It digs under a Hessik mineral lease and owes them one ounce in twenty. That money built the school and the hospital in Hask, the Hessik summer seat over the ridge. The digging turned three creeks orange, and the houses are split over whether to go on taking it. The Meridian & Far Railway came after that, with a timetable. Mudwater grew where the rails met the mud because nobody could push a wagon any further. It rents its street from Ossimer, the Orrimay seat, at a dollar a lot each year. Odessa Pike pays for all of it and adds it to breakfasts. The gold thinned. The debts did not. One winter Mudwater hanged a man for stealing a horse, and in the morning the horse walked home. The town took its scaffold down and built a bridge with it.",
+ "forgetting": "New arrivals can't remember which town they left. They pat their pockets, find a ticket stamped HARROW, and change the subject. Locals are used to it. Odessa Pike asks for a name and never for a place. Further out it shows in small ways: number plates gone smooth, an echo that comes back a word short, a luggage shed with more trunks than there were ever passengers. Most of Mudwater has also forgotten that it has a landlord. The rent receipt comes from Ossimer every year and is read aloud at Pike's, with surprise.",
  "dangers": [
   "Claim jumpers, who work in threes and argue about shares while fighting",
   "Cave-ins, which creak twice first, with dust falling on the side that will go",
@@ -53,7 +53,7 @@
   {
    "name": "Mudwater",
    "pitch": "The main hub and railhead market. It is a street, a station and forty people selling each other the same mule. Everything is for sale and most of it is already pledged to somebody. It never fades below Quiet.",
-   "layout": "One wide street of mud with plank walks down both sides, running from the station to Gallows Bridge. Pike's saloon faces the platform. The station wall has a railway map with a square of newer paper pasted between Mudwater and San Perdido. Under it is a branch with one unnamed stop and a tail marked GRAVEL. Next to it are the feed store, with *The Long Memory* printing upstairs, and Fry's jail, which has two cells and a piano. The market fills the middle of the street on barrels and doors, since nothing else stays above the mud. Lull's parlour is across the bridge, where it is quiet. The gun lane, the stable and the boarding house are behind the saloon.",
+   "layout": "One wide street of mud with plank walks down both sides, running from the station to Gallows Bridge. Pike's saloon faces the platform. The station wall has a railway map with a square of newer paper pasted between Mudwater and San Perdido. Under it is a branch with one unnamed stop and a tail marked GRAVEL. Next to it are the feed store, with *The Long Memory* printing upstairs, and Fry's jail, which has two cells and a piano. The market fills the middle of the street on barrels and doors, since nothing else stays above the mud. Lull's parlour is across the bridge, where it is quiet. Below the bridge is a small wharf, with Orrimay freight crews living over it and a clarinet going most evenings. The gun lane, the stable and the boarding house are behind the saloon.",
    "services": [
     "Bank and lockers at the station",
     "Player market and hired stalls",
@@ -84,6 +84,7 @@
    "people": [
     "Marshal Gideon Fry, who has two cells, no deputy, and a tuning fork he says is for prisoners",
     "Zenobia Tull, editor of The Long Memory, who corrects the menu at Pike's in pencil and has a notice of closure in her back files, with her own byline, that she does not remember writing",
+    "Illiam Soray, Mudwater correspondent of The Landing, the Orrimay weekly, which is sixty years older than the paper that prints FIRST PAPER IN THE VALLEY on its front page. He files from a bench at the station and wants to beat Zenobia to one story. He also writes six of the regulars on her letters page, and two of them are feuding",
     "Kit Leung, who owns the feed store and rents Zenobia the upstairs in exchange for the crossword",
     "Isaac Loftus, who took over Perpetua Goss's forge and will not take over her cakes",
     "Mabel Barlow, pig farmer, who has not spoken to a Strand in nine years except to shout"
@@ -108,7 +109,7 @@
   {
    "name": "Last Pan",
    "pitch": "A played-out gold camp that insists the next vein is close. The population is recorded on a slate as 'temporary'. Some of them have been temporary for twelve years.",
-   "layout": "Tents and half-cabins on steps cut into a gravel slope, with a flume running down the middle where a street would be. June's shovel shop is at the bottom, where you arrive hopeful, with a spare room behind it and a lamp in the window. Hob's claim is at the top, where you find out. In between are the wash tables, a one-pan bakery, a claims slate and a bench facing uphill for people having a think.",
+   "layout": "Tents and half-cabins on steps cut into a gravel slope, with a flume running down the middle where a street would be. June's shovel shop is at the bottom, where you arrive hopeful, with a spare room behind it and a lamp in the window. Hob's claim is at the top, where you find out. In between are the wash tables, a one-pan bakery, a claims slate and a bench facing uphill for people having a think. On clear nights the lamps of Hask show over the ridge, and people on the bench think about the hospital, or the bakeries.",
    "services": [
     "Shovel shop: tools, repairs, and Forty-One, a carbine with a shovel blade for a lock plate",
     "Panning tables and claim rental",
@@ -158,7 +159,7 @@
   {
    "name": "Assay",
    "pitch": "A tidy company town where every scale is slightly wrong. The lawns are measured. The whistle blows for starting, stopping and enjoying lunch.",
-   "layout": "A square grid on the only level ground in the valley. The scale hall is in the middle with a brass balance twelve feet high. The company store, the office and the bank face it on three sides. The fourth side is the river wharf. Behind the office is the privy where Whitlow does his talking, and below the wharf are the boiler room and the path to the Stuck Dredge. Curtains must be closed by nine.",
+   "layout": "A square grid on the only level ground in the valley. The scale hall is in the middle with a brass balance twelve feet high and a high stool beside it for the Hessik royalty inspector. The company store, the office and the bank face it on three sides. The fourth side is the river wharf. Behind the office is the privy where Whitlow does his talking, and below the wharf are the boiler room and the path to the Stuck Dredge. Curtains must be closed by nine.",
    "services": [
     "Public scales and ore buyer",
     "Company store, scrip only",
@@ -186,6 +187,7 @@
    ],
    "people": [
     "Superintendent Beatrice Lorne, who believes in the company and checks her own flour at home",
+    "Hasken Itha, Hessik royalty inspector, who calls each weight from the heft before the scale does and is never out by much. She wants one true weight entered in the company's own book. She told the houses about the light scales two years ago, and they asked her to keep quiet until the hospital was paid for. The Railway writes to her as Miss Itha",
     "Dr. Cordelia Vane, company doctor, who sells tonic from a stuck wagon the other six days",
     "Rosa Mott, who sells smoked eel at the wharf and will not be paid in scrip",
     "Jethro Sumner, whistle man, who has never once been late and is tired of being congratulated"
@@ -196,7 +198,7 @@
     "ruin": "The great balance leans in a hall with no roof, one pan full of rain. The office wall has come down, so anyone can read thirty years of complaints. The wharf path is open to people who should not be on it.",
     "gone": "A small office with a clerk in it, a boiler room with a lamp in the window after dark, and a square of level ground. Grass still grows in straight lines. Whitlow and Stroud leave each other notes and have never compared handwriting."
    },
-   "revive": "Players bring ore, take hauling contracts and rebuild the wharf and store. When it returns, the player who did the most sits on a board of five townspeople who decide how it is run: company store, shared store, or open market. The lawns come back either way. After each revival one more sign is hand-painted instead of stamped, and the scale hall hangs a card that states the error in ounces.",
+   "revive": "Players bring ore, take hauling contracts and rebuild the wharf and store. When it returns, the player who did the most sits on a board of five townspeople who decide how it is run: company store, shared store, or open market. The Hessik houses get their one ounce in twenty whichever it is, and Hasken Itha counts it. The lawns come back either way. After each revival one more sign is hand-painted instead of stamped, and the scale hall hangs a card that states the error in ounces.",
    "connects": [
     "The Stuck Dredge",
     "Gallows Bridge",
@@ -463,9 +465,9 @@
   },
   {
    "name": "Fair Weight Toll",
-   "see": "A company weighbridge with a brass dial and a sign praising honesty. It says every wagon is heavier than it is. The toll is by the pound.",
+   "see": "A company weighbridge with a brass dial and a sign praising honesty. It says every wagon is heavier than it is. The toll is by the pound. Hasken Itha passes on her way to the scale hall, looks at your ruts, says a lower number and keeps walking.",
    "question": "Has anyone ever argued and won?",
-   "do": "Bet the tollman on your wagon's weight before you roll on (Gambling). Work out how far wrong the dial is and he pays up once, waives the toll for the day, and moves it.",
+   "do": "Bet the tollman on your wagon's weight before you roll on (Gambling). Itha's number is a good place to start. Work out how far wrong the dial is and he pays up once, waives the toll for the day, and moves it.",
    "connects": [
     "Assay",
     "Gallows Bridge"
@@ -496,7 +498,7 @@
   },
   {
    "name": "Mott's Eel Line",
-   "see": "Rosa Mott's traps, tied along the bank with red wool. She smokes the catch in an old company safe with holes drilled in it.",
+   "see": "Rosa Mott's traps, tied along the bank with red wool. The first sixty paces of bank are Orrimay, so each trap has a paid mooring receipt from Ossimer tacked to its float, made out to a vessel. She smokes the catch in an old company safe with holes drilled in it.",
    "question": "What did the safe hold before eels?",
    "do": "Haul the traps before the current drags them. You get eels, buttons, and now and then an iron plate with nothing on it. Rosa buys the first, wears the second and will not touch the third.",
    "connects": [
@@ -540,7 +542,7 @@
   },
   {
    "name": "The Duck Ponds",
-   "see": "Three company settling ponds: ochre, rust and slate blue. The ducks match whichever they slept on. One duck is all three and seems pleased.",
+   "see": "Three company settling ponds: ochre, rust and slate blue. The company dug them after three creeks ran orange and the Hessik houses sent the superintendent a jar of each, for her table. The ducks match whichever they slept on. One duck is all three and seems pleased.",
    "question": "What is the company settling?",
    "do": "Wash and treat a stained duck (Doctoring), and keep the rinse as dye for your clothes.",
    "connects": [
@@ -551,9 +553,9 @@
   },
   {
    "name": "The Butter Crack",
-   "see": "A split in the ridge that stays cold in August. Half the valley keeps butter in it, wrapped in cloth and signed. A bear knows about this. One pat at the back is said to come from Coldwater, over the mountains, though nobody has met the cow.",
+   "see": "A split in the ridge that stays cold in August. Skorrik Ommet, who is Hessik, holds it as his house always has, and charges one pat in twelve. Half the valley keeps butter in it, wrapped in cloth and signed. So does a bear, in a sense. Ommet calls her a subtenant. One pat at the back comes from Coldwater, over the mountains. He has met the cow and did not take to her.",
    "question": "Who put the lock on the bear's side?",
-   "do": "Store food so that it keeps for days, or bring somebody's butter down past the bear. Throw it a decoy. It accepts lard.",
+   "do": "Store food so that it keeps for days, less Ommet's twelfth. Or take a delivery from him and get it down past the bear for pay. Throw her a decoy. She accepts lard.",
    "connects": [
     "Last Pan",
     "Coldwater"
@@ -573,9 +575,9 @@
   },
   {
    "name": "The Stump Parliament",
-   "see": "A clear-cut hillside where loggers held meetings, one man to a stump. Hats are nailed to the seats of members who left. The last motion was to stop cutting. It passed, and there was one tree still up.",
+   "see": "A clear-cut hillside where loggers held meetings, one man to a stump. The timber was let to them by the Hessik houses on this slope, who sent somebody to every meeting and held it to house rules: nobody votes until he can explain the other side fairly. Hats are nailed to the seats of members who left. The last motion was to stop cutting. It took nine days to explain. It passed, and there was one tree still up.",
    "question": "Did they count the vote before or after?",
-   "do": "Take a stump and vote on which valley repair gets the week's free timber. Plant a sapling on the way out (Building).",
+   "do": "Take a stump, pick the best argument for the side you are against, then vote on which valley repair gets the week's free timber. Plant a sapling on the way out (Building). The houses count those.",
    "connects": [
     "Last Pan",
     "The Key Oak"
@@ -716,7 +718,7 @@
   },
   {
    "name": "Turnback Post",
-   "see": "The last post of the valley road. A board lists who has gone into the Territory, in chalk. A tick means they came back. There are more ticks than you would expect, in the same handwriting.",
+   "see": "The last post of the valley road. A board lists who has gone into the Territory, in chalk. A tick means they came back. There are more ticks than you would expect, in the same handwriting. Below is a printed notice from the Tolvat lease office, which owns what comes next. It asks anyone with business there for a name, a purpose, where they will stop and when they are leaving. Somebody has filled in SUPPER.",
    "question": "Who is ticking off people who haven't returned?",
    "do": "Chalk your name up before you go. If someone reads it aloud while you're away, you start the road with a little more grit.",
    "connects": [
@@ -871,7 +873,7 @@
    "where": "Magpie Court, the highest nest on the north elm.",
    "found_by": "Leave two brass weights on the stump and the birds always take the heavier one, even when both are stamped the same. Follow the bird that carries it badly.",
    "truth": "A company one-ounce weight from before the bell brass. It is the only right weight in the hills. The magpies have been comparing everything to it.",
-   "reward": "Show it to Whitlow and he sits down for a while. Keep it and you can always tell how far any scale is out.",
+   "reward": "Show it to Whitlow and he sits down for a while. Show it to Hasken Itha and she says \"one ounce\" before it leaves your hand, then asks to hold it again. Keep it and you can always tell how far any scale is out.",
    "connects": [
     "Magpie Court",
     "Assay",
@@ -881,14 +883,15 @@
   },
   {
    "name": "The Drowned Parlour",
-   "where": "At the foot of the Drowned Ladder, thirty feet down, through a skylight.",
+   "where": "At the foot of the Drowned Ladder, thirty feet down, through the front door, which is upstairs, as it is in any Orrimay house.",
    "found_by": "The top rung is wet on dry days and has fish scales on it. Wait at dawn. An otter comes up it, looks round, and goes home.",
-   "truth": "The dredge undercut the bank and a house slid in whole. The family got out and were paid in scrip. They left the table laid and a note for the dredgemen: KEY'S UNDER THE MAT.",
-   "reward": "A fiddle in a waxed case, in tune, and the family's name to give to Zenobia. She prints it. Nobody had.",
+   "truth": "The dredge undercut the bank and an Orrimay house slid in whole, brick below and timber above. The family got out and were paid in scrip. They live in Ossimer now and are suing for it in money. They left the table laid and a note for the dredgemen: KEY'S UNDER THE MAT.",
+   "reward": "A fiddle in a waxed case, in tune, and the family's name to give to Zenobia. She prints it as news. Illiam Soray printed it the week it happened, on page four, and brings his copy over to show her.",
    "connects": [
     "The Drowned Ladder",
     "The Stuck Dredge",
-    "The Long Memory"
+    "The Long Memory",
+    "Mudwater"
    ],
    "v1": true
   },
@@ -1039,8 +1042,8 @@
    "name": "Whose Bridge It Is",
    "giver": "Mr. Lull, on behalf of The Long Memory",
    "hook": "The paper wants a plaque for Gallows Bridge and has two stories. In one, the town was ashamed and swore off hanging. In the other, it needed a bridge and was short of timber. Lull asks you to find out before somebody carves it.",
-   "turn": "Both are true. The meeting after Martin Sayle's death was tied. The deciding vote came from Josiah Crewe, the hangman, who then offered to do the carpentry for nothing. Sayle's sister is alive and has the horse's grandson.",
-   "choice": "Decide what the plaque says: the shame, the timber, or the vote and who cast it. Ask Sayle's sister first, or don't. She has an answer, and it is not the one people expect: she wants the horse mentioned. Your words stay on the bridge as you see it, with your name beneath.",
+   "turn": "Both are true. The meeting after Martin Sayle's death was tied. The deciding vote came from Josiah Crewe, the hangman, who then offered to do the carpentry for nothing. Illiam Soray has the count. The Landing sent a man to the meeting and printed the vote that week. He will show you the page if you ask in front of Zenobia. Sayle's sister is alive and has the horse's grandson.",
+   "choice": "Decide what the plaque says: the shame, the timber, or the vote and who cast it. Ask Sayle's sister first, or don't. She has an answer, and it is not the one people expect: she wants the horse mentioned. Your words stay on the bridge as you see it, with your name beneath. Illiam prints whichever part you leave out.",
    "lives": [
     "storyteller",
     "builder",
@@ -1051,15 +1054,15 @@
     "Gallows Bridge",
     "The Long Memory"
    ],
-   "solo": "All of it is talking, reading and one ride. No fight. If the player has found the plank laid face down, there is a fourth wording.",
+   "solo": "All of it is talking, reading two newspapers and one ride. No fight. If the player has found the plank laid face down, there is a fourth wording.",
    "v1": true
   },
   {
    "name": "Forty Pounds of Butter",
    "giver": "Sal Merriman, asking from Odessa's back room",
-   "hook": "Sal has a buyer for forty pounds of butter and a poor view of asking. It is all in the Butter Crack, signed. She wants a crew, a sack, and somebody who can ride Splinter Flume in the dark with a greased cargo.",
-   "turn": "One wrapped pat is far too heavy. Inside are the printing plates for company scrip. The buyer never wanted butter. He wants to print so much scrip that Assay's workers can clear their debts, and he is an Assay storekeeper.",
-   "choice": "Hand over the plates and let the scrip collapse, return them to the company for a reward, or drop them in the river, where they will be dredged up. Company store prices for you change to match. The butter must go back, or eight households have a view of you.",
+   "hook": "Sal has a buyer for forty pounds of butter and a poor view of asking. It is all in the Butter Crack, signed, with Skorrik Ommet in charge of it. She wants a crew, a sack, and somebody who can ride Splinter Flume in the dark with a greased cargo.",
+   "turn": "Ommet assumes it is a delivery. He holds the lantern, counts the pats out for you and apologises for the bear. One pat is far too heavy. He had picked it for his rent, as the biggest, and thought somebody was being generous. Inside are the printing plates for company scrip. The buyer never wanted butter. He wants to print so much scrip that Assay's workers can clear their debts, and he is an Assay storekeeper.",
+   "choice": "Hand over the plates and let the scrip collapse, return them to the company for a reward, or drop them in the river, where they will be dredged up. Company store prices for you change to match. The butter must go back, or eight households have a view of you. Ommet does not. He asks how the delivery went, and what he is owed for the twelfth pat.",
    "lives": [
     "outlaw",
     "gambler",

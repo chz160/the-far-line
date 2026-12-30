@@ -3,6 +3,7 @@
 First draft. Every name and detail here is a proposal and can change. This page is the index.
 
 - [SPINE.md](world/SPINE.md): the canon. It wins any argument
+- [NATIONS.md](world/NATIONS.md): the Orrimay, the Tolvat and the Hessik, who own most of the ground. Canon, second only to the spine
 - [STORY.md](world/STORY.md): the main story, its cast, guns and outlaw bosses
 - Regions: [Mudwater Hills](world/mudwater-hills.md), [Big Grass](world/big-grass.md), [The Bonelight](world/the-bonelight.md), [La Frontera](world/la-frontera.md), [White Pass](world/white-pass.md), [Dry Gulch](world/dry-gulch.md), [The Hollow](world/the-hollow.md), [The Far Line](world/the-far-line.md), [The Territory](world/the-territory.md)
 
@@ -38,7 +39,17 @@ Every town has two or three **Keepers** who never leave and who remember everyon
 
 ## Native nations
 
-Native nations belong in this world with their own towns, politics, trade and stories, as central characters and never as a faceless enemy. They are deliberately not drafted here. Their names, places and stories should be created with Native writers and paid advisers. Mexican, Chinese and Black characters need the same care, and La Frontera should be reviewed by Mexican writers before it is built.
+Three nations own most of the ground this game is played on. The loop is a tenant, and most people on it have forgotten. Government, law, quarrels, dress, music and people are in [NATIONS.md](world/NATIONS.md).
+
+| | Orrimay | Tolvat | Hessik |
+|---|---|---|---|
+| Country | The rivers: the Umber valley floor, the Bonelight, the Hollow, the banks in La Frontera | The dry middle: the Territory, the west of Big Grass, Dry Gulch, the canyon rim | The high ground: White Pass and the ridges above Mudwater |
+| Seat, off the map | Ossimer, 8,000 people | Steddar, 6,000 | Hask in summer, above Coldwater in winter |
+| Law | Water and sixty paces of bank cannot be sold | Every road needs a name, a purpose, two ends and a last day | Anyone cold is let in. Digging needs every house on the slope |
+| Quarrel at home | Should the river come back? | Should the grass be let? | Is mine money clean? |
+| You meet first | Illiam Soray, reporter, Mudwater | Kettrin Stavo, lease clerk, Truce | Hasken Itha, royalty inspector, Assay |
+
+They hold the Far Line in common and call it the Autumn Ground. Their law stops the Railway in Act 3.
 
 ## Places
 
@@ -286,7 +297,7 @@ The railroad runs on past the map, to where forgotten things go.
 
 Full text: [the-territory.md](world/the-territory.md)
 
-No law, the best loot, and the short way to everywhere.
+No law for visitors, the best loot, and the short way to everywhere.
 
 - **Look:** Black, blood red, white dust
 - **Sound:** Silence, then somebody's theme
@@ -314,6 +325,7 @@ No law, the best loot, and the short way to everywhere.
 - **Pim** is a boy at Halfwater Junction and an old man at Terminus.
 - **The Hand** and **The Big Boot** suggest something enormous once walked here.
 - **The missing river** links the Stranded Riverboat, the Drowned Church and Gallows Ferry.
+- **The landlords** are everywhere. Mudwater rents its street from the Orrimay, Assay digs on a Hessik lease, and the Territory, Harrow's lot included, is Tolvat.
 - **The two stages**, the Prop Yard and the Sunken Stage, are the same theatre.
 - **The Lost Tunnel** enters at White Pass and comes out at Terminus. Of its crew of forty-two, twenty-two were found dead on the road, nineteen reached Terminus, and the foreman feeds the stove in Coldwater.
 - **The payroll** went from Paymaster's Rock to the Counting House, and then to a flour barrel in No Name.

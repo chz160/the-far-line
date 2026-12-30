@@ -1,10 +1,10 @@
 {
  "name": "White Pass",
- "summary": "The highest and coldest stretch of the railroad loop. Three small places keep fires going along one bad road. Warmth is the real money here: people pay by the log, the hour and the chair. It is also where the Railway drove a tunnel that has no other end, and paid for the first miles with the names of the men and women who dug it.",
+ "summary": "The highest and coldest stretch of the railroad loop. Three small places keep fires going along one steep road, which the Hessik built and own and will not hear called bad. Warmth is the real money here: people pay by the log, the hour and the chair. It is also where the Railway drove a tunnel that has no other end, and paid for the first miles with the names of the men and women who dug it.",
  "approach": "The day train slows until you could walk beside it, and some people do, to keep their feet alive. The windows ice over from the bottom up. The first thing you see through the last clear inch is a red scarf on a pole. The first thing you hear at Coldwater is a stove door. A boy on the platform sells hot stones and asks for the last one back.",
- "layout": "Coldwater sits at the bottom, on the railroad. Four trails leave it. The Stage Road climbs through the trees to Widow's Rest, past Beck's Turn and the Frozen Coach. The Lantern Stair goes on from Widow's Rest, across the slope under the Avalanche Bell, to High Lantern above the clouds. The road doubles back on itself, so the bell slope hangs directly over Beck's Turn. The Old Grade is a dead branch line from Coldwater to the Lost Tunnel, with the crew's camp beside it. The Lake Trail drops from the Stage Road past the Black Lake and Trapper's Cathedral, and comes out among the pines of the Hollow. A rough smugglers' track leaves the Old Grade for the Territory. On a clear day High Lantern can be seen from all four trails. There are about nine clear days a year.",
- "history": "People travelled this pass long before the Railway and still do. [Nations: to be created with Native writers] The Railway came for the grade and stayed for the coal stop. Nine winters ago a crew of forty-two drove a tunnel into the mountain. The day it was finished they were struck off the payroll, and every other record, in one stroke. Nineteen were at the far face that day and were not seen here again. They had come out at Terminus. The other twenty-three, the foreman Ambrose Keel among them, walked to Coldwater to ask for passage and could not give a name for the waybill. Twenty-two were found dead on the road that week. Keel was not among them. Eight winters ago the High Lantern lamp was shuttered on orders for eleven minutes, and a stagecoach missed its turn. Six winters ago Coldwater was down to nine people and burning its own doors. Then the president of the Railway, Cornelius Thrale, began paying for its coal. He has never said why he picked Coldwater. People are too warm to press him.",
- "forgetting": "People found frozen here have no names in any record. Their boots are good and their pockets are full, but every paper they carry is blank where the name should be. Coldwater buries them under numbers. The cold gets the blame. Snow does the rest: it covers tracks, signs and graves by the same rule, and nobody finds that odd. The local habit is to say your full name aloud when you come in from outside. It is taught to children as manners.",
+ "layout": "Coldwater sits at the bottom, on the railroad. Four trails leave it. The Stage Road climbs through the trees to Widow's Rest, past Beck's Turn and the Frozen Coach. The Lantern Stair goes on from Widow's Rest, across the slope under the Avalanche Bell, to High Lantern above the clouds. The road doubles back on itself, so the bell slope hangs directly over Beck's Turn. The Old Grade is a dead branch line from Coldwater to the Lost Tunnel, with the crew's camp beside it. The Lake Trail drops from the Stage Road past the Black Lake and Trapper's Cathedral, and comes out among the pines of the Hollow. A rough smugglers' track leaves the Old Grade for the Territory. On a clear day High Lantern can be seen from all four trails. There are about nine clear days a year. Hask, the Hessik seat, is over the ridge and off the map. Its lamps show from High Lantern on clear nights.",
+ "history": "The pass is Hessik. Their forty-four houses built the Stage Road, the Lantern Stair and the huts, and still mend them. Anyone may walk the roads for nothing. Digging, cutting and tunnelling need the leave of every house on that slope. The door law comes before all of it: anyone cold is let in, and nobody asks for a name until they are warm. The old road went on over the top to the Autumn Ground, the late pasture that the Hessik, the Tolvat and the Orrimay hold in common. The Railway came for the grade and stayed for the coal stop. Hessik crews laid most of its track up here, are proud of it, and still settle each year's hiring in Coldwater over one long autumn dinner. The houses gave leave for a tunnel because Sohkel Irras, the coal contractor, told them it would stop inside the mountain. It did not. Nine winters ago its spoil was tipped on the old road, and about sixty people were left on the far side. The crew that dug it was forty-two. The day it was finished they were struck off the payroll, and every other record, in one stroke. Nineteen were at the far face that day and were not seen here again. They had come out at Terminus. The other twenty-three, the foreman Ambrose Keel among them, walked to Coldwater to ask for passage and could not give a name for the waybill. They went back up the Stage Road in the dark and found a Hessik hut locked, which no hut had ever been. Twenty-two were found dead on the road that week. Keel was not among them. Eight winters ago the High Lantern lamp was shuttered on orders for eleven minutes, and a stagecoach missed its turn. Six winters ago Coldwater was down to nine people and burning its own doors. Then the president of the Railway, Cornelius Thrale, began paying for its coal. The forty-four houses moved their winter office in upstairs the next year, because it was the warmest room on the mountain. Before that they sat in Hask and wore hats. Thrale has never said why he picked Coldwater. People are too warm to press him, the houses included.",
+ "forgetting": "People found frozen here have no names in any record. Their boots are good and their pockets are full, but every paper they carry is blank where the name should be. Coldwater buries them under numbers. The Hessik visit them. Each house keeps a list of huts, graves and old people, and somebody calls at every one before the snow and after it. They bring coal and need not say anything. It is a good custom and it has one hole in it: nobody writes down that anyone came, or who was there. The cold gets the blame. Snow does the rest: it covers tracks, signs and graves by the same rule, and nobody finds that odd. The local habit is to say your full name aloud when you come in from outside. It is taught to children as manners. The Hessik think it shows off, and tell you to get your boots off.",
  "dangers": [
   "Cold, which wears down grit whenever you are away from a fire, a wall or company",
   "Avalanches on the Lantern Stair, set off by gunshots, bells and brass instruments",
@@ -31,7 +31,8 @@
   "Furs, bought with a trapper's tally",
   "Sled runners and ice tongs",
   "Pine tar and spruce gum",
-  "Station soup, which is never sold to go"
+  "Station soup, which is never sold to go",
+  "Felted coats and brass-rimmed snow glasses from Hask"
  ],
  "weather": "Snow on most days, in several kinds. Fair mornings last until about ten. Whiteouts give a minute of warning, shown by the wind dropping and the edges of the screen going pale. Above the cloud line at High Lantern it is always clear and always colder. Rarely a warm wind comes off the Black Lake smelling of struck matches, and for one hour the icicles all lean the wrong way.",
  "palette": [
@@ -41,9 +42,10 @@
   "Old Ice Blue #8FB3C7",
   "The Scarf #C8202F"
  ],
- "music": "Key of D minor, 60 to 66 bpm, so it can sit under any player's theme at double time. The base is two cellos and a double bass holding open fifths and moving only by half steps. Wind is played by breath through a brass mouthpiece with no horn on it. The main motif is a music box: five plucked notes that rise a minor sixth, fall by step twice, and stop one note short of home while the comb keeps ticking. Coldwater adds a stove-door clank on beat four and a warm harmonium. Widow's Rest adds six soft voices humming, one per guest, and drops one when a guest leaves. High Lantern strips it back to the music box alone, answered by itself from a long way off. When you are freezing the music box winds down, and the ribbon on screen slows and frosts with it.",
+ "music": "Key of D minor, 60 to 66 bpm, so it can sit under any player's theme at double time. The base is two cellos and a double bass holding open fifths and moving only by half steps. Wind is played by breath through a brass mouthpiece with no horn on it. The main motif is a music box: five plucked notes that rise a minor sixth, fall by step twice, and stop one note short of home while the comb keeps ticking. Coldwater adds a stove-door clank on beat four and a warm harmonium. Widow's Rest adds six soft voices humming, one per guest, and drops one when a guest leaves. When the forty-four houses are sitting upstairs, deep voices join under the harmonium, in good order and slightly too long. High Lantern strips it back to the music box alone, answered by itself from a long way off. When you are freezing the music box winds down, and the ribbon on screen slows and frosts with it.",
  "phrases": [
   "\"Name first, then boots.\" (Said to anyone coming in from outside.)",
+  "\"Boots first. We'll get to you.\" (The Hessik answer to the above, often at the same door.)",
   "\"That's a two-log problem.\" (It can wait till morning.)",
   "\"He'd sell you his shadow and charge for the shade.\"",
   "\"Shut it or marry it.\" (Of a door left open.)",
@@ -53,7 +55,7 @@
   {
    "name": "Coldwater",
    "pitch": "The last rail stop below the pass. The whole town leans in toward one station stove, and rents are set by how far you live from it.",
-   "layout": "One street, bent around the station so that no door faces the wind. The station hall is in the middle, with the stove in the middle of that. Pipes from the stove run out through six buildings and back. The stage yard and sledwright are uphill. The coal yard is by the track. The numbered graves are behind the station, on the warm side, because somebody insisted.",
+   "layout": "One street, bent around the station so that no door faces the wind. The station hall is in the middle, with the stove in the middle of that. The Hessik government moves in upstairs every winter, to be near it, and its mustard and grey coats hang down the stair rail. Pipes from the stove run out through six buildings and back. The stage yard and sledwright are uphill. The coal yard is by the track. The numbered graves are behind the station, on the warm side, because the Hessik houses insisted.",
    "services": [
     "Rail station and stage office",
     "Station stove, which restores grit and holds ten rentable chairs",
@@ -61,7 +63,8 @@
     "Sledwright, dog hire and stabling",
     "Nurse's ward for frostbite",
     "Marta's bunk room",
-    "Post, with a two-day wait for anything going up"
+    "Post, with a two-day wait for anything going up",
+    "Winter office of the forty-four houses, upstairs. The Railway painted HASSOCKS on the door. It has been corrected, in smaller paint"
    ],
    "keepers": [
     {
@@ -80,14 +83,14 @@
     }
    ],
    "people": [
-    "Fong Sui-lin, who owns the coal yard, extends credit in January and collects it in July",
+    "Fong Sui-lin, who owns the coal yard, extends credit in January and collects it in July. She weighs every load Sohkel Irras brings her twice, while he watches",
     "Tobias Greer, sledwright, who builds a very good sled and a very bad chair, and is asked for chairs",
     "Philomena Dacre, nurse, who has saved a hundred and forty fingers and keeps the score on the wall",
     "Knut Halvard, plough foreman, who talks to snow as if it owed him an apology",
-    "Osk, aged twelve, who hires out hot stones and has never lost one"
+    "Sohkel Irras, Hessik coal contractor, who sells the president of the Railway the coal that the president gives away, and says it is clean because he had it looked at. His nephew Osk, aged twelve, hires out hot stones and has never lost one"
    ],
    "fade": {
-    "quiet": "Two of the six stove pipes are capped. Nobody rents the far chairs. The boy sells stones to the train crew only.",
+    "quiet": "Two of the six stove pipes are capped. Nobody rents the far chairs. The winter office keeps its coats on. The boy sells stones to the train crew only.",
     "dilapidated": "Doors are missing from half the street, burned for heat. Sleepers live in the coal bins. Snow comes in at the stage office and has its own corner.",
     "ruin": "Six chimneys stand in a ring with drifts between them. The pipes still run from one to the next, so you can follow a warm line under the snow and dig up what people hid along it.",
     "gone": "The station hall stands alone. The stove is lit, Marta's counter is open, and there are ten chairs around it. The train still slows."
@@ -131,7 +134,7 @@
     }
    ],
    "people": [
-    "Odile Perrin, who travels in lamp wicks and has been leaving tomorrow for five weeks",
+    "Hurrik Ruhn, sent over from Hask to tell the winter office that the houses should give up their mine money. By Hessik rule he must first explain the other side fairly. He has practised on the guests for five weeks, and so far has converted two of them to it, and possibly himself",
     "The Reverend Otis Plum, who lost his congregation at cards and is trying to win it back",
     "Judith Cole, a gunslinger with a bad knee, who always takes the stool facing the door and always apologises for it",
     "Ramon Ybarra, a piano mover, whose piano is still outside"
@@ -229,7 +232,7 @@
    "name": "The Black Lake",
    "see": "A round lake with no ice on it in the middle of a country that is all ice. Snow vanishes a foot above the surface. The shore is ringed with boots, set down in pairs to dry, pointing away from the water.",
    "question": "What is warm down there?",
-   "answer": "Never answered: the longest sounding line in Coldwater is two thousand feet and comes back dry, warm and shorter. Miners' lamps sometimes float up, still lit. Writers may add evidence but not settle it. The boots are an ordinary mystery with an ordinary answer: people take them off to warm their feet, leave in a hurry, and sometimes take the wrong pair.",
+   "answer": "Never answered: the longest sounding line in Coldwater is two thousand feet and comes back dry, warm and shorter. Miners' lamps sometimes float up, still lit. More evidence can always turn up. It is never settled. The boots are an ordinary mystery with an ordinary answer: people take them off to warm their feet, leave in a hurry, and sometimes take the wrong pair.",
    "connects": [
     "The Far Line",
     "The Bottomless Claim",
@@ -263,9 +266,9 @@
   },
   {
    "name": "The Lost Tunnel",
-   "see": "A finished stone portal with a date plate left blank, and two clean rails going in. There is no far entrance on any map, and nobody on the other side of the mountain has seen one. Snow does not settle within ten feet of it.",
+   "see": "A finished stone portal with a date plate left blank, and two clean rails going in. There is no far entrance on any map. The road over the top, where you might have gone to look, is under the tunnel's own spoil. Snow does not settle within ten feet of it.",
    "question": "Where does it come out?",
-   "answer": "At Terminus. The rails stop being ordinary about four hundred paces in. The first forty-two miles beyond were paid for, a name to a mile, with the names of the forty-two who dug it, the only time the Railway spent people without buying them first. Until Act 3 a player who walks in finds the dark, a warm draught, and then the entrance again.",
+   "answer": "At Terminus. The rails stop being ordinary about four hundred paces in. The first forty-two miles beyond were paid for, a name to a mile, with the names of the forty-two who dug it, the only time the Railway spent people without buying them first. The Hessik houses gave leave for a tunnel that stopped inside the mountain, and hold a paper saying so. Until Act 3 a player who walks in finds the dark, a warm draught, and then the entrance again.",
    "connects": [
     "Terminus",
     "The Quiet Engine",
@@ -309,9 +312,9 @@
   },
   {
    "name": "One Log Toll",
-   "see": "A bar across the road and a hut beside it. The toll is one log, any size. The heap is higher than the hut, and the toll-keeper is cold, because the logs are not hers to burn.",
+   "see": "A bar across the road, standing open, because Hessik roads are free. The toll is one log, any size, if you feel like it. Most people do, once Dussik Linneth has looked at them. The heap is higher than her hut, and she is cold, because the logs are not hers to burn.",
    "question": "Whose are they, then?",
-   "do": "Pay a log, or split the heap and carry a load up to Widow's Rest for Building credit.",
+   "do": "Give a log, or split the heap and take a load round for Building credit. It goes to the huts and to old people living alone, on a list Linneth knows by heart. She will name every stop on it except the one that is her own mother, who says she needs nothing and burns the most.",
    "connects": [
     "Widow's Rest",
     "Coldwater"
@@ -342,12 +345,13 @@
   },
   {
    "name": "The Stove With No House",
-   "see": "An iron cooking stove standing in open snow, lit, with a kettle on. There are no walls near it. The path to it is well swept.",
-   "question": "Whose kitchen was this?",
-   "do": "Warm up and feed it a log, or use Building to put up one plank of wall. Other players' planks stay.",
+   "see": "An iron cooking stove standing in open snow, lit, with a kettle on. There are no walls near it. The path to it is well swept. The woman sweeping is Sennik Halla, the Hessik hut warden, and she would rather you did not thank her.",
+   "question": "Where did the hut go?",
+   "do": "Warm up and feed it a log, or use Building to put up a plank against the wind. Other players' planks stay too, until there are enough to hang a door on. Then Halla takes them down and stacks them. \"It has no door,\" she says. \"Don't build me one.\"",
    "connects": [
     "The Key Oak",
-    "Coldwater"
+    "Coldwater",
+    "The Number Field"
    ],
    "v1": false
   },
@@ -374,9 +378,9 @@
   },
   {
    "name": "The Disagreeing Cairns",
-   "see": "Two stone stacks ten feet apart, each pointing a different way to Widow's Rest. Each has a smaller stack beside it, pointing at the other one rudely.",
-   "question": "Which builder is still alive?",
-   "do": "Move one stone. By morning someone has moved it back and left a note. Following either works, but one takes longer and has better views.",
+   "see": "Two stone stacks ten feet apart, each pointing a different way to Widow's Rest. Each has a smaller stack beside it, pointing at the other one rudely. It is all good Hessik stonework, including the rude parts.",
+   "question": "Which house has the right road?",
+   "do": "Move one stone. By morning someone has moved it back and left a note. Following either works, but one takes longer and has better views. The builders are two brothers-in-law who share a bench at the winter office and have never raised it there, since each would have to explain the other's route fairly.",
    "connects": [
     "Widow's Rest"
    ],
@@ -530,9 +534,9 @@
   },
   {
    "name": "The Number Field",
-   "see": "Rows of iron stakes behind the station, each with a number instead of a name. They run from one to twenty-two. There is a hole dug for twenty-three, and it is kept clear of snow.",
+   "see": "Rows of iron stakes behind the station, each with a number instead of a name. They run from one to twenty-two. Each has a small heap of coal beside it, some of it fresh. There is a hole dug for twenty-three, and it is kept clear of snow.",
    "question": "Who is twenty-three?",
-   "do": "Clear a stake and sit with it. With evidence from the crew's camp you can write a true epitaph.",
+   "do": "Clear a stake and sit with it. Take coal if you like. The Hessik houses do, before the snow and after it, and will nod to you and say nothing. With evidence from the crew's camp you can write a true epitaph.",
    "connects": [
     "Coldwater",
     "The Lost Tunnel",
@@ -544,7 +548,7 @@
    "name": "Checkman's Hut",
    "see": "A hut with a board of brass hooks where the crew hung their number tags. Twenty-two hooks are full and twenty are bare. The pay window has been bricked up from the inside.",
    "question": "What was the last thing passed through it?",
-   "do": "Open the pay drawer with Safecracking. It holds wages, counted out, for people the ledger says were never hired.",
+   "do": "Open the pay drawer with Safecracking. It holds wages, counted out, for people the ledger says were never hired. Under it is a quote from Sohkel Irras to feed and heat forty-two, with the line for fares home struck out before he priced it.",
    "connects": [
     "The Lost Tunnel"
    ],
@@ -574,7 +578,7 @@
    "name": "Sleeping Navvy",
    "see": "A ridge that looks exactly like a man asleep on his back with his hat over his face. The Old Grade goes round him, at some expense.",
    "question": "Who paid for the detour?",
-   "do": "Prospect along the ribs for blue quartz. Do it quietly. Loud digging brings down small stones.",
+   "do": "Prospect along the ribs for blue quartz. The Hessik houses on this slope allow hand tools and no powder. Do it quietly. Loud digging brings down small stones.",
    "connects": [
     "The Lost Tunnel"
    ],
@@ -606,7 +610,7 @@
    "name": "Three-Coat Crossing",
    "see": "A frozen creek where the smugglers' track leaves for the Territory. A rack holds coats in three colours, with a note: MARSHAL, BUYER, NEITHER.",
    "question": "Who takes the one marked NEITHER?",
-   "do": "Wear a coat over the line and carry its cargo. Guarding, smuggling and robbing all start here. Past the creek there is no law.",
+   "do": "Wear a coat over the line and carry its cargo. Guarding, smuggling and robbing all start here. Past the creek the law is Tolvat. It looks after the grass, the water and the cattle, and leaves you to look after yourself.",
    "connects": [
     "The Territory",
     "The Unlisted"
@@ -779,7 +783,7 @@
    "name": "The Smokeless Chimney",
    "where": "The sixth chimney in Coldwater, over the closed chandlery.",
    "found_by": "Six pipes leave the stove, and only five roofs are clear of snow. The sixth chimney has rope wear on its lip and no soot. Osk will not hire out stones within sight of it, and will not say why.",
-   "truth": "It is a dry shaft to a cellar the Unlisted use. People who are in nobody's ledger winter there. Osk takes them hot stones and marks them down as breakages.",
+   "truth": "It is a dry shaft to a cellar the Unlisted use. People who are in nobody's ledger winter there. Osk takes them hot stones and marks them down as breakages. The Hessik upstairs know. Under the door law these are cold people who have come in, and nobody has asked their names because nobody is sure they are warm yet.",
    "reward": "A smugglers' store with fair prices, or a story worth selling. The first keeps you welcome.",
    "connects": [
     "Coldwater",
@@ -843,7 +847,7 @@
    "name": "The Late Light",
    "where": "The third shutter slot on the east side of the High Lantern lamp room.",
    "found_by": "Wren logs an answering light beyond the mountains every night. Compare the log with the lamp book. The answers match what High Lantern sent, word for word, eleven minutes late.",
-   "truth": "It is their own light coming back from somewhere past the edge of the map. Everything sent out there returns. On the forty-one dark nights something still came back, and it was not blank. Writers should not say what sent it.",
+   "truth": "It is their own light coming back from somewhere past the edge of the map. Everything sent out there returns. On the forty-one dark nights something still came back, and it was not blank. What sent it is never said.",
    "reward": "The right to send one short message and receive it back, once, with a word changed.",
    "connects": [
     "High Lantern",
@@ -933,7 +937,7 @@
   {
    "name": "Please Don't Strike Up",
    "giver": "Isak Thorne",
-   "hook": "A brass band of fourteen has been booked at High Lantern by mistake. They are halfway up the Lantern Stair, in high spirits. The next half mile is under the Avalanche Bell. Their leader, Bertram Stamp, believes that music lifts the feet.",
+   "hook": "A brass band of fourteen from Hask has been booked at High Lantern by mistake. They are halfway up the Lantern Stair, in high spirits. The next half mile is under the Avalanche Bell. Their leader, Bertram Stamp, is not from Hask, and believes that music lifts the feet. The other thirteen are Hessik miners. They have been telling him about this slope since the bottom, and he takes it for nerves.",
    "turn": "The band is not a mistake. Wren booked them. She wanted a noise loud enough to make Isak talk about the last time that slope came down.",
    "choice": "Stuff the instruments and get them over in silence, or turn them round and break their hearts. Then help Wren ask Isak straight out, or let him play the triangle and say nothing.",
    "lives": [
@@ -1010,8 +1014,8 @@
    "name": "Four Walls and a Kettle",
    "giver": "Tobias Greer",
    "hook": "Tobias keeps passing a lit stove that has no house. It upsets him as a craftsman. He has timber and a free week, and wants help putting a house round it, from the inside out.",
-   "turn": "Every wall that goes up matches one that used to be there. The nail holes line up. The house was somebody's, and as it returns so does the wear: a low hook for a child's coat, a step worn on one side.",
-   "choice": "Finish it as it was and hang its key back on the lock from the Key Oak, or build something new for people who need a roof now. Tobias will do either. He insists on making the chairs.",
+   "turn": "By morning the walls are down, the planks are stacked and the nails are straightened in a jar. Sennik Halla did it. There was a hut here and she was its warden. Nine winters ago she locked it to save coal for people she knew. The tunnel crew reached the door that night, and twenty-two of them are in the Number Field. Afterwards she took the walls down so that nobody could lock it again, herself included, and hung the key on the Key Oak, where keys go when there is no door. She has kept the stove lit since. She says all this while making you tea, and is annoyed to be asked.",
+   "choice": "Build it with three walls, a roof and no place for a door, which takes a night of talking and is the only house she will leave standing. Or let it be open snow, and give her the timber to burn in the other huts. Either way she has never been to the Number Field, though it is on her house's list, and somebody else has always gone for her. Walk down with her, or keep quiet that you noticed. If you know who Eben is, you also know that one man from that night is alive, and you must decide whether to say so. Tobias makes the chairs in every case.",
    "lives": [
     "builder",
     "storyteller"
@@ -1019,15 +1023,16 @@
    "places": [
     "The Stove With No House",
     "Coldwater",
-    "The Key Oak"
+    "The Key Oak",
+    "The Number Field"
    ],
-   "solo": "Every plank can be placed by one person. Work left half done is kept, and other players' planks count toward the same house.",
+   "solo": "Every plank can be placed by one person, and other players' planks count toward the same shelter. The snow brings it down in time and it is built again, so nobody comes too late. What Halla says to you depends on what you chose.",
    "v1": false
   },
   {
    "name": "One Over",
    "giver": "The Widow Hale",
-   "hook": "It is a real storm for once. There are six guests at the table, and someone knocks. The rule is six. Judith Cole moves her stool. The Widow says you had better see who it is, since you are nearest and she has just mopped.",
+   "hook": "It is a real storm for once. There are six guests at the table, and someone knocks. The rule is six. The door law is older, and says that anyone cold comes in. Judith Cole moves her stool. The Widow says you had better see who it is, since you are nearest and she has just mopped.",
    "turn": "The seventh is Verity Sloane, buying for the Railway. She has a fair offer for the lodge's name in her case, and frostbite. She says she will freeze on the step before she lies about why she came.",
    "choice": "Give up your own bed, and she stays to argue her case at the table with everyone. Or settle it with a three-way standoff in the stable: you, Judith and Verity, one bed. Or send her on with a coat and a guide, and be the guide.",
    "lives": [

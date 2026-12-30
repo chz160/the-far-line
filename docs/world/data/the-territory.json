@@ -1,13 +1,14 @@
 {
  "name": "The Territory",
- "summary": "The ground inside the railway loop, where the railway towns' law stops. Other people's law was here first and is not drafted. [Nations: to be created with Native writers] It is the short way to everywhere, and it is where you can lose what you are carrying. The outlaws and drifters who moved in rob each other, feed each other, and hold their own trials. What they do not do is write anything down, so the place changes while you are looking for it.",
- "approach": "From Mudwater you pass Turnback Post, and the rain stops at a line in the road. From the desert you come over Mirror Flats and the salt gives way to red ground and white dust. The music goes first. You hear your own boots, then your own theme on a whistle, and you learn to listen for anybody else's. Halloran's gate at Truce has a bell and a shelf. He will take your gun and offer you a white token. While you carry the token nobody can rob you and you can't rob them, and you can't pick up anything but story items.",
- "layout": "A basin of black rock and red dirt with the railway loop all the way round it. The White Token Road crosses it from Mudwater Hills to the desert and is the only road most people ever use. From Turnback Post it runs past Where the Rain Quits, Old Surrender and the Second Gun Patch to Truce. Then it passes Quarles Loses Again and the Paste Kettle to the Wanted Wall. Chalk, One Cent stands at the north mouth of the Shortcut, Back-Up Bend is inside it, and the Couldn't Say Shelf is at the south mouth, where a side path drops to San Perdido. The main road goes on by Roof, Resting and the Possible Post to Lastly, then the Pick of the Noon, the Wreck of the Noon Express, the Forecast Sheep and Mirror Flats. Four rougher trails leave it. The Round follows No Name from camp to camp: Where Camp Was, the Onion Row, the Eight-Hour Blanket, the Watched Tree, the Extra Fire, Saddlebag Chapel, Wait Here, Since Tuesday. The Vault Road goes from Truce to the Counting House and Buzzard Court: Toll Under New Management, the Visitors' Safe, the Paper Dune, the Vault Door Bridge, Bolters' Pasture, Verdict Soup, the Open Cell. The Dead Wire comes down from Big Grass and White Pass to Dead Man's Telegraph: the Shrinking Block, Two-Door Surgery, the Listening Spoon, the Fused Acre, Smoke All Round, the Gap in the Backdrop. The Old Water climbs from Smuggler's Stair up a dry riverbed: Keel Scrape, Don't Fetch the Hat, Horse Dye Hollow, the Whisper Store, the Door Slide, the Stolen Carousel, the Barn Nobody Missed.",
- "history": "People were living here long before anyone called it the Territory, and they live here now. Whose country it is, and what they call it, is not for this draft to say. [Nations: to be created with Native writers]. The name in use came from the Meridian & Far Railway. Its first surveyors went around the middle because the middle would not give them leave, and a clerk needed a word for the hole in the map. No governor ever agreed to pay for law inside it. People who wanted no law moved in, then people who wanted to rob them, then a woman selling lunch. A bank was built on the theory that thieves need one too. That lasted two years. There was also a town in the middle of the Shortcut, with a porter and a branch line from Mudwater. The rails ran on past its platform to a gravel pit by the salt, where the trains turned round. They have been lifted since, all but the last mile. Ask about it and people tell you how good the road is.",
- "forgetting": "Nobody keeps records here, so it changes the fastest. Directions go off like milk. A path can be gone in a month if no one mentions it, and a man nobody has spoken of by Friday may be hard to recognise on Monday. The Unlisted get the worst of it, since being in no book is the whole idea. The one thing that holds is the Wanted Wall. It is the only list in the Territory, and some people have been slow to clear their names for that reason.",
+ "summary": "The ground inside the railway loop, where the railway towns' law stops and Tolvat law goes on. The Tolvat call it This Side, and it is on the stationery. Their law on the open strip covers grass, water, livestock, graves and their own citizens. What visitors do to each other is, by statute, their own affair. It is the short way to everywhere, and it is where you can lose what you are carrying. The outlaws and drifters who moved in rob each other, feed each other, and hold their own trials. What they do not do is write anything down, so their side of the place changes while you are looking for it.",
+ "approach": "From Mudwater you pass Turnback Post, and the rain stops at a line in the road. From the desert you come over Mirror Flats and the salt gives way to red ground and white dust. The music goes first. You hear your own boots, then your own theme on a whistle, and you learn to listen for anybody else's. Halloran's gate at Truce has a bell and a shelf. He will take your gun and offer you a white token. While you carry the token nobody can rob you and you can't rob them, and you can't pick up anything but story items. The rule behind it is a Tolvat one: a person with nothing to sell, who takes nothing, needs no leave to cross. Kettrin Stavo, at a folding table behind him, writes the token in her book.",
+ "layout": "A basin of black rock and red dirt with the railway loop all the way round it. Visitors see the open strip: the White Token Road, the rougher trails, and the ground a rifle can reach from them. Behind it is the closed country, with the hay, the herds and Steddar, the Tolvat seat, which has six thousand people and no road signs to it. The two are divided by a plain fence with a gate and a bell. Ring it and somebody comes, asks what you want, and says no. The White Token Road crosses it from Mudwater Hills to the desert and is the only road most people ever use. From Turnback Post it runs past Where the Rain Quits, Old Surrender and the Second Gun Patch to Truce. Then it passes Quarles Loses Again and the Paste Kettle to the Wanted Wall. Chalk, One Cent stands at the north mouth of the Shortcut, Back-Up Bend is inside it, and the Couldn't Say Shelf is at the south mouth, where a side path drops to San Perdido. The main road goes on by Roof, Resting and the Possible Post to Lastly, then the Pick of the Noon, the Wreck of the Noon Express, the Forecast Sheep and Mirror Flats. Four rougher trails leave it. The Round follows No Name from camp to camp: Where Camp Was, the Onion Row, the Eight-Hour Blanket, the Watched Tree, the Extra Fire, Saddlebag Chapel, Wait Here, Since Tuesday. The Vault Road goes from Truce to the Counting House and Buzzard Court: Toll Under New Management, the Visitors' Safe, the Paper Dune, the Vault Door Bridge, Bolters' Pasture, Verdict Soup, the Open Cell. The Dead Wire comes down from Big Grass and White Pass to Dead Man's Telegraph: the Shrinking Block, Two-Door Surgery, the Listening Spoon, the Fused Acre, Smoke All Round, the Gap in the Backdrop. The Old Water climbs from Smuggler's Stair up a dry riverbed: Keel Scrape, Don't Fetch the Hat, Horse Dye Hollow, the Whisper Store, the Door Slide, the Stolen Carousel, the Barn Nobody Missed.",
+ "history": "The Tolvat own it. They were running stock here and quarrelling about gates long before a railway wanted to cross. Their law says that every leave to cross or stay must have a name, a purpose, two ends and a last day. The Meridian & Far Railway applied three times to come through the middle. The first form left the far end blank. The second said \"to be determined\". The third said \"onward\". The clerk at Steddar wrote back that a road with one end is not a road. So the surveyors went round, which is why there is a loop, and a Railway draughtsman needed a word for the hole in his map. He wrote Territory. Before that he had tried Toll Flats, and drawn a swamp. When people who wanted no law moved in, the Sitting, which is the Tolvat government, priced the constables and voted thirteen to one to leave them to each other. Then came people who wanted to rob them, then a woman selling lunch. She was Kettrin Stavo's grandmother. It was her road, and she had come to see who was on it. A bank was built on the theory that thieves need one too. That lasted two years. There was also a town in the middle of the Shortcut, with a porter and a branch line from Mudwater. The branch had two ends, Mudwater and a gravel pit by the salt where the trains turned round, so it got its leave. Harrow was a tenant on a thirty-year lease with nine to run. The Railway bought its name and believed that the ground came with it. The rails have been lifted since, all but the last mile. The lease was never sold, and is still in force, and somebody still pays the rent. Lastly is a tenant too. The Railway's contract for it carries a landlord's consent signed by one member of the Sitting, Radvat Kolm, and one member cannot give it. Ask most people about the middle of the Shortcut and they tell you how good the road is.",
+ "forgetting": "Visitors keep no records here, so their side of it changes the fastest. Directions go off like milk. A path can be gone in a month if no one mentions it, and a man nobody has spoken of by Friday may be hard to recognise on Monday. The Unlisted get the worst of it, since being in no book is the whole idea. The one thing they have that holds is the Wanted Wall. It is the only list the outlaws ever made, and some people have been slow to clear their names for that reason. The Tolvat write everything down and it gets them too. With them a story has an owner, like a cow, and when an owner dies with nobody told, it goes in the strays column of the Steddar paper for thirty days. The column is getting longer. Kettrin Stavo has written READ THIS EVERY MORNING on the Harrow lease. It works until about lunch.",
  "dangers": [
   "Other players. You are open to robbery and gunfire here unless you carry a white token, and what you carry can be lost",
   "Toll gangs, who work a rota and are strict about handover times",
+  "Tolvat road wardens, if you cut a fence, foul a spring, burn grass, take stock or disturb a grave. There are five of them and they are prompt. If you are only being robbed, they wish you luck",
   "Thin crust on the Old Water, which drops you to the waist and keeps your hat",
   "Dust storms from the south, which last about four minutes. The sheep lie down first",
   "Powder left in the sun at the Whisper Store",
@@ -17,7 +18,7 @@
  "animals": [
   "Buzzards, which attend trials and are quieter than the public",
   "Retired getaway horses that bolt at any bell",
-  "Forty-odd sheep with an opinion about the weather",
+  "Forty-odd sheep with an opinion about the weather, and a shepherd with a different one",
   "Pack mules that stop at the site of every robbery they remember",
   "Ringtails, which steal soap",
   "Small brown bats in the canyon, out at dusk in a line thin enough to read by",
@@ -31,7 +32,8 @@
   "Wheat paste",
   "Lightning glass",
   "Onions",
-  "White tokens, which are free, and are sold anyway to people who don't ask"
+  "White tokens, which are free, and are sold anyway to people who don't ask",
+  "Tolvat wool, hay and locks. The locks are the good ones"
  ],
  "weather": "Dry, with a white haze by ten in the morning. The rain from Mudwater stops at the border as if it had been told to. Dust storms come from the south two or three times a week. You see a brown wall, the sheep go down, and you have about a minute to find something to stand behind. Dry lightning hits the Fused Acre and very little else. Nights are cold and clear, and you can count the campfires on the ridge, which is not always wise.",
  "palette": [
@@ -39,21 +41,23 @@
   "Blood red dirt #8E1F1A",
   "White dust #EDE6DA",
   "Rust plate #A2502B",
-  "Token white #FBF8F0"
+  "Token white #FBF8F0",
+  "Tolvat oxide green #4A6B57, on jackets and gates. Nobody else here wears it"
  ],
- "music": "All motifs are original. The region starts with nothing: wind, tack and boots, for as long as a minute. Other players' themes are the main music, and they come in on the side of the screen the person is on. The land's own motif is four notes in A minor at 63 bpm, on a low bowed bass with one loose string: down a fifth, up a half step, held, then cut off early. Truce plays it at 72 bpm in A major on a toy piano and a hand bell, politely, with the last note put back. Lastly gives it to a trumpet with a cold and a single brushed drum, two beats short in every phrase. No Name adds a hummed line and a spoon on a pan and shifts key a tone up or down each time the camp moves. Fights drop everything but a stamped heel and a scraped guitar string at 126 bpm. In the middle of the Shortcut Harrow's five notes are played on a broom and a hinge, the fourth missing, and the ribbon shows the blank.",
+ "music": "All motifs are original. The region starts with nothing: wind, tack and boots, for as long as a minute. Other players' themes are the main music, and they come in on the side of the screen the person is on. The land's own motif is four notes in A minor at 63 bpm, on a low bowed bass with one loose string: down a fifth, up a half step, held, then cut off early. Truce plays it at 72 bpm in A major on a toy piano and a hand bell, politely, with the last note put back. Lastly gives it to a trumpet with a cold and a single brushed drum, two beats short in every phrase. No Name adds a hummed line and a spoon on a pan and shifts key a tone up or down each time the camp moves. Near the closed country on a still night there is a button accordion and a tuba, a long way off, and two people singing against each other to win. A small green light on that edge of the screen beats with it. Fights drop everything but a stamped heel and a scraped guitar string at 126 bpm. In the middle of the Shortcut Harrow's five notes are played on a broom and a hinge, the fourth missing, and the ribbon shows the blank.",
  "phrases": [
   "\"Not in camp.\" Later, and somewhere else. Used for fights, debts and proposals.",
   "\"I came by the long road.\" I have been through the Shortcut and don't want to be asked.",
   "\"He's got his receipt.\" He is ready to leave, or he is dead.",
   "\"Mind who's behind the sheep.\" Bad weather, or worse company.",
-  "\"Say me round a bit.\" Goodbye. It asks you to mention the speaker to somebody by the end of the week."
+  "\"Say me round a bit.\" Goodbye. It asks you to mention the speaker to somebody by the end of the week.",
+  "\"Where does it stop?\" The Tolvat ask it of roads. By now everybody asks it of stories, card games and marriage proposals."
  ],
  "towns": [
   {
    "name": "No Name",
    "pitch": "An outlaw camp of thirty tents that moves every few days and has only one rule: not in camp. The Railway tried to buy it once. The contract had a space for the name of the town, and nobody could fill it in. It may be the safest place on the map for that reason, or the most likely to vanish.",
-   "layout": "Tents in a rough horseshoe with the open end downwind. Ivy's tent is at the bend and has no door flap. The Cook's wagon stands in the middle, since everything else is measured from it. Horses are tied outside, saddled. The camp has twelve possible sites. It is always at one of them, and the smoke is visible from about two minutes away. When it moves, the order is horses, tents, stove, Ivy.",
+   "layout": "Tents in a rough horseshoe with the open end downwind. Ivy's tent is at the bend and has no door flap. The Cook's wagon stands in the middle, since everything else is measured from it. Horses are tied outside, saddled. The camp has twelve possible sites, all on Tolvat ground. Ivy pays the camp rent to the lease table at Truce, in a different false name each month and always on time. It is always at one of them, and the smoke is visible from about two minutes away. When it moves, the order is horses, tents, stove, Ivy.",
    "services": [
     "Fence for stolen goods, at half price and no questions",
     "Cook wagon: meals that restore grit",
@@ -103,10 +107,11 @@
   },
   {
    "name": "Truce",
-   "pitch": "A single street where guns are checked at the gate. Two gangs once fought here until both ran out of bullets at the same moment, and in the quiet somebody asked if anyone else was hungry. The town has been polite ever since, out of nerves.",
-   "layout": "One straight street with a gate at each end and no alleys, so that nobody can wait in one. Halloran's gatehouse is at the Mudwater end, with four hundred numbered pegs. The barber's is halfway along, facing a mirror hung outside, so customers can see both gates. Suyin Cho's bar is opposite. The livery has two doors a long way apart. The far gate opens towards the Wanted Wall. Checked guns travel along the street on an overhead line and are handed back, against the receipt, at whichever gate you leave by. All the hitching rails are on one side, because the other side was shot off and nobody could agree to replace it.",
+   "pitch": "A single street where guns are checked at the gate. Two gangs once fought here until both ran out of bullets at the same moment, and in the quiet the woman who had been selling lunch to both of them asked if anyone else was hungry. She was Tolvat, and it was her road. The town has been polite ever since, out of nerves.",
+   "layout": "One straight street with a gate at each end and no alleys, so that nobody can wait in one. Halloran's gatehouse is at the Mudwater end, with four hundred numbered pegs and, just inside the door, the folding table where Kettrin Stavo keeps the Tolvat lease books. The barber's is halfway along, facing a mirror hung outside, so customers can see both gates. Suyin Cho's bar is opposite. The livery has two doors a long way apart. The far gate opens towards the Wanted Wall. Checked guns travel along the street on an overhead line and are handed back, against the receipt, at whichever gate you leave by. All the hitching rails are on one side, because the other side was shot off and nobody could agree to replace it.",
    "services": [
     "Gun check and white tokens at the gatehouse",
+    "Lease table in the gatehouse: leave to cross, camp or build. Bring a name, a purpose, two ends and a last day",
     "Barber: change your looks, hear who is wanted",
     "Suyin Cho's bar: cards, beds, the last drink",
     "Livery and horse storage",
@@ -131,6 +136,7 @@
     }
    ],
    "people": [
+    "Kettrin Stavo, Tolvat lease clerk for the open strip, at the folding table in the gatehouse, with a key on her belt and six pockets of other people's paperwork. She wants Harrow, her tenant, to answer a letter. She does not say that the rent still comes on the first of each month, in cash, in an envelope that smells of peppermint. She shows you once you have been to the middle. \"Where does it start, where does it stop, and when are you leaving? People find the third one rude.\"",
     "Suyin Cho, who serves the last drink before the open road and agrees with Sal Merriman that it is worse",
     "Davy Doyle, dishwasher, who meant to write to his sister in Mudwater and has now left it so long that he needs a better excuse",
     "Evander Loame, liveryman, who stables enemies at opposite ends and has run out of ends",
@@ -141,7 +147,7 @@
     "quiet": "Half the pegs in the gatehouse are bare. Leander shaves himself twice a day to keep his hand in. The bar shuts at ten, and people walk down the middle of the street because there is no one to step round.",
     "dilapidated": "The far gate has dropped off a hinge and is propped with a chair. The livery roof is open at one end. Men with undeclared guns stand about on the bar porch, and Halloran asks them for the guns every single time.",
     "ruin": "Two rows of front steps with nothing behind them. The original bullet holes are showing in the few boards left, and so are the messages people pushed into them. Halloran still opens the gate, though the fence on both sides has gone.",
-    "gone": "A gatehouse and a barber's chair, sixty yards apart. A rope is laid on the ground where the street was. People who walk between them still keep to it, and still leave their guns at one end."
+    "gone": "A gatehouse with a folding table in it, and a barber's chair, sixty yards apart. A rope is laid on the ground where the street was. People who walk between them still keep to it, and still leave their guns at one end."
    },
    "revive": "Every gun handed in fills a peg, and every twenty pegs pays for repairs. Players haul boards, mend the gate, wash dishes, host parleys and bring news for the barber's mirror. The first building rebuilt on the bare side of the street decides who gets rails there, so rival crews race politely for it. A restored Truce keeps its patches unpainted. You can read the street as a list of who helped, in different woods.",
    "connects": [
@@ -156,7 +162,7 @@
   {
    "name": "Lastly",
    "pitch": "A town mostly gone already, and proud of it. It has twelve names in the register, a hotel with one wall, and a strong feeling that everywhere else is overdoing things. The Railway would like to buy it. The price is fair, which is the worrying part.",
-   "layout": "A short slope of red ground with a street you can make out by its doorsteps. Birdie's hotel stands at the top: one wall, a staircase, six beds and a very good front door. The graveyard is behind it and is the best kept part of town. The well, the forge and the school share the middle. The remaining lots are pegged and labelled with what used to be there and what somebody would like there next. A visitor board hangs on the hotel's wall.",
+   "layout": "A short slope of red ground with a street you can make out by its doorsteps. Birdie's hotel stands at the top: one wall, a staircase, six beds and a very good front door. The graveyard is behind it and is the best kept part of town. The well, the forge and the school share the middle. The remaining lots are pegged and labelled with what used to be there and what somebody would like there next. The ground is let by the Tolvat at four dollars a year. Birdie takes round a hat, and Kettrin Stavo rides over with the receipt and stays to lunch. A visitor board hangs on the hotel's wall.",
    "services": [
     "Hotel: rest, storage, a view from every room",
     "Building yard: timber, nails, plans, lots to fill",
@@ -210,7 +216,7 @@
    "name": "The Shortcut",
    "see": "A red canyon, straight as a hallway and a wagon and a half wide. It halves any journey. Travellers come out of the south end in good time, a little pale, and talk about the surface of the road. Halfway along there are chalk marks on the walls in a hundred hands, some of them crossed out by the same person.",
    "question": "Why does nobody say what is in the middle?",
-   "answer": "Because they can't hold on to it. Harrow stood there. What is left is a platform, a lamp post, and a door frame with no wall and a swept floor behind it. The town's name was sold, so the sight of it slides off people a few steps later. They remember a gap and are embarrassed by it. A traveller with a HARROW ticket keeps hold of it better than most. Prosper Keene, once the town clerk, comes on the first of the month to sweep and does not know why.",
+   "answer": "Because they can't hold on to it. Harrow stood there. What is left is a platform, a lamp post, and a door frame with no wall and a swept floor behind it. The town's name was sold, so the sight of it slides off people a few steps later. They remember a gap and are embarrassed by it. A traveller with a HARROW ticket keeps hold of it better than most. Prosper Keene, once the town clerk, comes on the first of the month to sweep and does not know why. On his way home he pushes an envelope of money through the gatehouse door at Truce. It is the rent. He does not know that either, and the Tolvat, who own the ground, have not been able to find anybody to thank.",
    "connects": [
     "Harrow",
     "Truce",
@@ -236,7 +242,7 @@
    "name": "Buzzard Court",
    "see": "A round pit with three rings of stone seats and a rail worn smooth by elbows. Buzzards take the top row and people leave it to them. There is no jail here and no rope. There is one chair at the bottom, and a jar of black and white pebbles.",
    "question": "Who judges outlaws?",
-   "answer": "The last person they convicted. The pit was the quarry for the Counting House, and the seats are the loading steps. When the bank failed, robbers met here to divide the blame. No one trusted anybody to be judge, so they made it the sentence. Found guilty, you hear cases, unpaid, until someone else is found guilty. The present judge is Shiloh Hatch, four years in the chair, who stole a cheese. She has become very careful about evidence and longs to convict somebody.",
+   "answer": "The last person they convicted. The pit was the quarry for the Counting House, and the seats are the loading steps. When the bank failed, robbers met here to divide the blame. No one trusted anybody to be judge, so they made it the sentence. Found guilty, you hear cases, unpaid, until someone else is found guilty. The Sitting owns the pit, lets it at a dollar a session, and has never asked how a case came out. The present judge is Shiloh Hatch, four years in the chair, who stole a cheese. She has become very careful about evidence and longs to convict somebody.",
    "connects": [
     "Mercy",
     "The Counting House",
@@ -262,7 +268,7 @@
    "name": "Wanted Wall",
    "see": "A cliff ninety feet high, scaled with wanted posters like a fish. New ones go on over old ones, so it is thicker every year and flaps in the wind. Ladders lean on it. Near the ground a square has been cut down through all the layers, like a well, and people put their hands in to feel how deep it goes.",
    "question": "Which is the oldest?",
-   "answer": "The one at the bottom of the square hole. It has no face on it. WANTED, ANYONE WHO REMEMBERS US. It is signed by Harrow, and the reward is a shovel. Everything else was pasted on top afterwards, because one poster on a cliff looks like an invitation. The best tracker's notes in the Territory are pencilled in the margins here, since the wall is the only paper that anyone looks after.",
+   "answer": "The one at the bottom of the square hole. It has no face on it. WANTED, ANYONE WHO REMEMBERS US. It is signed by Harrow, and the reward is a shovel. Everything else was pasted on top afterwards, because one poster on a cliff looks like an invitation. The best tracker's notes in the Territory are pencilled in the margins here, since the wall is the only paper the visitors look after.",
    "connects": [
     "Harrow",
     "Truce",
@@ -275,7 +281,7 @@
    "name": "Dead Man's Telegraph",
    "see": "Two miles of poles crossing open ground, with one wire, cut at both ends. The ends hang about a foot off the dirt. In the middle is a relay hut with a chair, a dead battery and a key. The key taps. A small lamp above it blinks at the same time.",
    "question": "Who keeps sending?",
-   "answer": "Adeline Thrale, from the shuttered window at Terminus. This is for writers only and her name must not appear here before chapter 3.5, when the second window is found. She has a key and no line, and taps out of habit when the queue is short: weather, the time, small questions. From Act 3 she taps the numbers of tickets. Why the taps arrive on this wire is never explained. The dead man in the name was a line rider who was reported dead, came back and could not get the form changed.",
+   "answer": "Adeline Thrale, from the shuttered window at Terminus. Players must not see her name here before chapter 3.5, when the second window is found. She has a key and no line, and taps out of habit when the queue is short: weather, the time, small questions. From Act 3 she taps the numbers of tickets. Why the taps arrive on this wire is never explained. The dead man in the name was a line rider who was reported dead, came back and could not get the form changed.",
    "connects": [
     "The Lost Tunnel",
     "The Humming Wire",
@@ -331,12 +337,13 @@
   },
   {
    "name": "The Paste Kettle",
-   "see": "A pot of wheat paste on a slow fire, stirred by Gus Okoro, who puts up the posters. He has a second pot that is soup. They look the same and he does not always say.",
+   "see": "A pot of wheat paste on a slow fire, stirred by Gus Okoro, who puts up the posters. He has a second pot that is soup. They look the same and he does not always say. At the clean end of the bench sits Radvat Kolm, who represents the open strip in the Tolvat Sitting and has beautiful gloves. He sells leave to cross at half the price of the table in Truce. The seal is lovely. The paper means nothing.",
    "question": "Who keeps ordering posters and never comes to see them?",
-   "do": "Stir the paste to the right thickness (Cooking), then climb a ladder and hang a bounty for Gus. He pays by the sheet and deducts for wrinkles.",
+   "do": "Stir the paste to the right thickness (Cooking), then climb a ladder and hang a bounty for Gus. He pays by the sheet and deducts for wrinkles. Or buy a leave from Kolm, who says, \"Everyone who comes to me gets a piece of paper. Some of them even get a good one.\" Show it to Kettrin Stavo at Truce and she swaps it for a real one, with a sigh.",
    "connects": [
     "Wanted Wall",
-    "The Long Memory"
+    "The Long Memory",
+    "Truce"
    ],
    "v1": true
   },
@@ -409,12 +416,13 @@
   },
   {
    "name": "The Forecast Sheep",
-   "see": "Forty-odd sheep on the edge of the salt. When they stand, the day is fine. When they lie in a row with their backs to you, look behind you. They do not appear to belong to anyone, and one wears a school tie.",
+   "see": "Forty-odd sheep on the edge of the salt. When they stand, the day is fine. When they lie in a row with their backs to you, look behind you. One wears a school tie. People stop to admire them and say what a wonder it is that they belong to nobody. They step round Ostrik Grell to do it. He is the shepherd, in a green Tolvat jacket. \"They're mine,\" he says. \"I'm standing right here.\"",
    "question": "Who taught them to lie in a line?",
-   "do": "Read which way they face and you know where the storm will come from, a minute early. Lie down behind the row to sit it out without losing grit.",
+   "do": "Read which way they face and you know where the storm will come from, a minute early. Lie down behind the row to sit it out without losing grit. Ostrik gives his own forecast, which is worse. He pays you to bring in a stray before the weather does (Riding or Tracking). Mention at Lastly whose sheep they are and he is delighted for a week. The tie was on that one when he bought it.",
    "connects": [
     "Mirror Flats",
-    "The Token Heap"
+    "The Token Heap",
+    "Lastly"
    ],
    "v1": true
   },
@@ -497,9 +505,9 @@
   },
   {
    "name": "Since Tuesday",
-   "see": "Two drovers, Luke Ames and Hosanna Wynn, shaking hands on a water deal. Neither will let go first, because that is the one who gets remembered as eager. It has been six days. Their cattle have wandered off together.",
+   "see": "Two drovers, Luke Ames and Hosanna Wynn, shaking hands on a water deal. Neither will let go first, because that is the one who gets remembered as eager. It has been six days. Their cattle have wandered off together. A Tolvat road warden, Kostra Venk, has been sitting on a rock since the second day, waiting for a pause in which to tell them whose water it is.",
    "question": "What were the terms? Neither is sure now.",
-   "do": "Feed them, scratch a nose, and carry terms back and forth, though they are eighteen inches apart (Telling). Find wording that lets both let go, and take a drover's tip.",
+   "do": "Feed them, scratch a nose, and carry terms back and forth, though they are eighteen inches apart (Telling). Find wording that lets both let go, and take a drover's tip. Kostra then sells them each half a day at the spring, which is what they had agreed.",
    "connects": [
     "The Drovers' Table",
     "Halfwater Junction"
@@ -586,7 +594,7 @@
   },
   {
    "name": "The Shrinking Block",
-   "see": "The finish line of the ice run, with a scale and a bucket. Riders bring block ice down from White Pass and are paid for what is left. The record is nineteen pounds. The bucket is for the ones who took the scenic route.",
+   "see": "The finish line of the ice run, with a scale and a bucket. Hessik crews cut the blocks up at White Pass, and anyone may ride one down and be paid for what is left. The record is nineteen pounds, held by Kesk Ennick of Hask, who mentions it. The bucket is for the ones who took the scenic route.",
    "question": "What did the record holder wrap it in?",
    "do": "Take a block at the White Pass end and ride it down against the sun (Riding). Cloth, straw and shade all help. So does robbing somebody who has nearly arrived.",
    "connects": [
@@ -630,9 +638,9 @@
   },
   {
    "name": "Smoke All Round",
-   "see": "The top of a black tooth of rock. From here you can see the smoke of the day train go the whole way round the edge of the world. Homesick outlaws come up at nine-fourteen to set their watches.",
+   "see": "The top of a black tooth of rock. From here you can see the smoke of the day train go the whole way round the edge of the world. After dark there is a second line of lights, well inside the first and not moving. Those are the street lamps of Steddar, where people are going home to supper. Homesick outlaws come up at nine-fourteen to set their watches.",
    "question": "On some nights the smoke stops and starts again further on. What was in between?",
-   "do": "Use the spyglass to see who is on every road below. Point out a robbery to a posse or a posse to a robber. Marks last five minutes.",
+   "do": "Use the spyglass to see who is on every road below. Point out a robbery to a posse or a posse to a robber. Marks last five minutes. The glass will also find the gate in the closed country's fence, and the bell on it.",
    "connects": [
     "Mudwater",
     "Coldwater",
@@ -653,7 +661,7 @@
   },
   {
    "name": "Keel Scrape",
-   "see": "A dry riverbed wide enough for four boats abreast. The bare rock has long grooves in it, all running the same way. A brass bell-pull is wedged in a crack, still attached to a foot of rope.",
+   "see": "A dry riverbed wide enough for four boats abreast. The bare rock has long grooves in it, all running the same way. A brass bell-pull is wedged in a crack, still attached to a foot of rope. A Tolvat fence runs down to the bed and stops sixty paces short on either side. That strip and the river belong to the Orrimay, river or no river.",
    "question": "The grooves get deeper as they go. What were the boats trying to do?",
    "do": "Pan the old gravel bars (Prospecting) for fittings, buttons and a little gold. Each brass piece can be matched to one of the boats.",
    "connects": [
@@ -676,7 +684,7 @@
   },
   {
    "name": "Horse Dye Hollow",
-   "see": "A red clay pool with pink rocks around it and a row of buckets. This is where stolen horses go to become other horses. A pink dog lies in the sun.",
+   "see": "A red clay pool with pink rocks around it and a row of buckets. This is where stolen horses go to become other horses. A Tolvat warden comes by now and then, ignores the colour, looks at the teeth, and leads her own district's horses home. A pink dog lies in the sun.",
    "question": "What colour was the dog?",
    "do": "Dye your horse, and any poster that describes it stops working until rain. Match the shade of somebody else's horse and see who gets blamed.",
    "connects": [
@@ -759,13 +767,14 @@
   {
    "name": "Swept, Fine Day",
    "where": "Under a loose board of the platform in the middle of the Shortcut. It opens after chapter 6 of the main story.",
-   "found_by": "The Couldn't Say Shelf is full of peppermints, and chalk marks near the platform are crossed out in office handwriting. One board there has no dust in its cracks. Lift it with the broom handle.",
-   "truth": "A peppermint tin with four years of notes to self, one a month. 'Swept. Fine day. Not sure whose this is.' Each says at the end that he must remember to write it down, and none of them knows about the others.",
-   "reward": "The tin. Read the notes aloud in order and Harrow's tune plays with a softer gap. Prosper Keene can be handed the tin in any later meeting. He asks if he may keep it, and offers you a receipt.",
+   "found_by": "The Couldn't Say Shelf is full of peppermints, and chalk marks near the platform are crossed out in office handwriting. Kettrin Stavo's rent envelopes, at Truce, smell of peppermint too. One board of the platform has no dust in its cracks. Lift it with the broom handle.",
+   "truth": "A peppermint tin with four years of notes to self, one a month. 'Swept. Fine day. Not sure whose this is. Paid what was owing, under the door at the gate. Not sure what for.' Each says at the end that he must remember to write it down, and none of them knows about the others. Prosper Keene sold Harrow, and he has kept up its rent ever since. That is why the Tolvat lease on the ground still holds.",
+   "reward": "The tin. Read the notes aloud in order and Harrow's tune plays with a softer gap. Show Kettrin one and she copies it into the Harrow file as a letter from the tenant. She has written to Harrow every month and it is the first answer she has had. She stamps it, and then she reads it again. Prosper Keene can be handed the tin in any later meeting. He asks if he may keep it, and offers you a receipt.",
    "connects": [
     "The Shortcut",
     "The Couldn't Say Shelf",
-    "Harrow"
+    "Harrow",
+    "Truce"
    ],
    "v1": true
   },
@@ -899,7 +908,7 @@
    "name": "Landing Number Three",
    "where": "In the bank of the Old Water, above Keel Scrape, behind a curtain of dead roots.",
    "found_by": "Iron rings are set in the rock at shoulder height, polished by rope. Count them along the bank. The gap between the second and fourth is twice as long, and the roots there move in and out as if the bank were breathing.",
-   "truth": "A ferry landing, complete with a bench, a slate of fares and a tide board. The last mark on the board is at the usual level, dated in the morning. There is no lower mark. The river did not sink. It left between one reading and the next. The fares are for a crossing with two far sides.",
+   "truth": "An Orrimay ferry landing, complete with a bench, a slate of fares and a tide board. The last mark on the board is at the usual level, dated in the morning. There is no lower mark. The river did not sink. It left between one reading and the next. A hook for the landing register is empty, and was unscrewed by somebody who took care over it. The fares are for a crossing with two far sides.",
    "reward": "A ferry token, green with age. Mother Quill at Gallows Ferry will take it, and looks at you for some time first.",
    "connects": [
     "Keel Scrape",
@@ -950,8 +959,8 @@
    "name": "The Crimes of Rollo Flint",
    "giver": "Gus Okoro, at the Paste Kettle",
    "hook": "Gus once had a blank corner on the Wanted Wall and filled it with a bandit he had made up. He gave him a scar and forty dollars. Now Rollo Flint has held up two coaches and Gus feels responsible. He wants him caught, quietly.",
-   "turn": "There is no Flint. There are at least nine of him. People with one bad deed to do have been using the name, because it is wanted already. But someone has also been leaving flour and shoes on doorsteps in Lastly, and signing for them the same way. That is Idris Quarles, spending what he is paid to lose.",
-   "choice": "Take the poster down, and nine people have to be themselves again, Quarles included, who stops out of shyness. Leave it, and Flint goes on doing both kinds of thing. Or repaint it to say WANTED FOR SHOES. Then the robbers drop the name as embarrassing, and gifts turn up signed Flint in Lastly for good, some of them left by players.",
+   "turn": "There is no Flint. There are at least nine of him. People with one bad deed to do have been using the name, because it is wanted already. The proof is on the same bench. Radvat Kolm has sold Rollo Flint nine leaves to cross, in nine handwritings, to nine different heights of man, and has written them all in his receipt book without a flicker. But someone has also been leaving flour and shoes on doorsteps in Lastly, and signing for them the same way. That is Idris Quarles, spending what he is paid to lose.",
+   "choice": "Take the poster down, and nine people have to be themselves again, Quarles included, who stops out of shyness. Leave it, and Flint goes on doing both kinds of thing. Or repaint it to say WANTED FOR SHOES. Then the robbers drop the name as embarrassing, and gifts turn up signed Flint in Lastly for good, some of them left by players. Whichever you choose, the receipt book is worth taking to Kettrin Stavo at Truce, since nothing in it was Kolm's to sell. She fines him. He pays the same day, in new Railway notes, and asks for a receipt. She writes down the numbers. By the next morning he has a new book and the same gloves.",
    "lives": [
     "outlaw",
     "gambler",
@@ -961,17 +970,18 @@
     "The Paste Kettle",
     "Wanted Wall",
     "Quarles Loses Again",
-    "Lastly"
+    "Lastly",
+    "Truce"
    ],
-   "solo": "One player can track two sets of prints, win the truth from Quarles at cards or watch his hands, and face one Flint in a fair fight. He gives up when you use his real name.",
+   "solo": "One player can lift Kolm's book while he is putting on a glove, track two sets of prints, win the truth from Quarles at cards or watch his hands, and face one Flint in a fair fight. He gives up when you use his real name. The book is a story item, so it can be carried with a white token.",
    "v1": true
   },
   {
    "name": "Neither Wagon Will Back",
    "giver": "A mule with a note on it, at the north mouth of the Shortcut",
-   "hook": "Two wagons have met nose to nose at Back-Up Bend and neither will reverse. It has been nine days. Behind them there is a queue, a card school and somebody selling tea. The note asks for a person with sense, or failing that, a rope.",
+   "hook": "Two wagons have met nose to nose at Back-Up Bend and neither will reverse. It has been nine days. Their leaves to cross ran out on the third. Kettrin Stavo has ridden down twice to extend them, and has started leaving the last day in pencil. Behind them there is a queue, a card school and somebody selling tea. The note asks for a person with sense, or failing that, a rope.",
    "turn": "Greta Boll is hauling window glass to Lastly. Sol Navarro is hauling church bells the other way. Both could have backed up on the first day. By the second they had started having breakfast together. If anybody moves, it is over, and neither has said so to the other.",
-   "choice": "Back one of them out by main force. Widen the bend, which takes timber, powder and an afternoon, so that wagons can pass there for ever. Or carry one plain sentence from Greta to Sol. Widened, the bend gets a bench with your name on it. If you carry the sentence, the queue applauds and one wagon backs up at once. They argue about which, and are still seen on the road together.",
+   "choice": "Back one of them out by main force. Widen the bend, which takes timber, powder and an afternoon, so that wagons can pass there for ever. It is Tolvat rock, so Kettrin has to sign. She does it on the spot, on condition that it does not spoil breakfast. Or carry one plain sentence from Greta to Sol. Widened, the bend gets a bench with your name on it. If you carry the sentence, the queue applauds and one wagon backs up at once. They argue about which, and are still seen on the road together.",
    "lives": [
     "builder",
     "storyteller",

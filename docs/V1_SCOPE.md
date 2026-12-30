@@ -59,4 +59,4 @@ Payments, shops for real money or paid membership; app stores; the other six reg
 - Everything heard is also seen, and the reverse.
 - Player-written text always has a report button and a way to be removed.
 - No recorded or synthesised speech and no existing melodies.
-- No Native nation is depicted until Native writers are involved.
+- Native nations are invented for this world, and their people are characters with jobs, politics and jokes. They are never scenery, a faceless enemy or a mystery.

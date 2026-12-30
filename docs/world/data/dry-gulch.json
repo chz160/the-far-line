@@ -9,7 +9,7 @@
   "The Long Way Round climbs the rim past the Big Boot, the post office, the hideout, the Prop Yard and Punchline Rock.",
   "Slowly itself moves a few tiles each day and takes a year to get from one end to the other. Then it turns round. The Slow Road is always wherever it has just been."
  ],
- "history": "The valley had people, and names for its rocks, before the wagon broke down in it, and it has them still. [Nations: to be created with Native writers] Until then no citizen in a hat may claim to have been here first. The Amberly and Clementine Combined Players were a touring company with two wagons, one for comedy and one for tragedy. The comedy wagon broke an axle in the gulch. The tragedy wagon went on to the Hollow with the stage, the curtain and most of the talent. The comedians kept the doors, the painted scenery and a mule. They gave a show to pay for the axle, then another to pay for the first. The town grew up round the ticket window. The playbills now say only \"and Clementine Combined Players\", and people assume it is a printing style. Nobody can say when the animals began to talk. The working rule is hats: anyone wearing one is a citizen. Horses can talk too, and have decided against it. A note for whoever builds this: crows here are critics, prompters and stagehands with ordinary speech. No dialect spelling, and no act on any stage is ever about somebody's people. Crows never perform in the company, sing in the band, or wear white gloves, tailcoats, straw boaters or spats. No blackface, no cakewalk, no minstrel staging, in posters or props either.",
+ "history": "The valley is a Tolvat grazing district, one of seven, and was one long before the wagon broke down in it. Tolvat families still run cattle and sheep on the floor and cut hay under the rim. Their names for the rocks are older and shorter than the ones on Posy's maps. Punchline Rock is Late Shade, because that is where the sheep go at four. The Big Boot is entered on the grazing map as Obstruction, and has been for as long as there has been a map. No citizen in a hat was here first, and the playbill says so, at the foot, under the price of pie. The Amberly and Clementine Combined Players were a touring company with two wagons, one for comedy and one for tragedy. The comedy wagon broke an axle in the gulch. The tragedy wagon went on to the Hollow with the stage, the curtain and most of the talent. The comedians kept the doors, the painted scenery and a mule. They gave a show to pay for the axle, then another to pay for the first. The Tolvat clerk who came to ask what they were doing there let them the town site for one free show a year. A Tolvat lease needs a name, a purpose, two ends and a last day. The purpose is given as comedy. The ends are the station and the ticket window. The last day is the day the axle is mended. The axle has been paid for twice and never fitted, and Meg Rudge shows it to the clerk every spring, still broken. The lease has a line for each of two managers. One line is blank, and every year Steddar writes to ask why. The town grew up round the ticket window. The playbills now say only \"and Clementine Combined Players\", and people assume it is a printing style. Nobody can say when the animals began to talk. The Tolvat families first heard of it from a hen, who wanted to know the terms. The working rule is hats: anyone wearing one is a citizen. The Tolvat grass clerks use the same rule, since it saves argument: a sheep without a hat is stock and is counted, and a sheep with a hat gets a bill of her own. Horses can talk too, and have decided against it.",
  "forgetting": "Names drop out of jokes first. A sketch has a pause in it, the audience laughs at the pause, and nobody asks who used to fill it. The tall gap in the best sketch was Lucian Amberly, a heron who played the straight part for nineteen years. One bad winter he sold his own name to a railway buyer to pay for the theatre roof. He is still in the valley, standing in a pond. Other gaps are appearing. Regulars tell stories that begin \"A fellow walks into a store\" and used to begin with somebody's name.",
  "dangers": [
   "Embarrassment, which wears grit down as well as any bullet: whitewash, hecklers, bad footing, being booed",
@@ -21,6 +21,7 @@
  "animals": [
   "Citizens in hats: crows, badgers, prairie dogs, pack rats, possums, frogs, goats, hens, geese, quail, sheep, one mule and one heron",
   "Working animals without hats: horses, who are keeping their opinions to themselves, and racing snails",
+  "Tolvat cattle and sheep, without hats, who are at work and would rather not be asked to join in",
   "Tumbleweeds, which the Deputy lists as animals for legal purposes",
   "The thing under Slowly, which nobody has seen the front of and lived close enough to describe"
  ],
@@ -84,7 +85,7 @@
     }
    ],
    "people": [
-    "Cuthbert Nye, a crow and theatre critic who files his review before the show to avoid the rush",
+    "Cuthbert Nye, a crow and theatre critic who files his review before the show to avoid the rush, and cannot forgive Nesvit Klarn of the Steddar paper, who stays to the end",
     "Winslow, a crow and prompter who cannot stop, and will finish your sentence at the pie counter",
     "Meg Rudge, a badger carpenter who builds every door to open the wrong way, for exits",
     "Ida Chung, who leads the jug band and can hear a cracked jug from across the street",
@@ -143,7 +144,7 @@
    ],
    "people": [
     "Leong Wai, a dentist who books by landmark and will see you at the second pink rock",
-    "Percy Quarrie, a roofer who ties his ladder to himself and himself to the house",
+    "Jorvat Tresk, a Tolvat roofer who ties his ladder to himself and himself to the house. He tells everyone that Slowly is the only town in the valley with its papers in order, since it has two ends and is always leaving",
     "Sister Alder, who holds services facing whichever way is forward",
     "Pud, a frog who rings the footfall bell and has only been late once, when everybody fell over"
    ],
@@ -223,7 +224,7 @@
    "name": "The Big Boot",
    "see": "A left boot the size of a barn, lying on its side on the valley rim. A family of goats lives in the toe. The heel is worn down on the outside edge, and the laces are done up in a double bow.",
    "question": "Who is missing one?",
-   "answer": "Never answered: something enormous once walked here, and The Hand is likely part of the same story. Writers may use three facts. It is a left boot. It was never outgrown, because the toe has room in it. A double bow is how you tie a boot for somebody else, so whoever it was had someone.",
+   "answer": "Never answered: something enormous once walked here, and The Hand is likely part of the same story. The Tolvat have grazed round it for as long as they have kept records, and charge nobody for the shade. Three facts are settled. It is a left boot. It was never outgrown, because the toe has room in it. A double bow is how you tie a boot for somebody else, so whoever it was had someone.",
    "connects": [
     "The Hand",
     "Slowly",
@@ -424,9 +425,9 @@
   },
   {
    "name": "Seven Cents Bridge",
-   "see": "A plank over a dry creek. The keeper wants exactly seven cents and gives no change. Travellers are camped on both sides, and one couple has married.",
+   "see": "A plank over a dry creek. The keeper, Taskin Vord, a Tolvat widower with a cash box and a good chair, wants exactly seven cents and gives no change. Travellers are camped on both sides, and one couple has married.",
    "question": "Why seven?",
-   "do": "Pool coins with strangers, or play the keeper at cards for the odd cent. Or marry into one of the camps, which gets you the family rate.",
+   "do": "Pool coins with strangers, or play Taskin at cards for the odd cent. Or marry into one of the camps, which gets you the family rate. If you ask, it is a cent for each of the seven Tolvat districts. He posts them separately, at two cents a stamp.",
    "connects": [
     "Plumb Broke"
    ],
@@ -497,9 +498,9 @@
   },
   {
    "name": "Kite of Old Roads",
-   "see": "A child flying a kite made of out-of-date maps. There is a box of them beside her at a penny each.",
+   "see": "A Tolvat girl flying a kite made of out-of-date maps, while her family's sheep get on with it behind her. There is a box of kites beside her at a penny each.",
    "question": "Who pencilled a ring round nothing on the third one down?",
-   "do": "Fly one to look at the trails from above. Use Tracking to match the pencil ring to the ground.",
+   "do": "Fly one to look at the trails from above. She will tell you the Tolvat name of any rock you can see, and what it is good for, at no charge. Use Tracking to match the pencil ring to the ground.",
    "connects": [
     "Slowly"
    ],
@@ -539,9 +540,9 @@
   },
   {
    "name": "The Ant Drive",
-   "see": "Four thousand ants crossing the road in good order, with two drovers on beetles and a cook wagon made from a matchbox.",
+   "see": "Four thousand ants crossing the road in good order, with two drovers on beetles and a cook wagon made from a matchbox. A Tolvat grass clerk lies on her stomach at the verge, counting them through a gate the size of a playing card.",
    "question": "Which market takes ants?",
-   "do": "Hold the traffic with Riding until the last one is over. The trail boss tips his hat, and you need to kneel to see it.",
+   "do": "Hold the traffic with Riding until the last one is over, and keep a second tally for the clerk. The trail boss tips his hat, and you need to kneel to see it. She does not count him. He has a hat.",
    "connects": [
     "Halter",
     "The Drovers' Table"
@@ -885,7 +886,7 @@
    "name": "The Crows' Morgue",
    "where": "A loft over the Playhouse, reached from the roof.",
    "found_by": "Cuthbert drops a feather at the same drainpipe after every show, and the feathers at the bottom are inky. Climb the pipe.",
-   "truth": "The crows have kept every review ever written, thousands of them, stuffed in for warmth. One audition card reads: \"The Devil. Very courteous. Lost the first hand. Declined comedy.\" One review in ten praises a performer whose name has gone, and the crows have been writing \"see attached\" beside them.",
+   "truth": "The crows have kept every review ever written, thousands of them, stuffed in for warmth. Nesvit Klarn's, from the Steddar paper, are in a box of their own marked SLOW, and have been read more than the rest. One audition card reads: \"The Devil. Very courteous. Lost the first hand. Declined comedy.\" One review in ten praises a performer whose name has gone, and the crows have been writing \"see attached\" beside them.",
    "reward": "Any review, to sell to the paper. Zenobia Tull pays for old ones that name people, and corrects them.",
    "connects": [
     "Dry Gulch",
@@ -1040,9 +1041,9 @@
   {
    "name": "Reviewed in Advance",
    "giver": "Cuthbert Nye",
-   "hook": "Cuthbert writes his reviews before the show and is proud never to have been wrong. Tonight's is already set in type. He would like you to read the last line and tell him that he has made a spelling mistake: \"The sandbag fell in the second act, and we shall not see her like again.\"",
-   "turn": "The rope is sound. So is the beam. There are four sandbags, and as you check each one you find that somebody else has been checking them too. Winslow has read the review and has been up there since noon with a needle, sewing. He has cut the wrong stitch.",
-   "choice": "Shoot the rope at the right moment, so the bag lands on the empty chair, the house roars, and the review is true in every word but one. Stop the show, which has not happened in thirty years, and Clementine has an evening off that she does not enjoy. Or make Cuthbert sit in the front row for once and write what he sees; from then on his reviews come out late, and are good.",
+   "hook": "It is the night of the rent show, the free one the company owes its Tolvat landlords every year. Forty families have come in by wagon with their own chairs. Nesvit Klarn is here to review it for the Steddar paper, with a cushion and two pencils. Cuthbert writes his reviews before the show and is proud never to have been wrong. Tonight's is already set in type. He would like you to read the last line and tell him that he has made a spelling mistake: \"The sandbag fell in the second act, and we shall not see her like again.\"",
+   "turn": "The rope is sound. So is the beam. Nesvit has seen the proof, and has moved her cushion back two rows and offered Clementine a postponement, which Clementine took as a notice. There are four sandbags, and as you check each one you find that somebody else has been checking them too. Winslow has read the review and has been up there since noon with a needle, sewing. He has cut the wrong stitch.",
+   "choice": "Shoot the rope at the right moment, so the bag lands on the empty chair, the house roars, and the review is true in every word but one. Nesvit asks who thought of the chair. Stop the show, which has not happened in thirty years, and Clementine has an evening off that she does not enjoy. The rent is a day late, and Nesvit prints that the landlord has waited longer for worse. Or make Cuthbert sit in the front row for once, beside Nesvit, and write what he sees. She lends him the second pencil. From then on his reviews come out late, and are good.",
    "lives": [
     "gunslinger",
     "storyteller",

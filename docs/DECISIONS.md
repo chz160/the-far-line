@@ -61,7 +61,7 @@
 | # | Decision | Why |
 |---|---|---|
 | D37 | The Territory's player fighting pauses for a story step: a player carrying the white token can't attack or be attacked | Act 1 must be playable alone. [STORY](world/STORY.md) |
-| D38 | San Perdido and everyone in it is reviewed by a Mexican writer before it is built. The rest of La Frontera waits for Mexican writers | It is the one v1 town this touches |
+| D38 | We write everything ourselves, including the Native nations, La Frontera and San Perdido. No content waits for anybody | The owner's decision. We research well and do our best. What to do and avoid is in [SPINE](world/SPINE.md) |
 
 ### The project
 | # | Decision | Why |
@@ -80,11 +80,11 @@
 7. The final name and web address
 8. Test phones: an iPhone 12 or 13 and a three-year-old mid-range Android
 9. Who reviews newspapers and urgent reports, and when
-10. Native writers, and Mexican writers and reviewers
+10. (Settled: we write everything ourselves, D38)
 11. How fast an unvisited town fades
 12. Standoffs without stakes, and what may be lost in the Territory
 13. Saying publicly that AI helped make the game
 14. Whether progress is wiped between tests
 15. How long a day in the game lasts, and the white token (D37)
-16. Whether to rename Mudwater. A reviewer finds it close to other western towns in name
+16. Whether to rename Mudwater. It is close to other western towns in name
 17. A second Cloudflare account for staging and load tests
