@@ -23,7 +23,7 @@
 | D3 | 600 ms world tick; 100 ms step for standoffs only; every tap gets a visible answer within 100 ms | [design](research/design.md) |
 | D4 | The Bank writes a double-entry ledger in the same transaction, copied outside every minute. Every item move has an ID and is safe to repeat | [data](research/data.md) |
 | D5 | Emergency switches inside the Bank: trade, market, shops, new money, all writes | |
-| D6 | Any disconnection is normal: back within 60 seconds, with nothing lost or copied. In the Territory the character stays in the world for those 60 seconds and can be killed, and the gate says so. Deploys count as a disconnection | |
+| D6 | Any disconnection is normal: back within 60 seconds, with nothing lost or copied. In the Territory the character stays in the world for those 60 seconds and can be killed, and the gate says so. Deploys and server restarts count as a disconnection too, but then nobody can be hurt until they are back or the 60 seconds are over | |
 | D7 | All servers in one region. The Bank can't be moved later | |
 | D8 | Player cap with a waiting line, spending alerts first, hard limits far above | Hard limits stop saving. [ops](research/ops.md) |
 
@@ -41,14 +41,14 @@
 | # | Decision | Why |
 |---|---|---|
 | D15 | A standoff is decided by the last target the server confirmed before the draw. No reaction speed | Fair whatever the phone or connection |
-| D16 | Shots go one at a time in a hidden random order. Equal 70% hit chance. A survivor who dropped nobody that aimed at them gets 25% less. A second draw happens only if two or three are still standing. At most two draws: usually under 45 seconds, never over 50 | Without the reward, choosing a target doesn't matter. [design](research/design.md) |
+| D16 | Shots go one at a time in a hidden random order. Equal 70% hit chance. A survivor who was aimed at, and killed none of the players aiming at them, gets 25% less. A second draw happens only if two or three are still standing. At most two draws: usually under 45 seconds, never over 50, counted to the last shot. The finishing scene comes on top | Without the reward, choosing a target doesn't matter. [design](research/design.md) |
 | D17 | Ranked standoffs are free to enter and pay only fame. No stakes in v1. Friends can share only unranked ones | Staking may count as gambling, and friends could collude |
 | D18 | Emptying a gun beforehand happens only in story and unranked play | Ranked must be fair |
-| D19 | A player who is killed is dead to the world: a body, the killer's name, a line in the paper. Later they walk back in, and nobody can explain it. They lose time, and in the Territory can lose the goods they carried. Skills, story, worn gear, named guns and banked goods are safe. Their own horse, ridden into the Territory, can be killed, and the gate says so. The first trip uses a lent kit. No permanent death for players in version 1 | *For the owner to confirm.* Four options are compared in [death](research/death.md) |
+| D19 | A player who is killed is dead to the world: a body, the killer's name, a line in the paper. Later they walk back in, and nobody can explain it. They lose time, and in the Territory can lose the goods and money they carried. Skills, story, worn gear, named guns and banked goods are safe. Their own horse, ridden into the Territory, can be killed, and the gate says so. The first trip uses a lent kit. No permanent death for players in version 1 | *For the owner to confirm.* Four options are compared in [death](research/death.md) |
 | D20 | Bounties that players post come only from posted money, pay at most 20% of value destroyed, priced from a fixed table | Never by market price: that has been farmed before. Computer bounties pay a fixed wage from a listed source |
 | D21 | 2% market fee, destroyed | |
 | D22 | Computer drifters are clearly labelled, fill empty seats and never enter rankings | |
-| D23 | Epitaphs come from templates. Newspaper pieces are held for review before they appear | |
+| D23 | Epitaphs come from templates. Newspaper pieces written by players are held for review before they appear. Automatic lines, such as a killing, are not | |
 
 ### People and law
 | # | Decision | Why |
@@ -58,7 +58,7 @@
 | D26 | Text only: no player images, links, uploads or voice | |
 | D27 | Card games use game money that can't be bought, sold or cashed out, and are for 18+ | |
 | D28 | Guests play at once, after one question about their age and with no other form. They need an email or passkey before trade, market or free chat | |
-| D29 | Report, block, remove, appeal and a chat off-switch exist before free chat does | |
+| D29 | Report, block, remove, appeal and a chat off-switch exist before free chat does. Free text between strangers stays closed for everybody, adults too, until a lawyer has approved the child safety steps in writing (#1179). Free text between strangers stays closed for everybody, adults too, until a lawyer has approved the child safety steps in writing (#1179) | |
 
 ### Sound and art
 | # | Decision | Why |
@@ -89,8 +89,8 @@ Issues are written against these. Say so if you want one changed, and the issues
 | D40 | A game day lasts 2 real hours: 80 minutes light, 40 dark |
 | D41 | A town takes about 12 weeks without visits to reach its lowest stage. Keepers always stay, and any town can be rebuilt. Mudwater never falls below Quiet |
 | D42 | Rebuilt towns keep their names. Players choose the building and its colours on empty lots, and are named on a board |
-| D43 | Enemies and animals die, for everyone, and the next one is somebody else. Named outlaws and story characters die once, in each player's own story. Keepers can't be attacked, and the game says why. A player killed outside the Territory loses only time |
-| D44 | In the Territory the winner takes up to half the carried goods at once. The rest lies in the grave for its owner for 15 minutes. After 5 a stranger may open it, and the winner's side never may. A hold-up costs 25% of carried goods, newcomers are protected for 30 minutes or until they carry more than $10 of goods, and jail is 10 minutes at most |
+| D43 | Enemies and animals die, for everyone, and the next one is somebody else. Each named outlaw is killed, spared or left to their fate once, in each player's own story. Story characters who die do so there too. Keepers can't be attacked, and the game says why. A player killed outside the Territory loses only time |
+| D44 | In the Territory the winner takes up to half the carried goods and half the carried money at once. The rest lies in the grave for its owner for 15 minutes, not counting time offline (#660). After 5 a stranger may open it, and the winner's side never may. A hold-up costs 25% of carried goods and money, newcomers are protected for 30 minutes or until they carry more than $10 of goods, and jail is 10 minutes at most |
 | D45 | The fine for an outlaw brought in, dead or alive, comes from carried money, then banked money: at most $20 or 10%, whichever is less. The fine never takes goods. Goods marked stolen are seized separately |
 | D46 | About 100 hours to master a skill, with no limit on how many. No Gambling skill for under-18s |
 | D47 | Agents may change an economy number by 10% a week and a source of money by 25% a month, never the market fee. More needs the owner |

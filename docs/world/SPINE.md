@@ -46,7 +46,7 @@ It kills, too. Its **line agents** clear the way ahead of the track: a widow who
 | The Tolvat | Every road to have two ends. They disagree about letting the grass | Leases, gates, registers and five road wardens |
 | The Hessik | Their road over the mountain back. They disagree about mine money | Royalties, contracts, and one rule: anyone cold is let in |
 | Town marshals | Quiet streets | Local, underpaid, not one organisation. Some are bought, some are brutal, some are good and don't last |
-| The Keepers | Not a faction. Each keeps one place going, and few know there are others |
+| The Keepers | Not a faction. Each wants one place kept going | They stay, and remember who helped. Few know there are others |
 
 ## Main story
 | Act | Question | Regions | Ending |
@@ -84,7 +84,7 @@ You arrive with a ticket and a gap where your past should be. Never explain the 
 **When a player is killed,** they are dead as far as anyone can tell. There was a body. Somebody dug the hole. Then, a while later, they walk back in, and nobody agrees how. People here have an old name for it, **reported dead**, and it isn't common enough to be polite about.
 - Characters may notice: "I dug that hole myself." They never explain it, and nobody calls the player immortal.
 - The train, the ticket and Harrow are never offered as the reason.
-- It happens to players only. Everyone else who dies stays dead.
+- It happens to players only. Everyone else who dies stays dead. The one exception is the standoff: a labelled drifter shot in one is back in the yard for the next match, as a player is, and nobody can explain that either.
 - What it costs and how it plays is in [research/death.md](../research/death.md), for the owner to confirm.
 
 ## Rare visitors

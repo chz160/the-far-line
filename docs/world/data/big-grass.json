@@ -109,7 +109,7 @@
     "The Crosstie Hotel",
     "Telegraph and express office",
     "Well water, from either bucket",
-    "Barber, tooth-puller and coffin-maker, who can take your measure during a shave",
+    "Barber, tooth-puller and coffin-maker, with one price list and one chair",
     "Notice board for hired guns, in two columns, with names crossed out in both"
    ],
    "keepers": [
@@ -187,13 +187,13 @@
    ],
    "people": [
     "Milo Teasdale, who guides people into the Territory, and is also what they are being guided past. He once gave his word to see a nester's widow across, and killed his own brother at the second water to keep it.",
-    "Zadie Crowe, runs the Strand and keeps a slate of who went out, with a space beside each name for who came back. The space beside her husband Levi's is empty. She leaves a lamp out.",
-    "Sabrit Tove, Tolvat road warden, twenty-three, who patrols the far side of the wire and eats at the Strand. She wants to drive a train. She has written to Lin Baozhen four times and had back four lists of corrections, which she has framed and hidden from her mother, who wants every gate shut and the railway gone. \"There's a bell on the wire. In all these years not one of you has rung it. You just stand there being brave.\"",
+    "Zadie Crowe, who runs the Strand and ties a string on the wire for everyone who goes out, and cuts it off when they are back. The one for her husband Levi is still there. She leaves a lamp out.",
+    "Sabrit Tove, Tolvat road warden, twenty-three, who patrols the far side of the wire and eats at the Strand. She has the post because a fence rider shot the last warden, Bristet Vorsk, off her horse, and was hanged for it. She wants to drive a train. She has written to Lin Baozhen four times and had back four lists of corrections, which she has framed and hidden from her mother, who wants every gate shut and the railway gone. \"There's a bell on the wire. In all these years not one of you has rung it. You just stand there being brave.\"",
     "Vashti Coe, retired brand clerk, who walks with a white stick and changes the subject."
    ],
    "fade": {
     "quiet": "The Strand closes its open side with a tarpaulin. Half the windows that face out have been turned to face in, at some expense.",
-    "dilapidated": "The fence leans, and houses lean with it. Unlisted riders water their horses at noon instead of midnight. Zadie's slate is full, and she writes smaller.",
+    "dilapidated": "The fence leans, and houses lean with it. Unlisted riders water their horses at noon instead of midnight. Zadie is running out of wire to tie strings on.",
     "ruin": "Four chimneys and a very good fence. The wire has been taken from everything except the part that Ansel mends.",
     "gone": "Ansel's hut, a kennel and one white post, with a dog sitting beside it. There is a cut in the wire every evening and none by breakfast."
    },
@@ -634,7 +634,7 @@
   },
   {
    "name": "Second-Verse Camp",
-   "see": "Night herders ride slow circles round a sleeping herd, singing so the cattle won't startle. Rosendo Ibarra leads. Everybody goes quiet for the second verse, and it gets sung.",
+   "see": "Night herders ride slow circles round a sleeping herd, singing so the cattle won't startle. Rosendo Cuevas leads. Everybody goes quiet for the second verse, and it gets sung.",
    "question": "Who is singing it?",
    "do": "Take a circuit and keep the tune going by tapping with the ribbon. Miss too often and two hundred animals stand up at once. The last time, it killed the man who sang second.",
    "connects": [
@@ -777,7 +777,7 @@
    "name": "Where Both Fires Met",
    "where": "Near the middle of the Burnt Mile, one pace wide.",
    "found_by": "The old stakes are charred on one face only. At the Marsh end the char faces the Dunns, and at the Dunn end it faces the Marshes. Walk until you find a stake burned on both faces, and dig.",
-   "truth": "There were two backfires and no fire. A lamp from each house lies here, dropped by people who had just seen each other's faces, heard the three in the middle, and run.",
+   "truth": "There were two backfires and no fire. A lamp from each house lies here, a pace apart. Two people dropped them in the smoke when they heard the three in the middle, and ran. Neither saw the other.",
    "reward": "Two lamp bases. Show one to either family for a hearing, or both to the Drovers' Table to open the end of the range war.",
    "connects": [
     "The Burnt Mile",
@@ -971,7 +971,7 @@
    "name": "Who Lit The Mile",
    "giver": "Honoria Tillery, chair of the Drovers' Table, Halter",
    "hook": "The Tolvat own the grass under the Burnt Mile, and after thirty years they want paying for it. Sabrit Tove has ridden in with the bill, made out to WHOEVER LIT IT. Honoria would like it to go to Hollis Cade, whom the Table hanged for it and who cannot object. She read the charge herself. She wants the bill signed by somebody from outside.",
-   "turn": "Both families confess to you, separately, and each believes it was the only one. There never was a first fire. Hollis Cade had ridden through the smoke to warn them, and he let himself be blamed because it stopped the shooting. Then they let him hang. Sabrit does not mind who pays. She minds that the bill has to have a true name on it, and that hers goes underneath.",
+   "turn": "Both families confess to you, separately, and each believes it was the only one. There never was a first fire. Hollis Cade had ridden through the smoke to warn them. He said once that he had not done it. Nobody listened, and the shooting had stopped, so he did not say it again. Then they let him hang. Sabrit does not mind who pays. She minds that the bill has to have a true name on it, and that hers goes underneath.",
    "choice": "Clear Cade by name, and the Table has to call the hanging a murder. It gives up Jarvis Marsh, who drove the cart, and Honoria reads the charge at that one too. Write that both families lit it, and they must split the bill, which means speaking to each other. Two cousins are shot before the first payment. Or write that nobody knows. The peace holds, Cade stays the man who burned three people, and the bill comes back next spring with interest.",
    "lives": [
     "storyteller",

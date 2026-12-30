@@ -156,7 +156,7 @@ Support from [MDN data](https://github.com/mdn/browser-compat-data):
 - **Command numbering.** *A command resent after a reconnect never runs twice.*
 - **Touch controls.** *An automated test covers tap, hold, drag and pinch; a drag never walks the player; every target is at least 48 px.*
 - **Desktop controls.** Click to walk, right-click for the menu, drag or arrow keys to turn, wheel to zoom, Enter to chat, Escape to close. *Every v1 action works with mouse and keyboard alone, and with touch alone.*
-- **Reduced motion.** *With the system setting on, the standoff camera cuts instead of swooping, and nothing shakes.*
+- **Reduced motion.** *With the system setting on, the standoff camera and finishing scenes cut instead of swooping, with no shake, zoom or slow motion.*
 - **Old or unusual browsers.** *Without WebGL2 or a new enough browser, the player sees a plain message, not a blank page. Links opened inside chat and social apps either work or offer "open in your browser".*
 - **Path preview and server path.** *Tests on 1,000 random pairs per zone: the server never accepts an unwalkable route, and preview and result end at the same place.*
 - **Chat box.** A real HTML input at 16 px or more. *The input and last 3 messages stay visible above the keyboard on iOS 18, 26 and 27.3 and on Android; closing the keyboard leaves no gap; Enter while composing text in another script does not send.*

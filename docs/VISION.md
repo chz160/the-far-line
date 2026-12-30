@@ -43,7 +43,7 @@ Low-poly 3D, flat colours and hard ink-black shadows. A high camera in normal pl
 ### Danger
 - Death is common, for everyone. What it costs a player is set out in [research/death.md](research/death.md), for the owner to confirm.
 - In the Territory players can attack each other, because its law leaves visitors to themselves. Everywhere else, fighting another player needs consent.
-- Killers get wanted posters. Bounties must never pay out in a way friends can farm. The penalty is a fine, jail and the loss of anything stolen. Honest goods are never taken.
+- Attackers get wanted posters, whether they kill or not. Fighting back is never a crime. Bounties must never pay out in a way friends can farm. The penalty is a fine, jail and the loss of anything stolen. Honest goods are never taken.
 - Shots graze and splinter and wear down *grit*, which is luck. When it runs out, the next hit kills or wounds, and a second always kills.
 
 ### How it runs

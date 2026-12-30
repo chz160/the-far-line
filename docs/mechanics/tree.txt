@@ -101,7 +101,7 @@
 - A new count resets the timer @uomurder
 ### Bounties
 - Farmed by friends with fake killers and staged deaths
-- Pay only from money already posted, at most a share of what the killer loses, never as new money
+- Player bounties pay only from money already posted, at most a share of the value destroyed, never as new money
 - Cap, cooldown and repeat-kill rules
 ## The cost of dying | F | A body, blood, and your name in the paper. You can lose what you carried in the Territory, and only time elsewhere.
 ### What you lose
@@ -357,7 +357,7 @@
 ### Lockouts
 - Raids reset weekly and hard dungeons daily @wowlock
 - Bosses stay dead until the reset @wowlock
-## Open-world bosses | L | The armoured train that crosses the map.
+## Open-world bosses | L | A guarded train that crosses the map.
 ### Joining
 - Schedule, warning and travel time
 - Minimum effort needed for a reward

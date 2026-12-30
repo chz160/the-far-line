@@ -249,7 +249,7 @@
    "name": "The Worst Hideout",
    "see": "A cave with a painted board outside: HIDEOUT, and below it, in newer paint, PLEASE KNOCK. There is washing on a line and a doormat. Once a month there is also a neat stack of gold coins on the doorstep, and one teaspoon missing.",
    "question": "Who keeps leaving them real gold?",
-   "answer": "Mr. Tuttle, asleep. He walks up in his nightcap, takes something shiny and leaves bank gold in its place, as pack rats do. The Grubb Brothers are two sisters and a cousin, all quail: Edna, who plans; Maud, who paints the signs so the post can find them; and Theo, who holds the horse and has not got one. They cross roads in single file, which has spoiled three ambushes. They think the gold is a trap and have not spent any. Owen Satterley, a lamp-oil man, came in from a squall unannounced, and Edna shot him. Before he died she promised him that she would tell his wife herself. She did, and the wife shot her in the wing.",
+   "answer": "Mr. Tuttle, asleep. He walks up in his nightcap, takes something shiny and leaves bank gold in its place, as pack rats do. The Grubb Brothers are two sisters and a cousin, all quail: Edna, who plans; Maud, who paints the signs so the post can find them; and Theo, who holds the horse and has not got one. They cross roads in single file, which has spoiled three ambushes. They think the gold is a trap and have not spent any. Owen Satterley, a lamp-oil man, came in from a squall unannounced, and Edna shot him. The gang has one rule, made when its mistakes were small, that a mistake is owned up to in person. Edna walked to his house and told his wife, and the wife shot her in the wing.",
    "connects": [
     "Plumb Broke",
     "Getaway Hire",
@@ -351,7 +351,7 @@
   },
   {
    "name": "The Back Half",
-   "see": "A small grave with a pair of cloth hind legs folded on the stone. One has a bullet hole, darned. It reads: HE FOLLOWED WELL, and gives no name. Morton Dill, the front half of the stage horse, sits by it at lunch.",
+   "see": "A small grave with a pair of cloth hind legs folded on the stone. One has a bullet hole. The wardrobe offered to mend it, and Morton said no. It reads: HE FOLLOWED WELL, and gives no name. Morton Dill, the front half of the stage horse, sits by it at lunch.",
    "question": "What did the back half talk about in there, for twelve years?",
    "do": "Ask Morton, then use Telling to add a line to the epitaph. He went on four paces, that night, before he felt the weight.",
    "connects": [

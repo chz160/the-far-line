@@ -505,9 +505,9 @@
   },
   {
    "name": "Since Tuesday",
-   "see": "Two drovers, Luke Ames and Hosanna Wynn, shaking hands on a water deal. Neither will let go first, because that is the one who gets remembered as eager. It has been six days. Their cattle have wandered off together. A Tolvat road warden, Kostra Venk, has been sitting on a rock since the second day, waiting for a pause in which to tell them whose water it is. Last spring she told a drover called Harlan Boake to stand still, and he reached into his coat, and she shot him dead. He was getting out his leave, which Radvat Kolm had sold him.",
+   "see": "Two drovers, Luke Ames and Hosanna Wynn, sitting on either side of a spring with rifles across their knees. They made a water deal on Tuesday, and by dark each had shot the other's horse over it. It has been six days. Their cattle have wandered off together. A Tolvat road warden, Kostra Venk, has been sitting on a rock since the second day, waiting for a pause in which to tell them whose water it is. Last spring she told a drover called Harlan Boake to stand still, and he reached into his coat, and she shot him dead. He was getting out his leave, which Radvat Kolm had sold him.",
    "question": "What were the terms? Neither is sure now.",
-   "do": "Feed them, scratch a nose, and carry terms back and forth, though they are eighteen inches apart (Telling). Find wording that lets both let go, and take a drover's tip. Kostra then sells them each half a day at the spring, which is what they had agreed.",
+   "do": "Feed them, and carry terms back and forth across eight feet of water (Telling). Find wording that lets both put the rifle down, and take a drover's tip. Kostra then sells them each half a day at the spring, which is what they had agreed.",
    "connects": [
     "The Drovers' Table",
     "Halfwater Junction"
@@ -872,7 +872,7 @@
    "where": "The third drawer of the barber's stand in Truce.",
    "found_by": "Study twenty faces on the Wanted Wall. The drawing is all by one hand, and in each a single thing is wrong. The paper is backed with the same blue wrap that Leander's razors come in.",
    "truth": "Charcoal, stencils and forty careful drawings of noses, each marked with whose it is not. Leander Moss is paid to draw wanted people and makes sure that no stranger could ever pick them out. A thin envelope at the back holds the only true likeness he ever sold. It has a black edge. The man had been a customer for six years, and Leander shaved him for the burial.",
-   "reward": "He redraws your poster if you have one, and it fools hired bounty hunters for a week. He does not do it for a poster you earned by killing.",
+   "reward": "He redraws your poster if you have one, and it fools hired bounty hunters for a week. If the poster is for a killing, he asks the name of the dead while he sharpens the charcoal. Then he does it anyway.",
    "connects": [
     "Truce",
     "Wanted Wall"

@@ -181,7 +181,7 @@ Two duties have no size test that we found:
 - **Reasons and appeals.** *Test: each removal or ban sends the rule, the text, whether automation was used, and an appeal link.*
 - **Child safety steps.** One-page guide, CyberTipline registration, the UK agency route before the UK opens, locked evidence store. *Test: a rehearsal with harmless dummy text goes from report to ready-to-file; evidence is unreadable by normal staff roles and AI agents; it deletes after one year unless held.*
 - **Public forms and copyright strikes.** Copyright, intimate images, illegal content, privacy complaint. *Test: all work signed out, send a receipt and start a deadline; image requests are closed within 48 hours; the published number of upheld copyright notices closes the account.*
-- **Download and delete my data.** *Test: self-service; deletion replaces names in graves, songs and logs; trade records keep only an anonymous reference.*
+- **Download and delete my data.** *Test: self-service; deletion replaces names in graves (other people's too), songs, newspapers, posters, records of killings and logs; trade records keep only an anonymous reference.*
 - **Retention jobs.** Suggested: chat 30 days unless reported, IP addresses 30 days, moderation records one year. *Test: automated checks find nothing older.*
 - **Closed money loop.** *Test: no path in or out for money, codes or gifts; terms ban real-money trading.*
 - **Documents.** Terms, privacy notice, community rules, copyright policy, retention policy, cookie list, risk assessments. *Test: linked from sign-in and settings; versioned; changes ask for a fresh yes.* **[LAWYER]** reviews the first two.

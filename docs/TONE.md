@@ -96,7 +96,7 @@ Ask two questions of anything that nods to a film, book or game:
 | A gang whose leader is losing his grip | That leader, that gang, those lines |
 | A ghost town with a horse thief who quotes the dead | Lines from the film |
 
-Never use real film, book or character names in the game, exact lines, existing melodies, or an actor's face. The more obvious the homage, the more a lawyer should see it. The standoff yard, the rope shot at Fry's pine in chapter 4 and any poncho-and-cigar figure go in the lawyer's pack. An echo is spent if it is used too often: a rope is shot through twice in this world, and no more.
+Never use real film, book or character names in the game, exact lines, existing melodies, or an actor's face. The more obvious the homage, the more a lawyer should see it. The standoff yard, the rope shot at Fry's pine in chapter 4 and any poncho-and-cigar figure go in the lawyer's pack. An echo is spent if it is used too often: in the scenes we write, a rope is shot through twice, and no more. What players do for each other under [research/death.md](research/death.md) doesn't count.
 
 ## The lost war
 

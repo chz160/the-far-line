@@ -8,7 +8,7 @@ A free browser MMO, comfortable on a phone, where players live a western life ac
 ## Priorities when they conflict
 1. Comfortable on a phone
 2. Fun with ten people online
-3. Safe and fair: no lost items, no farming, no abuse
+3. Safe and fair: no items lost to faults, no farming, no abuse
 4. More content
 
 ## Content
@@ -46,7 +46,7 @@ Accounts and characters; zones with handoff and copies; quests; skills; items, t
 | Frame rate | 60 target, 30 floor, on a mid-range phone |
 | First load | About 6 MB compressed to walk in the first town; the build fails at 8 MB |
 | Running cost | A monthly ceiling, alarmed: $200 until the owner sets the figure (D56). The upper estimate for 300 is above that, so the waiting line may open before 300. Estimates: about $30 at 10 online all month, $125 to $306 at 300, $402 to $1,007 at 1,000 |
-| Who and where | 16 and over. United States first, without New York until a lawyer clears it *(owner)* |
+| Who and where | 16 and over (decided, D63). United States first, without New York until a lawyer clears it *(owner)* |
 
 ## Not in v1
 Payments, shops for real money or paid membership; app stores; the other six regions; Acts 2 and 3; player-owned land and housing; posse wars over territory; raids; seasons; voice chat; free-form player building; languages other than English, though text must be ready to translate; controllers.

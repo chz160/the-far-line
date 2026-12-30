@@ -371,7 +371,7 @@
    "name": "Heron Strongbox",
    "see": "A heron on one leg in the shallows, on the lid of an iron strongbox. A handcuff joins the handle to a wrist. The heron has been there for some time.",
    "question": "Is it guarding it, or is it just a good height?",
-   "do": "Coax the bird off with a fish, then use Safecracking underwater before your breath runs out. The messenger had the key on him all the way down. Some of the banknotes are from a bank that was robbed only of its vault door.",
+   "do": "Coax the bird off with a fish, then use Safecracking underwater before your breath runs out. The messenger had the key on him all the way down. Some of the banknotes are from a bank with a hole in one side and its front door still locked.",
    "connects": [
     "The Counting House"
    ],
@@ -400,7 +400,7 @@
   },
   {
    "name": "Liar Lamps",
-   "see": "Yellow lights over the reeds, about the height of a hand carrying one. There is a path to them. There is a hat at the end of the path, and a man under it, upright, a month drowned.",
+   "see": "Yellow lights over the reeds, about the height of a hand carrying one. There is a path to them. At the end of the path a man is standing in the water to his collar, a month drowned, with one arm still out for the light.",
    "question": "Which one is a person?",
    "do": "Judge each light by its reflection, since false ones have none. Follow the true one and you reach a lost traveller who needs walking home.",
    "connects": [
@@ -889,7 +889,7 @@
   {
    "name": "The Third Act",
    "giver": "Percival Dimmock, dead usher of the Fairweather",
-   "hook": "An usher with a wet collar asks whether you are with the company. The audience has been in its seats for nineteen years. They are not angry. They would like to know how it ends.",
+   "hook": "An usher with a wet collar asks whether you are with the company. The audience has been coming back to its seats for nineteen years, one at a time, as each of them died. They are not angry. They would like to know how it ends.",
    "turn": "The prompt book has no third act. The company split years ago, and the ending went with the comedians. In the last scene they still have, a woman waits at a door for somebody who is late, and half the audience is there because they know how she feels.",
    "choice": "Supply the ending yourself: he comes, he does not come, or she stops waiting and goes out. Each one empties a different part of the house. The show can be put on again with a new ending, and The Long Memory reviews it either way.",
    "lives": [
@@ -949,7 +949,7 @@
    "name": "One Answer Short",
    "giver": "Marshal Ike Treadway, at Gallows Ferry",
    "hook": "Twenty-two riders are knocking on doors at three in the morning, mouthing the same four words and leaving. They carry lanterns, held up so that you can see their faces. Each one takes off a hat. People have begun to shoot through the wood, and on Monday Gil Prosser killed his own brother, home late. The marshal wants it stopped.",
-   "turn": "They are not haunting anyone. They are warning them. The four words are THE RIVER IS COMING. The company has one house left on its list and will try every door in the valley until one of them turns out to be it. A gang of three, the Sprague cousins, rides behind and has shot five people who opened up. Marshal Treadway tells them which roads he will not be on, for a quarter.",
+   "turn": "They are not haunting anyone. They are warning them. The four words are THE RIVER IS COMING. The company has one house left on its list and will try every door in the valley until one of them turns out to be it. A gang of three, the Sprague cousins, rides behind and has shot five people who opened up. Marshal Treadway tells them which roads he will not be on, for a quarter of what they take.",
    "choice": "Stand off the Spragues at the Sinking Posts first. Two die. The youngest, Ozias, drops his gun and starts to say who they paid, and Treadway takes aim. Stop it or don't. He is marshal in the morning either way. Then relieve the riders with the note from the last house, or keep them on the road. Relieved, they ride out once with sound, and at the next flood nobody knocks. Kept, they knock, and Imogen Rusk looks at you a moment too long.",
    "lives": [
     "gunslinger",

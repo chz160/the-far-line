@@ -335,7 +335,7 @@ No law for visitors, the best loot, and the short way to everywhere. There is us
 - **The landlords** are everywhere. Mudwater rents its street from the Orrimay, Assay digs on a Hessik lease, and the Territory, Harrow's lot included, is Tolvat.
 - **The two stages**, the Prop Yard and the Sunken Stage, are the same theatre.
 - **The Lost Tunnel** enters at White Pass and comes out at Terminus. Of its crew of forty-two, twenty-two were found dead on the road, nineteen reached Terminus, and the foreman feeds the stove in Coldwater.
-- **The payroll** went from Paymaster's Rock to the Counting House, and then to a flour barrel in No Name. The outlaws hanged the night guard for it, and he had not taken it.
+- **The payroll** never got to Paymaster's Rock. The paymaster swapped it for lead at Assay and put the money in the Counting House. The bank's cleaner carried it out under dirty water, and what is left is in a flour barrel in No Name. The outlaws hanged the night guard for it, and he had not taken it.
 - **The Counties War** left something everywhere: numbered boards at Camp Sorrel in Big Grass, trenches in the Territory, brown coats in back rooms, and people who were bound to land and walked off it.
 - **The brown gold**, the losing side's last payroll, is somewhere in the Territory. Everybody has a map.
 - **The line agents** kill for the Railway, and the company books it as clearance. They have worked in most regions.

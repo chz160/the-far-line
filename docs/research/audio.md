@@ -98,8 +98,8 @@ The server sends only theme number, fame step and rough direction. In a crowd, t
 Three tunes at once is mud. Proposed form:
 
 1. Bars 1–6: each player's opening motif alone for two bars, as the camera shows its owner. A whole theme lasts six bars (14.4 s), so three in full would take 43 s.
-2. Bars 7–12: tunes trade phrases; the other two drop to backing.
-3. Last bars: all three play, in separate registers and stereo positions, using versions written for stacking.
+2. Bars 7 and 8: tunes trade phrases; the other two drop to backing.
+3. From bar 9: all three play, in separate registers and stereo positions, using versions written for stacking. The song lasts 10, 12 or 14 bars (24, 28.8 or 33.6 s), so every bar from here can be followed by another or by the last one.
 4. A bar of near silence, then one hard final note. **The start of that note is the draw.** A fading tail has no clear end.
 
 Give each seat a fixed register (low, middle, high), so two trumpets never fight and players who share a motif stay distinct.
@@ -116,7 +116,7 @@ Give each seat a fixed register (low, middle, high), so two trumpets never fight
   3. The server picks one of three song lengths and reveals it 4.9 s before the draw, just over two bars, and never earlier. The music queue works one bar ahead, so one bar's notice would arrive too late. The music and the camera must cope if it arrives as late as 3.3 s before.
   4. The visual cue follows server time. Sound is shifted to match it.
   5. The phone sends each target change. The server uses arrival time and confirms each one on screen.
-  6. At the draw, the last target received stands. The result is shown at once.
+  6. At the draw, the last target received stands. The shots then go one at a time in the hidden order (D16), without music. The result is shown after the last one.
 - Someone on a slow connection loses the last fraction of a second for changing target. Show a "locked in" mark only when the server has confirmed it.
 - A cheat can learn the ending about two bars early. The gain is small, since the closing bars tell everyone that the draw is near.
 - On deployed Cloudflare Workers, `Date.now()` [moves only after input or output](https://developers.cloudflare.com/workers/runtime-apis/performance/). Test timing on a deployed copy.
@@ -194,7 +194,7 @@ The contract needs:
 - **Theme data.** Three motif numbers, fame step, instruments. *Test: the same data sounds the same on two devices; a fame change starts at a bar line.*
 - **Motif checker.** *Test: all 48 pass length, range and note rules; all 110,592 seatings are scored; the worst 50 are heard and signed off by a person.*
 - **Approaching theme.** *Test: sound and edge mark appear on the same server event; with sound off, a tester names the direction 9 times in 10.*
-- **Standoff music.** Three seats, three lengths. *Test: every length ends within 5 ms of its planned time in recorded output.*
+- **Standoff music.** Three seats, three lengths, and a 4-bar piece (9.6 s) for the second draw. It starts after the last shot of the first. *Test: every length ends within 5 ms of its planned time in recorded output.*
 - **Server clock and draw.** *Test: with 50, 150 and 300 ms simulated round trips and 0 or 250 ms audio delay, every target confirmed before the draw is the one used, and all three players see the same result.*
 - **Sound delay setting.** Automatic value plus a tap-to-match slider, 0 to 400 ms. *Test: after setting it, sound and cue are within 45 ms early and 125 ms late, filmed on a phone with Bluetooth.*
 - **Visual cue.** *Test: with sound off, testers say when the draw is coming as well as with sound on; reduced motion works.*

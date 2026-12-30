@@ -72,7 +72,7 @@
      "name": "Inés Carrizo",
      "role": "bell-ringer",
      "wants": "She wants the count of the dead to be right, and to end one evening on the number she expected.",
-     "secret": "One toll more than the day's dead rings by itself. It frightens her, so she calls it a custom. Once she got the count wrong on purpose. For ten dollars she left out Basilio Duarte, and his wife laid his place for two nights.",
+     "secret": "One toll more than the day's dead rings by itself. It frightens her, so she calls it a custom. Once she got the count wrong on purpose. For ten dollars she left out Basilio Duarte, and his wife walked the Paid Road for two nights, calling him.",
      "says": "I rang for him. You may stop shooting now."
     },
     {
@@ -257,7 +257,7 @@
    "name": "The Unfinished Mission",
    "see": "A tall arch of pale stone with no church behind it. Scaffolding stands against one side and the wood is new. A mason's line is stretched tight along a course that has not been laid. Two iron brackets wait for bells.",
    "question": "Who stopped building?",
-   "answer": "Casilda Montes, the master mason, on purpose. San Perdido wanted a mission halfway to Mercy, for the river farms. Some of her thirty-one masons had come north after a bridge in La Frontera fell on their friends, because the timber under the arch was hired by the day and pulled out early. So she had rules. The common fund held every wage before a stone was cut, and the timber was bought and stayed up. They had finished the arch and strung the line for the next course when a surveyor for the Railway marked the building for purchase. His form had a space for its name. Mercy's court had ruled that a building under construction cannot be sold, because it is not yet anything. Casilda wrote in the space that it would have a name when it was finished, paid off her crew in full, and made sure that somebody would always be working on it. The next winter the Railway sent a line agent in place of a form. Casilda was found at the foot of the arch with her neck broken, and one scaffold plank had been sawn half through. San Perdido buried her out of the fund. Nobody was charged. The fund still pays one mason's wage. Her granddaughter Nieves draws it. Once a year she takes one stone out and puts one back, and she does it properly. The bells were already cast and paid for. They hang in Dos Campanas, on loan, and San Perdido has the receipt.",
+   "answer": "Casilda Montes, the master mason, on purpose. San Perdido wanted a mission halfway to Mercy, for the river farms. Some of her thirty-one masons had come north after a bridge in La Frontera fell on their friends, because the timber under the arch was hired by the day and pulled out early. So she had rules. The common fund held every wage before a stone was cut, and the timber was bought and stayed up. They had finished the arch and strung the line for the next course when a surveyor for the Railway marked the building for purchase. Mercy's court had ruled that a building under construction cannot be sold, because it is not yet anything. Casilda sent his form back with the ruling pinned to it, paid off her crew in full, and made sure that somebody would always be working on it. The next winter the Railway sent a line agent in place of a form. Casilda was found at the foot of the arch with her neck broken, and one scaffold plank had been sawn half through. San Perdido buried her out of the fund. Nobody was charged. The fund still pays one mason's wage. Her granddaughter Nieves draws it. Once a year she takes one stone out and puts one back, and she does it properly. The bells were already cast and paid for. They hang in Dos Campanas, on loan, and San Perdido has the receipt.",
    "connects": [
     "San Perdido",
     "Mercy",
@@ -855,7 +855,7 @@
    "name": "The Losers' Room",
    "where": "A cellar under the San Perdido bounty office.",
    "found_by": "Some old posters on Galo's board are curved, as if they had been held in a hand of cards. Each has a round coffee stain on it. Every night Galo carries a tray with five cups through the back door of an office where he works alone.",
-   "truth": "Retired killers play here on slow nights, with their own old posters as stakes. The most famous has a rubbish hand, a very good likeness and a rope scar. Somebody shot the rope, from far off. Judge Crane ruled that he had been hanged, so he is legally dead. Galo Ruiz knows and brings them coffee.",
+   "truth": "Retired killers play here on slow nights, with their own old posters as stakes. The most famous has a rubbish hand, a very good likeness and a rope scar. Somebody shot the rope, from a mile off, with a rifle that pulls left. The cut end is on a stone bench outside Mercy. Judge Crane ruled that he had been hanged, so he is legally dead. Galo Ruiz knows and brings them coffee.",
    "reward": "A seat at the table, and a way to win old posters as wall decoration for a rebuilt house. No money changes hands.",
    "connects": [
     "San Perdido"
@@ -958,7 +958,7 @@
    "name": "Three Men Called Catt",
    "giver": "Kezia Marl, Two Graves",
    "hook": "Three mourners have each paid Kezia for an epitaph for Linus Catt. One says he was kind, one says he was a thief, and one says he drowned. There is one body and one stone. She charges by the letter and wants it settled before she cuts.",
-   "turn": "There were three men using the name. The first was real. The second stole his papers and killed a mail driver. The third bought the papers for eight dollars, to get work, and is in the grave. A bounty man called Gannet held him under in a horse trough, was paid sixty dollars, and learned better next day. He is the mourner who says he drowned. The first is alive in Mudwater and wonders why nobody writes.",
+   "turn": "There were three men using the name. The first was real. The second stole his papers and killed a mail driver. The third bought the papers for eight dollars, to get work, and is in the grave. A bounty man called Gannet held him under in a horse trough, was paid sixty dollars, and learned better next day. He is the mourner who says he drowned. The first is alive in Last Pan and wonders why nobody writes.",
    "choice": "Give the stone to the dead man under the name he used, and the second Catt is dead on paper, and safe. Or find out his real name and cut that, which puts the price back on Catt, and the first still answers to it. Or cut all three epitaphs, with Gannet's name under his, for whoever comes looking. The words stay, and Fitch reads them with voices.",
    "lives": [
     "storyteller",
@@ -969,7 +969,7 @@
     "Two Graves",
     "Marl's Rejects",
     "San Perdido",
-    "Mudwater"
+    "Last Pan"
    ],
    "solo": "Question the mourners in any order. Each one lies about exactly one thing, and what they say about their hats gives it away.",
    "v1": true
@@ -1110,7 +1110,7 @@
     "The Token Heap",
     "Truce"
    ],
-   "solo": "Every step can be done alone. The Token Heap is on the way, and a white token picked up there covers the walk to Truce, so the crossing is safe if slow.",
+   "solo": "Every step can be done alone. The Token Heap is on the way. If you carry the white token Halloran gave you, the walk to Truce is safe if slow. The ones on the heap were written down for other people and cover nobody. The other two choices never leave Mercy.",
    "v1": true
   }
  ]

@@ -414,7 +414,7 @@
   },
   {
    "name": "Fourteen Chimneys",
-   "see": "A row of fourteen chimneys with no houses. The fair families left the stone here all year and brought the walls up by wagon each autumn, until the road closed. One hearth is lit, and there is a chair pulled up to it. The chair is warm.",
+   "see": "A row of fourteen chimneys with no houses. The fair families left the stone here all year and brought the walls up by wagon each autumn, until the road closed. One hearth is lit, and there is a chair pulled up to it, with a shawl over the back and a pen on the arm, still wet.",
    "question": "Who sits here when you are not looking?",
    "do": "Cook on the hearth and leave a bowl out. In the morning it is washed and stacked on the thirteenth chimney. Stay to eat and you meet Hasken Ulle, seventy-nine, who keeps the ground for the Hessik. \"Everyone who comes through that hole asks if I'm lost,\" she says. \"I'm at home. It's four o'clock.\" She sells the list of names for a nickel. You carry nine years of her letters out in chapter 3.4, because no mail leaves a station with no arrivals. The first one says that Ulle's brother Orsk is under the spoil, and whereabouts. The fourth says that her son Dirrik has been shot. After that she writes weekly. Carry the latest through the tunnel to Hasken Itha, on her high stool in Assay, and bring back the answer.",
    "connects": [
@@ -701,7 +701,7 @@
    "name": "The Stake That Stopped",
    "see": "A line of survey stakes with red rags, dead straight, that ends in the middle of a stride. The last mallet stands on its head. Every stake has been pulled up and put back so often that its hole has a rim. A picnic cloth is folded on a stone nearby.",
    "question": "Who pulls them up, and who gave the surveyors leave to put them in?",
-   "do": "Pull a few up. Hasken Ulle's neighbours do it every Sunday, with lunch, and the Railway's men put them back every Monday and finish the pie. It is Sundays because Ulle's son Dirrik once did it on a Monday, with the survey party watching, and Horace Birtles shot him. Then use Tracking to find the surveyor's field book, thrown into the grass that morning. The page for leave has three lines to sign. Sorrimer Esk has signed one. The other two are blank, and beside them the surveyor, Ambler Ormsby, has written \"not by me\". He had been told to fill them in himself, and went home instead. Carry the book to Kettrin Stavo at Truce, who has been waiting some time for that page.",
+   "do": "Pull a few up. Hasken Ulle's neighbours do it every Sunday, with lunch, and the Railway's men put them back every Monday and finish the pie. It is Sundays because Ulle's son Dirrik once did it on a Monday, with the survey party watching, and Horace Birtles shot him. Then use Tracking to find the surveyor's field book, thrown into the grass that morning. The page for leave has three lines to sign. Sorrimer Esk has signed one. The other two are blank, and beside them the surveyor, Ambler Ormsby, has written \"not by me\". He had been told to fill them in himself. He would not, and Birtles shot him that evening beside the last stake. Carry the book to Kettrin Stavo at Truce, who has been waiting some time for that page.",
    "connects": [
     "Cornelius Thrale",
     "Truce",
@@ -1035,7 +1035,7 @@
    "name": "Keep Him Talking",
    "giver": "Finch, at Hearsay, in a whisper",
    "hook": "Cobb and Finch have fallen out and neither will speak to the other. Each still talks, so the camp stands, but it has split down the middle and the cook tent is in two halves. Finch whispers that Cobb means to tell the truth about something, and would like him stopped before he gets to the end of it.",
-   "turn": "Three winters ago Cobb said the old road was open, because it made a better story. Six people from Erstwhile, who had no form for the tunnel, believed him and froze to death on it. Finch, an honest man, buried them and told their families they had got across. He still writes their letters. Cobb wants to own up while he can recall the names.",
+   "turn": "Three winters ago Cobb said the old road was open, because it made a better story. Six people from Erstwhile, who had no form for the tunnel, believed him and froze to death on it. Finch, who had never told a lie that mattered, buried them and told their families they had got across. He still writes their letters. Cobb wants to own up while he can recall the names.",
    "choice": "Let Cobb tell it. Six graves get names, six families get no more letters, and Finch never speaks to him again. Talk him down, and by spring he is sure they got across too. Or tell it yourself in Erstwhile. The families come up and pull down half the camp, and both old men blame you.",
    "lives": [
     "storyteller",
@@ -1174,7 +1174,7 @@
    "name": "The Duel at Twenty Paces",
    "giver": "Dr. Cecily Marrable, at the Spelling Infirmary",
    "hook": "Two old men in cots nine and four are losing the same letters. Each says that he ran from a duel, long ago, and that the other man was the brave one. Each asks her not to repeat it.",
-   "turn": "Neither ran. They agreed to walk away together, had supper, and went home to tell their families the other fellow was dead, so that no one would ask for a second go. One town hanged a man for it, Josiah Weems, who had only held the coats. Both read about it and said nothing. That was forty years ago, and the lie has held so well that it is eating them.",
+   "turn": "Neither ran. They agreed to walk away together, had supper, and went home to tell their families the other fellow was dead, so that no one would ask for a second go. A deputy went to arrest a man for it, Josiah Weems, who had only held the coats, and shot him dead on his own porch. Both read about it and said nothing. That was forty years ago, and the lie has held so well that it is eating them.",
    "choice": "Put them in one room. They bicker, improve, and never mention Weems. Print the truth. Weems's daughter gets his name cleared, and nobody will say either old man's name aloud again. Neither lasts the winter. Or load the pistols, as they ask you to, and let them finish it. One is killed. The other gets every letter back, and has nobody to argue with.",
    "lives": [
     "gunslinger",

@@ -4,7 +4,7 @@ Researched 30 December 2026. **[opened]**: page read, mostly through a summarisi
 
 ## Short answer
 
-- **A killed player is dead to the world: body, blood, killer's name, a line in the paper.** Later they walk back in, unexplained. They lose time and, in the Territory, carried goods. Never skills, story, worn gear, named guns or the bank.
+- **A killed player is dead to the world: body, blood, killer's name, a line in the paper.** Later they walk back in, unexplained. They lose time and, in the Territory, carried goods. Never skills, story, worn gear, named guns or the bank. The one exception is an outlaw's fine, which can come from banked money (D45). The one exception is an outlaw's fine, which can come from banked money (D45).
 - **The winner may kill, spare, or leave them to their fate**, within 8 seconds. All three cost the loser the same goods, and none pays extra.
 - **A fight is grit plus three things:** wounds, cover, counted bullets.
 - **Everyone else who dies stays dead.**
@@ -63,14 +63,14 @@ The story has all three: every named outlaw can be killed or spared, and at leas
 
 **Who is who.** The *winner* is whoever landed the killing hit, and chooses alone. The *winner's side* is everyone who hurt the loser in the last 30 seconds, plus their posses at that moment.
 
-1. A killing hit puts the loser **down**. Only the winner can finish them. Up to half their carried goods goes to the winner at once. The rest lies there 15 minutes for the owner. Strangers may open it after 5 (#660), the winner's side never.
+1. A killing hit puts the loser **down**. Only the winner can finish them. Up to half their carried goods and money goes to the winner at once. The rest lies there 15 minutes for the owner, and that clock stops while they are offline, for 24 hours at most. Strangers may open it after 5 minutes (#660), the winner's side never.
 2. **Kill:** one more shot, on the next tick. If the winner does nothing for 8 seconds, disconnects or is also down, the loser bleeds out, recorded as killed. The more-time setting (#121) makes it 20.
-3. **Spare:** you stop the bleeding. They stand up there with half grit and no wounds. Your whole side can't attack them for 10 minutes. After 30 seconds they can attack you. Doing so, or helping against you, ends their protection.
+3. **Spare:** you stop the bleeding. They stand up there with half grit and no wounds. If they have an open crime and you are a hunter or lawman, they go to a cell instead. If they have an open crime and you are a hunter or lawman, they go to a cell instead. Your whole side can't attack them for 10 minutes. After 30 seconds they can attack you. Doing so, or helping against you, ends their protection.
 4. **Leave:** the place decides the fate. Version 1 has two: tied to a wagon wheel, or the grave marker and rope. Anyone who refused the rope gets the wheel. Some places never have a rope, so the wheel tells nobody anything. The loser may hang on up to 60 seconds, in case the winner or a stranger frees them or shoots the rope from afar. They then stand as if rescued.
 5. **Rescue:** before the winner chooses, anyone outside the winner's side can stop the bleeding by reaching the loser and staying unhurt for three ticks. The loser then stands as if spared, without protection.
 
 **The loser's rights**
-- "Let go" works from the first second and beats any choice made in the same tick. It is recorded as "died before anyone chose", so nobody who meant mercy is blamed. One set phrase is allowed: beg, spit or joke.
+- "Let go" works from the first second and beats any choice made in the same tick. If the winner had not chosen before that tick, it is recorded as "died before anyone chose", so nobody who meant mercy is blamed. On the rope or the wheel it is recorded as "left". One set phrase is allowed: beg, spit or joke.
 - The Territory gate asks, with nothing preselected: "May other players leave you on a rope?" It can be changed outside a fight. Winners never learn the answer.
 - After any ending, from the first time: a 10-minute truce with the winner's side, binding both ways; report; block; or the offer of an unranked standoff. Nobody with an open crime can use a truce against hunters.
 
@@ -117,7 +117,7 @@ A tick is 600 ms (D3). Buttons: cover, next target, heal, leave. **Nerve** only 
 |---|---|
 | Bodies, wilderness | 5 minutes; buzzards after 2 |
 | Bodies, towns | 2 minutes, then the cart |
-| A player's body | 90 seconds. The mound can be opened from the start |
+| A player's body | 90 seconds, then the mound (D72). The owner can take the goods at any time, strangers after 5 minutes, the winner's side never (D44) |
 | Named dead | Until the scene ends, then a grave |
 | Animals | Until skinned, or 5 minutes |
 | Blood | 10 minutes, or until rain |
@@ -136,7 +136,7 @@ Each screen draws the nearest 12 bodies and 30 stains, until D13's benchmark say
 | **Board outlaws** | For good; each exists for one hunt | Never given to that player again |
 | **Named outlaws, bosses** | Killed or spared once per player, in a private copy | Your board says dead; another's says wanted. Later fights are a teller's version, without loot |
 | **Story characters** | At their moment, in your story | You see an empty chair or a grave. If a friend still meets them, your screen says "their story" |
-| **Labelled drifters** | In a standoff, as players do | They are back for the next match. In the open they die like ordinary enemies |
+| **Labelled drifters** | In a standoff, as players do | They are back for the next match, so that people can learn their habits. In the open they die like ordinary enemies |
 | **Keepers** | They don't, in version 1 | Guns won't fire, and the game says why: "This person runs the place." |
 | **Animals** | For everyone; skinned and eaten | The next is another animal. Named ones are safe, and say so |
 

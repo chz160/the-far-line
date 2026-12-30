@@ -405,7 +405,7 @@
   },
   {
    "name": "Goyo's Lower Oven",
-   "see": "A clay oven halfway up the hill, still hot from the first breakfast. The baker has gone up with one tray and left a note: BACK IN NINE MINUTES. IT IS NEVER TEN.",
+   "see": "A clay oven halfway up the hill, still hot from the first breakfast. The baker has gone up with one tray and left a note: BACK WHEN THE TRAY IS EMPTY.",
    "question": "Who turns the second batch while he runs?",
    "do": "Turn the second batch with Cooking, then run a tray to the upper town while it steams. Hot bread sells at double.",
    "connects": [
@@ -414,9 +414,9 @@
    "v1": false
   },
   {
-   "name": "The Hat Parliament",
-   "see": "A patch of prickly pear, with a hat on every plant. Villagers practise speeches to it. The front row has the better hats.",
-   "question": "Whose hats were they?",
+   "name": "The Prickly Audience",
+   "see": "A patch of prickly pear planted in rows, like an audience. Villagers practise speeches to it. The front row has bullet holes.",
+   "question": "Which speech was that?",
    "do": "Give a speech with Telling. Birds leave if it is dull. If they stay, a sentence of yours turns up on a wall in the capital.",
    "connects": [
     "Santa Ceniza"
@@ -425,9 +425,9 @@
   },
   {
    "name": "The Rooster's Cell",
-   "see": "A small barred box with a rooster in it and a charge sheet nailed to the lid. He crowed at the upper dawn in the lower town. This is his third offence.",
-   "question": "Who pays his fines?",
-   "do": "Post bail, pick the lock with Safecracking, or read his defence aloud. A freed rooster crows for you at one chosen dawn.",
+   "see": "A small barred box with a rooster in it. He crowed at the upper dawn in the lower town. A squad going by the rooster shot a man eleven minutes early. His pardon came on time.",
+   "question": "Who feeds him?",
+   "do": "Buy him from the guard, or pick the lock with Safecracking. A freed rooster crows for you at one chosen dawn.",
    "connects": [
     "Dos Campanas"
    ],
@@ -508,10 +508,10 @@
    "v1": false
   },
   {
-   "name": "The Net-Mender's Piano",
-   "see": "A piano on a mud bank with nets drying over it. It was saved from the village before the beds were. Half its keys have swollen shut.",
+   "name": "The Net-Mender's Marimba",
+   "see": "A marimba on a mud bank with nets drying over it. It was saved from the village before the beds were. Half its bars have warped and will not sound.",
    "question": "Why does the bell answer the lowest note?",
-   "do": "Play a phrase on the keys that still work. Hold the lowest one and count the seconds until the steeple replies.",
+   "do": "Play a phrase on the bars that still sound. Strike the lowest one and count the seconds until the steeple replies.",
    "connects": [
     "The Drowned Church",
     "Graveyard of Songs"
@@ -670,7 +670,7 @@
   },
   {
    "name": "The Straw Garrison",
-   "see": "Thirty scarecrows in uniform on a ridge, to make a small outpost look large. They have been given ranks. One has been promoted.",
+   "see": "Thirty scarecrows in uniform on a ridge, to make a small outpost look large. The uniforms came off the dead. Each morning the other side shoots one, to be sure.",
    "question": "Which one just moved?",
    "do": "Find the live scout among the straw by watching for breath, sweat and boot prints. Name the wrong one and the real one shoots.",
    "connects": [
@@ -731,7 +731,7 @@
    "name": "The Eleven Minutes",
    "where": "On the painted line across the street in Dos Campanas, between the two noons.",
    "found_by": "Both towers ring twelve, eleven minutes apart. Evaristo's customers always leave before the second. Stand on the line between the strokes, keep still, and watch the ribbon.",
-   "truth": "For part of that gap no sound carries on the line. One night the railway closed for eleven minutes and something went through without a noise. Marisol's bell counted those minutes. Mateo's did not. Both towers are right. The Republic hanged a signalman, Crispín Soto, for closing the line.",
+   "truth": "For part of that gap no sound carries on the line. One night the railway closed for eleven minutes and something went through without a noise. Marisol's bell counted those minutes. Mateo's did not. Both towers are right. The Republic sent a signalman, Crispín Soto, to the quarry for closing the line. He lasted one summer.",
    "reward": "A stopped watch. It shows the length of any silence near you, which is of use later in the main story.",
    "connects": [
     "Dos Campanas",
@@ -923,7 +923,7 @@
   {
    "name": "One Supper",
    "giver": "Doña Remedios, El Descanso",
-   "hook": "Doña Remedios is tired of cooking the same meal on Tuesday and Thursday. She wants Captain Ferrer and Commander Roque at one table on a Wednesday. The dish is goat in chilli, which takes two days, so nobody is to die before it is ready. You are to arrange it and not mention it to either.",
+   "hook": "Doña Remedios is tired of cooking the same meal on Tuesday and Thursday. She wants Captain Ferrer and Commander Roque at one table on a Wednesday. If they have already sat through the reading of the list, she says that was lunch, and nobody tasted it. If they have already sat through the reading of the list, she says that was lunch, and nobody tasted it. The dish is goat in chilli, which takes two days, so nobody is to die before it is ready. You are to arrange it and not mention it to either.",
    "turn": "Both come at once. They have been playing cards by note for four years, for prisoners. Their escorts do not know that. Nazario Lobo's father was tenth in a line the Captain counted. Corporal Urrutia's brother was in the Commander's wagon. Both have guns out.",
    "choice": "Tell the escorts about the game, and the guns go away. So does the game. Seventeen prisoners are still in the pot, and both headquarters send them to the wall. Or say nothing, and when Lobo draws, shoot him. He is twenty, with a fair complaint. The seventeen go home, a few at a time, both officers owe you, and somebody has to take Lobo up the hill to his mother.",
    "lives": [
@@ -964,7 +964,7 @@
    "giver": "Colonel Paz Arriaga, Santa Ceniza",
    "hook": "Both sides are sending an envoy to the festival, and each expects to see its own governor on the statue. The Colonel has twelve heads, one body and two hours. The last man to choose wrong is on the Wall. She asks if you are good with your hands.",
    "turn": "The envoys arrive together. Each praises the statue warmly before looking up. Neither can say which governor it is, and each quietly asks you.",
-   "choice": "Tell each envoy it is theirs, tell both it is the other's, or leave the neck bare and say it is waiting for someone. Leave it bare, and the plinth collects flowers and questions, and both envoys go home insulted and take their flour with them. Fill it, and that governor turns up in schoolbooks with your invented history.",
+   "choice": "Tell each envoy it is theirs, and the schoolbooks on both sides print your invented history. It holds until supper, when they compare notes, and one shoots the other over the soup. Tell both it is the other's, and each sends a squad to find who fitted it. They shoot the man who lent you the winch. Or leave the neck bare and say it is waiting for someone. The plinth collects flowers and questions, and both envoys go home insulted and take their flour with them.",
    "lives": [
     "builder",
     "storyteller",
@@ -982,7 +982,7 @@
    "name": "The Long Noon",
    "giver": "Eulalia Prado, Dos Campanas",
    "hook": "Eulalia's granddaughter Noemí is marrying across the painted line. Her family says noon by the upper bell. Tavik Strell, the groom, is a Tolvat gate-fitter from the bottom of the street, and his say noon by the lower. The contract is void if they are not both there at noon. His aunt Veska has also written from the canyon to ask where the ceremony starts, where it stops and when everybody is leaving.",
-   "turn": "The twins could ring together, but Mateo would have to admit to eleven missing minutes and Marisol to what she saw. You find the signal records. The line was closed from the Railway's end, and nobody signed for it. Crispín Soto was hanged for it. Both twins gave evidence. His widow is sewing the bride's hem.",
+   "turn": "The twins could ring together, but Mateo would have to admit to eleven missing minutes and Marisol to what she saw. You find the signal records. The line was closed from the Railway's end, and nobody signed for it. Crispín Soto was sent to the quarry for it, and died there. Both twins gave evidence. His widow is sewing the bride's hem.",
    "choice": "Bring out the record, and Soto is cleared by lunch. His widow puts down the needle and goes home. The twins ring one shared stroke, late for one and early for the other, and do not look at each other. Or say nothing and stretch the ceremony to eleven minutes, so that both noons are inside it. Veska is pleased, since it has two ends. Weddings here are long from then on. You dance with the widow, with the record in your coat, and it goes back to the Railway on the evening train.",
    "lives": [
     "storyteller",
