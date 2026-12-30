@@ -1,9 +1,9 @@
 {
  "name": "The Hollow",
  "summary": "Swamp and pinewood at the low end of the map, where a river arrives and does not leave. The dead here keep their appointments. They are courteous, damp and tired, and they would mostly like to go. The living keep calling them back. Everywhere else in the world the trouble is forgetting. Here it is the other half of the same rule: a memory can be a grip.",
- "approach": "The day train sets you down at Candlewick Halt at dusk, whatever the timetable says. Lin Baozhen has complained about it in writing. You smell pine tar first, then cold water. The road out of the station is a plank causeway with a candle every thirty paces. A boy walks past you counting them aloud, and does not stop to say hello until he reaches a round number.",
+ "approach": "The day train sets you down at Candlewick Halt at dusk. The train is on time by the timetable, and dusk comes early here to meet it. Lin Baozhen has complained about it in writing. You smell pine tar first, then cold water. The road out of the station is a plank causeway with a candle every thirty paces. A boy walks past you counting them aloud, and does not stop to say hello until he reaches a round number.",
  "layout": "A shallow bowl. Pine ridges stand on the north and east, where the ground is dry enough to plough. Candlewick sits on the eastern ridge with the railway. The Pew Road runs west along the slope to Saint Nobody. The Lake Trail from White Pass comes down through the ridge pines. Below all this is the swamp, and through it the river Tarry, wide and brown and nearly still. Gallows Ferry is at the bottom, where the Ferry Road goes into the water and comes out again on the other side. The trails are causeways, so most journeys are lines with something alarming on each side. Skiffs cut the corners.",
- "history": "[Nations: to be created with Native writers] The people whose land this is belong at the start of this account, and it is unfinished without them. Later settlers came for pine tar and stayed for the soil. A fever summer gave them a parish and a saint. Nineteen years ago came the Long Rise. The Tarry was a creek with a ferry on it. A whole river arrived in it in a week, eleven feet of water, and never went down. It took the farms, the lower road and the Fairweather Opera House. Most people got out, because twenty-two farmers on their own horses had ridden to warn them. The farmers did not get out. The valley grieved hard, and has gone on doing it. People here say good night to their dead by name, every night. The dead were brought up to answer when spoken to.",
+ "history": "[Nations: to be created with Native writers] The people whose land this is belong at the start of this account, and it is unfinished without them. Later settlers came for pine tar and stayed for the soil. A fever summer gave them a parish and a saint. Nineteen years ago came the Long Rise. The Tarry was a creek with a ferry on it. A whole river arrived in it in a week, ten feet of water, and never went down. It took the farms, the lower road and the Fairweather Opera House. Most people got out, because twenty-two farmers on their own horses had ridden to warn them. The farmers did not get out. The valley grieved hard, and has gone on doing it. People here say good night to their dead by name, every night. The dead were brought up to answer when spoken to.",
  "forgetting": "The Hollow hardly forgets anybody, and that is what is wrong with it. A person called back every night cannot leave. After some years they grow thin, then short-tempered, and then they are a revenant, which is grief with its boots on. The Hush does come here, but only in patches, and the patches are very clean: a gap in a row of houses, a hook with no lamp. The local cure is hard to learn. You tell the whole story, including the end, and then you stop calling.",
  "dangers": "Revenants, who can be fought down to nothing but come back the next night unless somebody lets them go. Liar lamps, which lead you off the causeway. Snakes. Bargains, which are always kept. Ambushes at the fords. And the Lodger, which is what people call the thing under the water. It has never been seen whole. It takes hold of a boat and pulls, and it always pulls the same way.",
  "animals": "Herons, bullfrogs, eels, cottonmouths, gar, pine martens, half-wild hogs, ferry mules who will not board after dark, fireflies that blink in threes, and one candle-lit cat. A catfish here can weigh more than a deputy.",
@@ -103,7 +103,7 @@
    ],
    "people": [
     "Constance Obuya, schoolteacher, who marks the epitaphs for spelling",
-    "Mei Fong, who runs the soup kitchen and once put a bishop to work on the onions",
+    "Mei Tang, who runs the soup kitchen and once put a bishop to work on the onions",
     "Garland Teel, sexton, who digs shallow because the water is nearer than the devil",
     "Mr. Humbert Lacey, a Railway buyer who came for a day in spring and has not worked out how to fill in the form"
    ],
@@ -155,7 +155,7 @@
     "Rosalind Achebe, stationmaster, who holds the last train until its passengers can see the ground",
     "Lucio Baptiste, fiddle maker, who strings them with whatever the swamp provides and will not discuss it",
     "Prudence Yeo, owner of the hotel, the bank and the opinion that both are badly run",
-    "Old Fenn Whittle, night watch, who is afraid of the dark and thinks that makes him the best man for it"
+    "Old Jem Whittle, night watch, who is afraid of the dark and thinks that makes him the best man for it"
    ],
    "fade": {
     "quiet": "Three sills in ten are unlit. Jory now walks in slippers, so the houses will not hear him skip them. The train stops only if you wave.",
@@ -223,7 +223,7 @@
    "name": "Hangman's Garden",
    "see": "Five beds of white flowers inside a low fence, on a rise where the ground is dry. The scaffold that stood here lies underneath, sawn into edging boards. The watering can is always half full.",
    "question": "Who tends it, and for whom?",
-   "answer": "Two people, on alternate days, who have never met. Abner Wragge was the hangman. He read in The Long Memory that Mudwater had made its scaffold into a bridge, and took this one down the same night. He plants for all five: Caleb Norris, who killed a surveyor; Nan Fielding, who burned a mill with a man in it; Gus Harbin and Rufus Eddy, who robbed a mail coach and shot the driver; and Daniel Causey, who did nothing. Another man confessed a month too late. Daniel's sister Lottie comes on the other days, for him. Each thinks the other gardener is a kind stranger.",
+   "answer": "Two people, on alternate days, who have never met. Abner Wragge was the hangman. He read in The Long Memory that Mudwater had made its scaffold into a bridge, and took this one down the same night. He plants for all five: Caleb Norris, who killed a surveyor; Ruby Fielding, who burned a mill with a man in it; Saul Harbin and Clay Eddy, who robbed a mail coach and shot the driver; and Daniel Causey, who did nothing. Another man confessed a month too late. Daniel's sister Clara comes on the other days, for him. Each thinks the other gardener is a kind stranger.",
    "connects": [
     "Gallows Bridge",
     "Gallows Ferry",
@@ -235,7 +235,7 @@
    "name": "The Sunken Stage",
    "see": "The Fairweather Opera House, flooded to the front of the circle. The curtain is up. Lamps burn under the water along the edge of the stage. Every seat above the waterline has a programme on it. The top name on the programme will not stay in your head.",
    "question": "Who is the audience?",
-   "answer": "People who had tickets. The Long Rise stopped the show at the end of the second act, and everyone got out alive. They died later, in the ordinary way, in their own beds. But they had paid for three acts, and they have come back for the last. The tragic half of a touring company settled here with the stage and the curtain, and its players still give the first two acts, up to the knees in water. The comic half kept the doors and the scenery, which stand in the Prop Yard in Dry Gulch. The third act went on the other wagon, because it had the jokes in it. The players had given the play short for eleven years before the flood. That night the manager had promised a third act from the stage, and nobody knows what he meant to do about it. Neither half knows the other is still working.",
+   "answer": "People who had tickets. The Long Rise stopped the show at the end of the second act, and everyone got out alive. They died later, in the ordinary way, in their own beds. But they had paid for three acts, and they have come back for the last. The tragic half of a touring company settled here with the stage and the curtain, and its players still give the first two acts, up to the knees in water. The comic half kept the doors and the scenery, which stand in the Prop Yard in Dry Gulch. The third act went on the other wagon, because it had the jokes in it. The players had given the play short for twelve years before the flood. That night the manager had promised a third act from the stage, and nobody knows what he meant to do about it. Neither half knows the other is still working.",
    "connects": [
     "The Prop Yard",
     "Dry Gulch",
@@ -257,8 +257,8 @@
    "v1": false
   },
   {
-   "name": "The Eleven Lefts",
-   "see": "Eleven boots upside down on eleven fence posts, all left feet. A card on the last post says NOT OURS. TRY THE BIG ONE.",
+   "name": "The Thirteen Lefts",
+   "see": "Thirteen boots upside down on thirteen fence posts, all left feet. A card on the last post says NOT OURS. TRY THE BIG ONE.",
    "question": "Who is walking about in the rights?",
    "do": "Use Tracking on the bank. A line of right-foot prints leads to Phineas Dole, a pedlar who has one leg and the only honest boot trade in the swamp. He buys singles from people who have lost one and sells them to people who have lost the other, and he remembers every size.",
    "connects": [
@@ -313,7 +313,7 @@
    "name": "The Leech Wagon",
    "see": "A yellow wagon with sixty glass jars in racks. Each leech has a name on a label. One jar is labelled RETIRED.",
    "question": "What did that one do?",
-   "do": "Work a shift with Dr. Tam's assistant, Zadie. Match the leech to the ailment with Doctoring and learn the recipe for swamp salve.",
+   "do": "Work a shift with Dr. Tam's assistant, Minta. Match the leech to the ailment with Doctoring and learn the recipe for swamp salve.",
    "connects": [
     "Gallows Ferry"
    ],
@@ -342,7 +342,7 @@
   },
   {
    "name": "The Low Pair Bridge",
-   "see": "A bridge of two planks. The keeper, Fitch Moseley, sits in the middle with a folding table. There is no room to pass.",
+   "see": "A bridge of two planks. The keeper, Lew Moseley, sits in the middle with a folding table. There is no room to pass.",
    "question": "What does he do if he loses?",
    "do": "Cut cards with him for the toll. Win and you cross free all day. Lose and you hold the table while he stretches his legs.",
    "connects": [
@@ -414,7 +414,7 @@
   },
   {
    "name": "Pew Dock",
-   "see": "A fishing dock made of eleven oak pews set end to end. The hymn-book racks hold bait tins. Two old men fish from what was the front row.",
+   "see": "A fishing dock made of ten oak pews set end to end. The hymn-book racks hold bait tins. Two old men fish from what was the front row.",
    "question": "Which church is standing up?",
    "do": "Fish from the back pew, where the bites are better. Read the carved initials along the seats and copy them for whoever is missing the furniture.",
    "connects": [
@@ -444,7 +444,7 @@
   },
   {
    "name": "The Arguing Stones",
-   "see": "Two headstones face to face, a yard apart. HE NEVER LISTENED, says one. PARDON? says the other. There are eleven more lines, added since.",
+   "see": "Two headstones face to face, a yard apart. HE NEVER LISTENED, says one. PARDON? says the other. There are twelve more lines, added since.",
    "question": "Who is adding them?",
    "do": "Write the next line with Telling. The best of the week is cut into the stone, and the worst gets answered.",
    "connects": [
@@ -567,8 +567,8 @@
    "v1": false
   },
   {
-   "name": "Elevenshare Kettle",
-   "see": "A pine-tar camp with one great iron kettle and eleven hammocks. The eleven people who work it also own it, and vote on lunch.",
+   "name": "Nineshare Kettle",
+   "see": "A pine-tar camp with one great iron kettle and nine hammocks. The nine people who work it also own it, and vote on lunch.",
    "question": "What happens when they tie?",
    "do": "Keep the kettle under the boil for a full shift, then use the tar on boats, boots and gun cases. If the vote is even, which it can't be, they ask a stranger.",
    "connects": [
@@ -642,7 +642,7 @@
   },
   {
    "name": "The Singing Mill",
-   "see": "A water mill with a saw blade nine feet across. When the wheel slows, a woman named Philomena Drew takes a bow to the edge of it and plays.",
+   "see": "A water mill with a saw blade nine feet across. When the wheel slows, a woman named Thomasina Drew takes a bow to the edge of it and plays.",
    "question": "Why does she only play the one tune?",
    "do": "Saw pine into boards for Building at half the usual effort. Stay for the tune and learn it, and the revenants on the road will stop to listen.",
    "connects": [
@@ -704,8 +704,8 @@
    "name": "The Late Pardon",
    "where": "In a tin beneath the fifth bed at Hangman's Garden.",
    "found_by": "Four beds are edged with old scaffold boards. The fifth is edged with new wood and dug over more often. Its flowers lean away from one corner.",
-   "truth": "It is Daniel Causey's pardon, signed and dated a month after he was hanged. Abner Wragge buried it because he could not think of an address. He has written to the family eleven times and posted nothing.",
-   "reward": "The pardon itself. Take it to Lottie, to Abner or to The Long Memory, and Daniel's epitaph changes to suit.",
+   "truth": "It is Daniel Causey's pardon, signed and dated a month after he was hanged. Abner Wragge buried it because he could not think of an address. He has written to the family fourteen times and posted nothing.",
+   "reward": "The pardon itself. Take it to Clara, to Abner or to The Long Memory, and Daniel's epitaph changes to suit.",
    "connects": [
     "Hangman's Garden",
     "The Long Memory"
@@ -727,7 +727,7 @@
   {
    "name": "The Saint's Saucepan",
    "where": "A roofless kitchen in the pines above Saint Nobody, with a stove and a view.",
-   "found_by": "Mei Fong's soup recipe says to begin at the first kitchen. Follow the bay trees, which grow only where somebody planted them, uphill from the herb garden.",
+   "found_by": "Mei Tang's soup recipe says to begin at the first kitchen. Follow the bay trees, which grow only where somebody planted them, uphill from the herb garden.",
    "truth": "The saint lived here, badly, and cooked well. The underside of her saucepan is engraved. It does not give her name. It says NOT YOURS TO SELL.",
    "reward": "The fever broth recipe, which cures anything the swamp can give you.",
    "connects": [
@@ -863,10 +863,10 @@
   },
   {
    "name": "Alternate Days",
-   "giver": "Lottie Causey, at Hangman's Garden",
-   "hook": "Someone waters her brother's flowers on the days she cannot come. Lottie has baked them a pie and would like you to find out who to give it to. She has asked in town, and people changed the subject.",
+   "giver": "Clara Causey, at Hangman's Garden",
+   "hook": "Someone waters her brother's flowers on the days she cannot come. Clara has baked them a pie and would like you to find out who to give it to. She has asked in town, and people changed the subject.",
    "turn": "The other gardener is Abner Wragge, who hanged her brother. He believed the court. He has stopped believing it, and he plants for all five so that nobody can say he only came for one. He asks who the pie is from. Then he puts his gloves back on and does not know where to stand.",
-   "choice": "Tell Lottie the truth, bring Abner to the gate on her day, or say the gardener wants no thanks. Told, she shuts the gate on him for a week and then leaves it open. Introduced, they say eleven words and weed in silence. Untold, the garden is tidy for years and you are the only one who minds.",
+   "choice": "Tell Clara the truth, bring Abner to the gate on her day, or say the gardener wants no thanks. Told, she shuts the gate on him for a week and then leaves it open. Introduced, they say nine words and weed in silence. Untold, the garden is tidy for years and you are the only one who minds.",
    "lives": [
     "drifter",
     "storyteller"
@@ -881,7 +881,7 @@
   },
   {
    "name": "The Third Act",
-   "giver": "Linus Umber, dead usher of the Fairweather",
+   "giver": "Clarence Dimmock, dead usher of the Fairweather",
    "hook": "An usher with a wet collar asks whether you are with the company. The audience has been in its seats for nineteen years. They are not angry. They would like to know how it ends.",
    "turn": "The prompt book has no third act. The company split years ago, and the ending went with the comedians. In the last scene they still have, a woman waits at a door for somebody who is late, and half the audience is there because they know how she feels.",
    "choice": "Supply the ending yourself: he comes, he does not come, or she stops waiting and goes out. Each one empties a different part of the house. The show can be put on again with a new ending, and The Long Memory reviews it either way.",
@@ -895,7 +895,7 @@
     "The Prop Yard",
     "The Long Memory"
    ],
-   "solo": "Linus reads in for every missing actor from the prompt corner. You patch the trapdoor and shore up the balcony first, using Building. You choose each line from three and hit your marks on the beat.",
+   "solo": "Clarence reads in for every missing actor from the prompt corner. You patch the trapdoor and shore up the balcony first, using Building. You choose each line from three and hit your marks on the beat.",
    "v1": false
   },
   {
@@ -935,7 +935,7 @@
     "The Saint's Saucepan",
     "The Meridian & Far Railway"
    ],
-   "solo": "One card game, one break-in or one long talk. Each route stands alone and Mei Fong hides you if it goes badly.",
+   "solo": "One card game, one break-in or one long talk. Each route stands alone and Mei Tang hides you if it goes badly.",
    "v1": false
   },
   {

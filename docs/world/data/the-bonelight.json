@@ -2,8 +2,8 @@
  "name": "The Bonelight",
  "summary": "Heat, silence and close-ups. Three towns share one road, one deep well and a great many graves. People come here to collect a bounty, settle a quarrel or sit beside somebody they miss. In this region a stone that nobody reads is blank by morning.",
  "approach": "By rail, the day train stops at San Perdido for four minutes and the platform is too hot to stand still on. On foot from the Territory, you come out of the Shortcut squinting, and a woman in a shack asks where you have been. Either way you see the Hand first. It is a mesa shaped like an open palm, and it stays the same size for so long that new arrivals stop to check they are moving. Then you hear the San Perdido bell, one toll more than you expected.",
- "layout": "A rough triangle. San Perdido is in the north-west, on the loop line, near the mouth of the Shortcut. Mercy is in the east. Two Graves is in the south, where the roads cross. The Paid Road runs from San Perdido to Mercy past the Unfinished Mission and the Witness Tree. The Judge's Mile, which is four miles, runs from Mercy to Two Graves. The Dry Course is the old riverbed. It wanders from San Perdido past the Stranded Riverboat to Two Graves, and is the slowest and safest way. The Round Yard is a short walk south of Two Graves. Beyond it the Salt Edge leads across Mirror Flats to the Territory. The Wreck of the Noon Express is on the far side, then Lastly. Truce is a long way on, past the Shortcut, on the road to Mudwater. The Palm Trail climbs from the Paid Road to the Hand, which is visible from everywhere and is how people give directions.",
- "history": "People lived with this river long before the wheat, and they live here now. Their history is not drafted here. [Nations: to be created with Native writers] Farmers came for the water and planted wheat. The Round Yard was the threshing floor. Harvest quarrels were settled on it because it was flat, everyone was already there, and nobody wanted blood in the grain, so the rule was that a man who sat down had lost. Then the river went. It took one spring. Most farmers left and a few stayed to argue about whose fault it was. The Railway had been buying paper along the banks that winter, ahead of its surveyors. It came through the next year and needed somewhere to stop for the engine. A bounty office opened beside the station, and after that the region had an industry. The graves came last. Towns that were closing sent their stones to the Yard by freight, because the sexton would read them. San Perdido, the Unfinished Mission and the people of both are drafts. Mexican writers review and may change them before they are built, on the same terms as La Frontera.",
+ "layout": "A rough triangle. San Perdido is in the north-west, on the loop line, near the mouth of the Shortcut. Mercy is in the east. Two Graves is in the south, where the roads cross. The Paid Road runs from San Perdido to Mercy past the Unfinished Mission and the Witness Tree. Old graves lie beside it, most of the stones rubbed smooth. The Judge's Mile, which is four miles, runs from Mercy to Two Graves. The Dry Course is the old riverbed. It wanders from San Perdido past the Stranded Riverboat to Two Graves, and is the slowest and safest way. The Round Yard is a short walk south of Two Graves. Beyond it the Salt Edge leads across Mirror Flats to the Territory. The Wreck of the Noon Express is on the far side, then Lastly. Truce is a long way on, past the Shortcut, on the road to Mudwater. The Palm Trail climbs from the Paid Road to the Hand, which is visible from everywhere and is how people give directions.",
+ "history": "People lived with this river long before the wheat, and they live here now. Their history is not drafted here. [Nations: to be created with Native writers] Farmers came for the water and planted wheat. The Round Yard was the threshing floor. Harvest quarrels were settled on it because it was flat, everyone was already there, and nobody wanted blood in the grain, so the rule was that a man who sat down had lost. Then the river went. It took one spring morning. Most farmers left and a few stayed to argue about whose fault it was. The Railway had been buying paper along the banks that winter, ahead of its surveyors. It came through the next year and needed somewhere to stop for the engine. A bounty office opened beside the station, and after that the region had an industry. The graves came last. Towns that were closing sent their stones to the Yard by freight, because the sexton would read them. San Perdido, the Unfinished Mission and the people of both are drafts. Mexican writers review and may change them before they are built, on the same terms as La Frontera.",
  "forgetting": "Epitaphs wear away overnight if nobody reads them. It starts with the dates, then the kind words, then the name. A stone read aloud by one living person holds until the next night. A stone kept up by several holds for weeks. San Perdido's posters fade the same way, so an outlaw with no reputation is hard to arrest. People here say names out loud a little more than they need to. They have not all noticed that they do it.",
  "dangers": [
   "Thirst: without water your grit comes back slowly, and then not at all. Canteens fill at Mercy and at six marked stops",
@@ -55,8 +55,8 @@
  "towns": [
   {
    "name": "San Perdido",
-   "pitch": "A bounty town of white walls and closed shutters. The town was named for a statue of a saint that never arrived. The crate is still at the station, marked LOST in the clerk's hand, waiting for somebody to pay the freight. The church has an empty niche with fresh flowers in it. The price list on the church door is long, and nobody can name a person who was ever sold.",
-   "layout": "One wide main street runs from the station to the church, with the bounty office halfway. Every window has shutters and most are closed, and people behind them follow the street by ear. The bell tower stands apart from the church by nine feet, because the money for the join was spent on a party. A water trough in the middle of the street has more bullet marks than any building. Behind the main street are the stables, the gunsmith, a row of low houses with green doors, and a hot little square where maps are sold.",
+   "pitch": "A bounty town of white walls and closed shutters. The town was named for a statue of a saint that never arrived. The crate is still at the station, marked LOST in the clerk's hand, waiting for somebody to pay the freight. The church has an empty niche with fresh flowers in it. The price list on the church door is long, and nobody will say whether they have ever bought from it.",
+   "layout": "One wide main street runs from the station to the church, with the bounty office halfway. Every window has shutters and most are closed, and people behind them follow the street by ear. The bell tower stands apart from the church by nine feet, because the money for the join was spent on a party. A water trough in the middle of the street has more bullet marks than any building. Behind the main street are the stables, the gunsmith, a row of low houses with green doors, and a hot little square where maps are sold. Tomás keeps a confession book on the desk behind the confessional. The small sins are in it and the grave ones are not.",
    "services": [
     "Railway station on the loop line",
     "Bounty office and poster board",
@@ -64,7 +64,7 @@
     "Stables and horse hire",
     "Market square with player stalls",
     "Boarding house",
-    "Church, with a price list"
+    "Church, with a price list, and Sunday Best if Tomás names a price"
    ],
    "keepers": [
     {
@@ -84,9 +84,9 @@
    ],
    "people": [
     "Galo Ruiz, bounty clerk, who spells every outlaw's name correctly and expects them to be grateful",
-    "Rufina Salcedo, gunsmith, who asks what the gun is for and charges more if you lie",
+    "Rufina Ocampo, gunsmith, who asks what the gun is for and charges more if you lie",
     "Nestor Quade, shutter-maker, the richest man on the street and the only one who sleeps with a window open",
-    "Lucinda Fairweather, who prints treasure maps and has never said that they work",
+    "Lucinda Merrow, who prints treasure maps and has never said that they work",
     "Bao Shuling, who owns the stables and races her own hire horses under other names"
    ],
    "fade": {
@@ -138,10 +138,10 @@
     "Anselm Rook, bailiff, who made the Plaintiff and apologises to it for each trial",
     "Ottoline Beech, court stenographer, who takes down everything, including sneezes",
     "Wen Jiaming, who runs the well and knows the weight of every bucket by the sound of the rope",
-    "Cyrus Abbott, who pleads guilty to small things so that he can eat in the jail"
+    "Lorenz Abbott, who pleads guilty to small things so that he can eat in the jail"
    ],
    "fade": {
-    "quiet": "The judge hears cases for one afternoon and then rules on the hotel's soup. Five of the nine rooms are shut. Cyrus has the jail to himself and has put up a shelf.",
+    "quiet": "The judge hears cases for one afternoon and then rules on the hotel's soup. Five of the nine rooms are shut. Lorenz has the jail to himself and has put up a shelf.",
     "dilapidated": "The porch sags at one end and court is held at the other. Squatters in the evidence store wear the exhibits. The well rope is more knots than rope.",
     "ruin": "The courthouse is four walls and a bench. The hotel has lost its front, so all nine rooms can be seen at once like a doll's house. One still has its bed made. The old case files have come out of the floor.",
     "gone": "The well, a folding chair and a hotel desk with a bell on it. Dell stands behind the desk. Judge Crane sits in the chair. They have been arguing about a bill for soup, and she has reserved judgment."
@@ -187,7 +187,7 @@
     "Kezia Marl, stonecutter, who charges by the letter and gives commas away",
     "Ulla Brandt, who bakes in the mornings and makes coffins after lunch, in the same good pine",
     "Eudora Pratt, storekeeper, who sold the Monks their plots and was only ever paid for one",
-    "Fitch, eleven, who reads graves aloud for a penny a row and does the voices"
+    "Fitch, ten, who reads graves aloud for a penny a row and does the voices"
    ],
    "fade": {
     "quiet": "Uncollected stones stand along the road in their wrapping. Fitch reads the same row twice and charges for both. Ulla bakes one loaf.",
@@ -207,7 +207,7 @@
  "landmarks": [
   {
    "name": "The Round Yard",
-   "see": "A sunken threshing floor, forty paces across, inside a waist-high grain wall with three gaps where the carts came in. Worn wooden threshing posts stand by the gaps. The graves run outward from the wall in straight spokes, like a cartwheel, with a raked path between each. No two stones match, because every town sent its own. A broom leans on the inner wall.",
+   "see": "A sunken threshing floor, forty paces across, inside a waist-high grain wall with three gaps where the carts came in. Worn wooden threshing posts stand by the gaps. A flat stone, knee high, sits in the middle of the floor. The graves run outward from the wall in straight spokes, like a cartwheel, with a raked path between each. No two stones match, because every town sent its own. A broom leans on the inner wall.",
    "question": "Whose names are they?",
    "answer": "People whose own places had nobody left to read them. Faded towns sent their stones here by freight and Vale took them all. The floor was for threshing, when there was a river and wheat. Quarrels were settled on it at harvest, and the habit outlived the harvest. The stones nearest the wall belong to the threshing crews. Forty of the stones stand over empty graves dug by the people of Harrow. The newest stones, at the far ends of the spokes, belong to players. For artists only: never frame it from above as a spiral or a ring of crosses.",
    "connects": [
@@ -221,7 +221,7 @@
    "name": "The Stranded Riverboat",
    "see": "A paddle steamer, the Evening Arrival, sits upright in dry sand with her gangplank down. Her paint is gone on the south side and perfect on the north. There are lamps in the saloon at night. The paddle wheel has a swallow's nest on every blade.",
    "question": "Where did the river go?",
-   "answer": "The river did not dry up and nobody took the water. Its name was kept in the register of a landing upstream, and that register was sold nineteen years ago to a Railway agent clearing a right of way. A river that nobody could call by name lost its way over one spring. In version 1 players learn only that the landing's name is gone from every chart aboard. That the water turned up elsewhere, at Gallows Ferry or under a drowned church, is a rumour told in the saloon. The writers of those regions settle the rest.",
+   "answer": "The river did not dry up and nobody took the water. Its name was kept in the register of a landing upstream, and that register was sold nineteen years ago to a Railway agent clearing a right of way. A river that nobody could call by name lost its way one spring morning. In version 1 players learn only that the landing's name is gone from every chart aboard. That the water turned up elsewhere, at Gallows Ferry or under a drowned church, is a rumour told in the saloon. The writers of those regions settle the rest.",
    "connects": [
     "Two Graves",
     "Gallows Ferry",
@@ -283,7 +283,7 @@
  "stops": [
   {
    "name": "Say-So",
-   "see": "A plank shack at the mouth of the Shortcut with a window and a ledge. Theodora Banks sits inside with two columns of names, Going In and Come Out.",
+   "see": "A plank shack at the mouth of the Shortcut with a window and a ledge. Leonie Banks sits inside with two columns of names, Going In and Come Out.",
    "question": "Why is what people tell her going in never what they tell her coming out?",
    "do": "Say where you are bound and have it written down. Come out later and compare it with what you say then. Raises Telling.",
    "connects": [
@@ -623,8 +623,8 @@
    "v1": true
   },
   {
-   "name": "Caboose Eleven",
-   "see": "A red caboose, alone, twenty miles from any rail. Dr. Phoebe Yates sees patients in it and has hung geraniums from the brake wheel.",
+   "name": "Caboose Seven",
+   "see": "A red caboose, alone, three miles from the nearest rail, which is the last bit left under the Wreck of the Noon Express. Dr. Phoebe Yates sees patients in it and has hung geraniums from the brake wheel.",
    "question": "How did it get here with no track?",
    "do": "Learn to set a bone or draw venom on a patient, player or otherwise. Raises Doctoring. She says it was here when she came.",
    "connects": [
@@ -658,7 +658,7 @@
   },
   {
    "name": "Lindqvist's Ladders",
-   "see": "Thirty ladders lean against thin air, or seem to. Gus Lindqvist sells them to people who want to climb the Hand. All are two rungs too short.",
+   "see": "Thirty ladders lean against thin air, or seem to. Nils Lindqvist sells them to people who want to climb the Hand. All are two rungs too short.",
    "question": "Did he measure it wrong, or did it grow?",
    "do": "Buy a ladder, or join two with rope and see how far you get. Short climbs give a view that marks nearby stops.",
    "connects": [
@@ -697,7 +697,7 @@
    "do": "Catch a sidewinder with a forked stick and draw its venom for medicine. The piano plays if you do it badly.",
    "connects": [
     "The Hand",
-    "Caboose Eleven"
+    "Caboose Seven"
    ],
    "v1": true
   },
@@ -755,7 +755,7 @@
   {
    "name": "Twelve Brooms",
    "where": "A left-luggage shelf in San Perdido station.",
-   "found_by": "The store at Two Graves and the station both sell one broom on the first of every month, always to 'a gentleman, very civil'. His old ones are left on the shelf, each worn down on the same side. The dust in the bristles is not desert dust.",
+   "found_by": "The station sells one broom a month, always to 'a gentleman, very civil'. His old ones are left on the shelf, each worn down on the same side. The dust in the bristles is not desert dust.",
    "truth": "Prosper Keene buys a new broom before each ride into the Shortcut and leaves the old one so that his office will not ask. The left-luggage slips are signed P.K. He has written the reason for deposit as 'none'.",
    "reward": "One of the brooms. It is a poor weapon and a good clue, and Lemuel Dray knows the floor it came from.",
    "connects": [
@@ -768,7 +768,7 @@
    "name": "The Murder Drawer",
    "where": "The bottom drawer of Brother Tomás's desk, behind the confessional.",
    "found_by": "His price list gives a figure for every sin except murder, and he always glances down and to the left when asked. The drawer's lock is unscratched. It is not locked.",
-   "truth": "It holds a hundred folded papers, all blank. He writes nothing down when the matter is grave, but he folds a sheet so that the person sees him keep it. He would rather you told people he was a blackmailer.",
+   "truth": "It holds a hundred folded papers, all blank. He leaves grave matters out of the book on the desk, but he folds a sheet so that the person sees him keep it. He would rather you told people he was a blackmailer.",
    "reward": "A Safecracking lesson about checking first, and his silence. He will not sell rumours of you again.",
    "connects": [
     "San Perdido",
@@ -1014,7 +1014,7 @@
   },
   {
    "name": "Decorative Purposes Only",
-   "giver": "Lucinda Fairweather, map printer, San Perdido",
+   "giver": "Lucinda Merrow, map printer, San Perdido",
    "hook": "Somebody has found treasure at X Marks. This has never happened, and Lucinda is appalled. Her maps say in small print that they are for decorative purposes only. Now there is a queue, and people are being hit with shovels.",
    "turn": "Lucinda buried it herself. Years ago a child wrote to thank her for the map and said that they had not found it yet but were having a lovely time. Since then she has put a small box in the field every spring, out of the profits. The boxes get smaller each year, because business is bad.",
    "choice": "Print the truth in The Long Memory, which ends the maps and earns her some respect. Keep the secret and help to bury the next box, choosing what goes in it. Or sell the real location to the people with shovels. If you bury a box, another player will find it, and you get a note saying who.",
@@ -1084,7 +1084,7 @@
    ],
    "places": [
     "Rake Camp",
-    "Caboose Eleven",
+    "Caboose Seven",
     "The Exhibits",
     "Mercy",
     "Assay"
@@ -1096,7 +1096,7 @@
    "name": "A New Face in Room Four",
    "giver": "Dell, clerk of the hotel, Mercy",
    "hook": "Dell has never forgotten a guest. This morning Ottoline mentioned that the lady in room four has been here a month. Dell has greeted her as a new arrival every day. He is pale, and asks you to look at the register for him.",
-   "turn": "Her name is Constance Ide. She paid a man at the Token Heap to strike her out of every book there was, because her husband's creditors were following her. It worked. They walked past her in the street. Then so did her friends. She has started to pause before she says who she is, and has begun to fold the same napkin over and over.",
+   "turn": "Her name is Marian Ide. She paid a man at the Token Heap to strike her out of every book there was, because her husband's creditors were following her. It worked. They walked past her in the street. Then so did her friends. She has started to pause before she says who she is, and has begun to fold the same napkin over and over.",
    "choice": "Write her back into the register in ink, creditors and all. Find her a new name and help it to stick by telling three people a story about her. Or take her to the Unlisted at Truce, who know how to live like this, more or less. In ink, Dell knows her every morning and the creditors arrive, and you deal with them. With a new name, she is whoever you said she was, and is grateful, and corrects one detail. At Truce, you alone remember her, and she asks you to visit.",
    "lives": [
     "storyteller",
@@ -1109,7 +1109,7 @@
     "The Token Heap",
     "Truce"
    ],
-   "solo": "Every step can be done alone. Halloran gives a white token to anyone walking her to Truce, so the crossing is safe if slow.",
+   "solo": "Every step can be done alone. The Token Heap is on the way, and a white token picked up there covers the walk to Truce, so the crossing is safe if slow.",
    "v1": true
   }
  ]

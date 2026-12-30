@@ -86,8 +86,8 @@
    "people": [
     "Cuthbert Nye, a crow and theatre critic who files his review before the show to avoid the rush",
     "Winslow, a crow and prompter who cannot stop, and will finish your sentence at the pie counter",
-    "Nell Rudge, a badger carpenter who builds every door to open the wrong way, for exits",
-    "Ida Kwan, who leads the jug band and can hear a cracked jug from across the street",
+    "Meg Rudge, a badger carpenter who builds every door to open the wrong way, for exits",
+    "Ida Chung, who leads the jug band and can hear a cracked jug from across the street",
     "Mr. Ledyard, a visitor in the third row who laughs half a beat late and writes down why"
    ],
    "fade": {
@@ -96,7 +96,7 @@
     "ruin": "The Playhouse has lost its roof and three walls. The stage stands in the open with two chairs on it. The Deputy still patrols, and salutes the gaps where doors were.",
     "gone": "The ticket window stands alone in its frame with Clementine behind it. Biscuit's office is there on its four blocks. She will sell you a seat, and there is one."
    },
-   "revive": "Players put on shows. Any act counts, and an audience of three is a house. Tickets buy timber, and Nell Rudge puts players to work on the walls. The company's repertoire is made from what was performed while the town was down, so a town saved by ballads comes back as an opera town and one saved by brawlers comes back with a ring in the pit. Whoever played most often has a painted flat of themselves in the street.",
+   "revive": "Players put on shows. Any act counts, and an audience of three is a house. Tickets buy timber, and Meg Rudge puts players to work on the walls. The company's repertoire is made from what was performed while the town was down, so a town saved by ballads comes back as an opera town and one saved by brawlers comes back with a ring in the pit. Whoever played most often has a painted flat of themselves in the street.",
    "connects": [
     "Slowly",
     "Plumb Broke",
@@ -130,7 +130,7 @@
      "name": "Gramma Oakum",
      "role": "a badger who steers",
      "wants": "She wants to see the other side of the ridge once before she is done, and Underneath always turns round.",
-     "secret": "She has not steered in eleven years. She slackened the reins one night to scratch, the town kept a perfect line, and she has held them for show ever since.",
+     "secret": "She has not steered in twelve years. She slackened the reins one night to scratch, the town kept a perfect line, and she has held them for show ever since.",
      "says": "Hold on. We're turning. You'll feel it by August."
     },
     {
@@ -145,7 +145,7 @@
     "Leong Wai, a dentist who books by landmark and will see you at the second pink rock",
     "Percy Quarrie, a roofer who ties his ladder to himself and himself to the house",
     "Sister Alder, who holds services facing whichever way is forward",
-    "Gus, a frog who rings the footfall bell and has only been late once, when everybody fell over"
+    "Pud, a frog who rings the footfall bell and has only been late once, when everybody fell over"
    ],
    "fade": {
     "quiet": "Fewer lamps on the hill. The goods basket goes down full and comes up full. Posy sells yesterday's map at today's price.",
@@ -197,7 +197,7 @@
     }
    ],
    "people": [
-    "Harriet Corliss, a grocer who takes buttons by diameter",
+    "Rowena Corliss, a grocer who takes buttons by diameter",
     "Gil Ortega, who grades promises and has rated his brother's as gravel",
     "Mrs. Threlkeld, a goose and auditor, eight months into a two-day visit",
     "Ezekiel Tillman, a guard who winds the clock every night and stops it again at three"
@@ -339,7 +339,7 @@
   },
   {
    "name": "Pie Sill",
-   "see": "A cottage with eleven windows and a pie cooling in each. Farmers stop to study the crusts and go home to bring in the hay.",
+   "see": "A cottage with nine windows and a pie cooling in each. Farmers stop to study the crusts and go home to bring in the hay.",
    "question": "How does a pie know about rain?",
    "do": "Bake one with Cooking and read it. A sunk middle warns you of the next squall on this trail.",
    "connects": [
@@ -392,7 +392,7 @@
   },
   {
    "name": "The Audition Line",
-   "see": "Eleven animals queuing in open desert outside a small tent. The front of the queue has been here since spring. No one is sure what the part is.",
+   "see": "Thirteen animals queuing in open desert outside a small tent. The front of the queue has been here since spring. No one is sure what the part is.",
    "question": "Who is judging?",
    "do": "Queue. When you get in, the tent is empty except for a chair and a bell. Sit down, call the next one, and cast them.",
    "connects": [
@@ -423,9 +423,9 @@
    "v1": false
   },
   {
-   "name": "Eleven Cents Bridge",
-   "see": "A plank over a dry creek. The keeper wants exactly eleven cents and gives no change. Travellers are camped on both sides, and one couple has married.",
-   "question": "Why eleven?",
+   "name": "Seven Cents Bridge",
+   "see": "A plank over a dry creek. The keeper wants exactly seven cents and gives no change. Travellers are camped on both sides, and one couple has married.",
+   "question": "Why seven?",
    "do": "Pool coins with strangers, or play the keeper at cards for the odd cent. Or marry into one of the camps, which gets you the family rate.",
    "connects": [
     "Plumb Broke"
@@ -466,7 +466,7 @@
   },
   {
    "name": "Boarding Stair",
-   "see": "A staircase standing by itself in the grass, eleven steps up to nothing. A packed suitcase sits on the top one.",
+   "see": "A staircase standing by itself in the grass, ten steps up to nothing. A packed suitcase sits on the top one.",
    "question": "Did its owner miss the town, or change their mind?",
    "do": "Mend the treads with Building so the stair is sound when Slowly comes past. Do not open the suitcase. It is locked and it is not yours.",
    "connects": [
@@ -617,7 +617,7 @@
   },
   {
    "name": "Getaway Hire",
-   "see": "A stable with a chalkboard: GOAT, STUBBORN GOAT, SHED ON WHEELS. Virgil Soames takes a deposit and asks which way you will be running.",
+   "see": "A stable with a chalkboard: GOAT, STUBBORN GOAT, SHED ON WHEELS. Virgil Crake takes a deposit and asks which way you will be running.",
    "question": "Who hired the hearse and brought it back with grass in the wheels?",
    "do": "Rent a getaway. Each one is slow in its own way, and Riding decides how much slower.",
    "connects": [
@@ -679,7 +679,7 @@
   },
   {
    "name": "Costume Creek",
-   "see": "A stream strung with drying costumes: a king, a bear, eleven villagers. The black gown at the end is always wet.",
+   "see": "A stream strung with drying costumes: a king, a bear, nine villagers. The black gown at the end is always wet.",
    "question": "Who wears it, and where?",
    "do": "Borrow a costume and be taken for that part in the nearest town until someone looks at your boots.",
    "connects": [
@@ -931,7 +931,7 @@
    "name": "Robbery by Appointment",
    "giver": "Dot Harkin",
    "hook": "Dot has a cold, and a possum who sneezes cannot play dead. The Thursday robbery has never been missed. She needs somebody to hold up the First and Only Bank at three, and gives you a script, a kerchief and her good sack.",
-   "turn": "At five to three, two strangers come in who are really robbing it. They have not been told that there is no money. They are angry about that, and now there are eleven customers with their hands up who think it is all part of the show.",
+   "turn": "At five to three, two strangers come in who are really robbing it. They have not been told that there is no money. They are angry about that, and now there are nine customers with their hands up who think it is all part of the show.",
    "choice": "Stay in character and run both robberies as one, so that nobody ever learns they were in danger. Drop the act and fight, and the town gets a real story and loses its nerve, with a proper guard on the door from then on. Or offer the strangers jobs: the bank then has three robbers and a rota.",
    "lives": [
     "outlaw",
@@ -986,7 +986,7 @@
    "name": "Where the Foot Falls",
    "giver": "Morton Dill",
    "hook": "Morton has worked out Slowly's stride with string and a lot of care. Its next step but two comes down on his partner's grave, the Back Half. He is not one to make a fuss. He wonders whether somebody might have a word with the driver.",
-   "turn": "Gramma Oakum pulls the reins as hard as she can, and nothing happens. She sits down and tells you that she has not steered for eleven years. Underneath only follows a voice.",
+   "turn": "Gramma Oakum pulls the reins as hard as she can, and nothing happens. She sits down and tells you that she has not steered for twelve years. Underneath only follows a voice.",
    "choice": "Move the grave, which Morton will allow, and he walks in front of the cart all the way. Or sit in the steering house and tell stories till the foot swings wide, which takes Slowly on a new line that everybody has to live with this year. Or let the step fall beside it, close, after telling Underneath whose grave it is. There is then a pond next to the stone, and frogs.",
    "lives": [
     "builder",
@@ -1005,7 +1005,7 @@
    "name": "Yes, Bring the Ladder",
    "giver": "Fern Abernathy",
    "hook": "A reply has come up the canyon with no letter to match it. It says, \"Yes. Come at once. Bring the ladder.\" Fern has kept it on the counter for a week. She hates an answer with nothing to do, and asks you to find the question.",
-   "turn": "You try the valley for anyone who needs a ladder and find eleven, none of them right. Then a boy at Shout School is stuck on the roof, and the thing he is about to shout is the question. The answer was on time. Only the post was early.",
+   "turn": "You try the valley for anyone who needs a ladder and find eight, none of them right. Then a boy at Shout School is stuck on the roof, and the thing he is about to shout is the question. The answer was on time. Only the post was early.",
    "choice": "Give him the reply before he asks, and he never shouts, and Fern has to record an answer to nothing. Wait for him to ask, and the books balance, though he is up there another ten minutes and remembers it. Or bring the ladder and tell nobody, which is what the letter said.",
    "lives": [
     "drifter",
@@ -1021,8 +1021,8 @@
   },
   {
    "name": "A Day at the Races",
-   "giver": "Harriet Corliss",
-   "hook": "The whole of Plumb Broke has bet its winter flour on tomorrow's snail race. Harriet has bet against, because somebody must. She wants you to see that the race is fair, by which she means that she wins.",
+   "giver": "Rowena Corliss",
+   "hook": "The whole of Plumb Broke has bet its winter flour on tomorrow's snail race. Rowena has bet against, because somebody must. She wants you to see that the race is fair, by which she means that she wins.",
    "turn": "You stay up all night by the track and see nothing you could swear to. One snail has simply stopped, an inch from the line and ahead of the champion, to look at the moon. It is the first time any snail has been ahead of the champion. By dawn the grandstand is full and nobody dares breathe on it.",
    "choice": "Lower the painted moon so that it moves on, and the town loses its flour and gains a new hero. Leave it be, and the champion wins as always and the flour is safe. Or stand up and call the race a draw, and pay out from your own pocket, for which Plumb Broke will print your face on a very small note.",
    "lives": [
@@ -1053,13 +1053,13 @@
     "Pie Sill",
     "The Long Memory"
    ],
-   "solo": "The shot is slowed and shown as a mark that closes on the rope. You can miss once. Nell Rudge has put down a mattress.",
+   "solo": "The shot is slowed and shown as a mark that closes on the rope. You can miss once. Meg Rudge has put down a mattress.",
    "v1": false
   },
   {
    "name": "Hole Number One",
-   "giver": "Nell Rudge",
-   "hook": "The Deputy has not come to work. His office is locked from outside, his badge is on the step, and his long-handled broom is lying in the meadow beside the one hole that has no lid. Nell would go herself, but badgers in burrows make him nervous. You are to bring a lamp and be tactful.",
+   "giver": "Meg Rudge",
+   "hook": "The Deputy has not come to work. His office is locked from outside, his badge is on the step, and his long-handled broom is lying in the meadow beside the one hole that has no lid. Meg would go herself, but badgers in burrows make him nervous. You are to bring a lamp and be tactful.",
    "turn": "He is ten feet down the hole he was born in, holding on to a root with his eyes shut. A squall blew a pup of five in there, chasing a hat. She is fine. She has been exploring. She keeps coming back to report another room, and asking him who lived in it.",
    "choice": "Guide them out quickly, then help him put the lid on and paint a number 1. Or stay while he goes from room to room and says what he can remember, which is mostly smells, and carve it at the entrance; players can read it after that and he adds to it on Sundays. Or let the pup's family ask to move in. He says he will need to see permits. He has them drawn up already.",
    "lives": [
@@ -1077,7 +1077,7 @@
   },
   {
    "name": "Third Mark",
-   "giver": "Rufus Bell and Enoch Marr",
+   "giver": "Rufus Tate and Amias Marr",
    "hook": "Two badgers have been facing each other on the Slow Road since spring. A standoff needs three, and nobody has come. They ask you to be the third. They will not discuss the quarrel. They ask if you have eaten.",
    "turn": "The tune plays, the draw comes, and neither of them has aimed at anyone. Each explains to you in private that the quarrel was settled in June. He has stayed because he believes that the other one has nowhere else to be.",
    "choice": "Tell them, and they walk home together arguing about whose turn it is to cook, and the marks are left for players to use. Keep both secrets, and visit; they get a table, then an awning. Or shoot the hats off both of them, which gives them a new quarrel and makes them very happy.",

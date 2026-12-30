@@ -29,7 +29,7 @@ def drafted():
 def spine():
     return {'Harrow', 'The Quiet Engine', 'Cornelius Thrale', 'Adeline', 'The Hush', 'The Meridian & Far Railway', 'The Tellers', 'The Long Memory',
             'The Unlisted', 'The Assay Company', "The Drovers' Table", 'The Devil', 'The Photographer', 'The Salesman', 'The Horse With No Rider',
-            "The Boy With Tomorrow's Paper", 'Main story', *[json.loads((DATA / f'{s}.json').read_text())['name'] for s in SLUGS if (DATA / f'{s}.json').exists()],
+            "The Boy With the Wet Posters", 'Main story', *[json.loads((DATA / f'{s}.json').read_text())['name'] for s in SLUGS if (DATA / f'{s}.json').exists()],
             'Mudwater Hills', 'Big Grass', 'The Bonelight', 'La Frontera', 'White Pass', 'Dry Gulch', 'The Hollow', 'The Far Line', 'The Territory'}
 
 def check(only=None):

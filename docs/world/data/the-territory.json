@@ -104,7 +104,7 @@
   {
    "name": "Truce",
    "pitch": "A single street where guns are checked at the gate. Two gangs once fought here until both ran out of bullets at the same moment, and in the quiet somebody asked if anyone else was hungry. The town has been polite ever since, out of nerves.",
-   "layout": "One straight street with a gate at each end and no alleys, so that nobody can wait in one. Halloran's gatehouse is at the Mudwater end, with four hundred numbered pegs. The barber's is halfway along, facing a mirror hung outside, so customers can see both gates. Suyin Cho's bar is opposite. The livery has two doors a long way apart. The far gate opens towards the Wanted Wall. All the hitching rails are on one side, because the other side was shot off and nobody could agree to replace it.",
+   "layout": "One straight street with a gate at each end and no alleys, so that nobody can wait in one. Halloran's gatehouse is at the Mudwater end, with four hundred numbered pegs. The barber's is halfway along, facing a mirror hung outside, so customers can see both gates. Suyin Cho's bar is opposite. The livery has two doors a long way apart. The far gate opens towards the Wanted Wall. Checked guns travel along the street on an overhead line and are handed back, against the receipt, at whichever gate you leave by. All the hitching rails are on one side, because the other side was shot off and nobody could agree to replace it.",
    "services": [
     "Gun check and white tokens at the gatehouse",
     "Barber: change your looks, hear who is wanted",
@@ -131,10 +131,10 @@
     }
    ],
    "people": [
-    "Suyin Cho, who serves the last drink before the open road and agrees with Dot Merriman that it is worse",
+    "Suyin Cho, who serves the last drink before the open road and agrees with Sal Merriman that it is worse",
     "Davy Doyle, dishwasher, who meant to write to his sister in Mudwater and has now left it so long that he needs a better excuse",
-    "Evander Pruett, liveryman, who stables enemies at opposite ends and has run out of ends",
-    "Nan Coker, who sells bullets one at a time, for after",
+    "Evander Loame, liveryman, who stables enemies at opposite ends and has run out of ends",
+    "Tess Coker, who sells bullets one at a time, for after",
     "The hen, receipt number 212"
    ],
    "fade": {
@@ -184,7 +184,7 @@
    "people": [
     "Marguerite Sands, schoolteacher, who has one pupil and grades him on a curve",
     "Toby Sands, the pupil, who came second last term",
-    "Ignacio Leal, smith, who works at a forge with a window frame and no window, and cleans it",
+    "Benicio Leal, smith, who works at a forge with a window frame and no window, and cleans it",
     "Una Fell, who lays the table for two and isn't sure why",
     "Clem Arkwright, who played trumpet at every wedding the town has had, both of them"
    ],
@@ -223,7 +223,7 @@
    "name": "Wreck of the Noon Express",
    "see": "A long train on its side in white sand, nine cars folded like a carpenter's rule. It is still being looted, by appointment. People have taken the seats, the lamps, the brass and half the floor. The last car is upright and shut, with a railway seal on the door and scratches all round the lock. In the driver's cab the brake is hard on.",
    "question": "What was in the sealed car?",
-   "answer": "A sign shop: a press, racks of blank plates, paint and a list. It cut new nameplates for places the Railway had bought and was about to rename. The last one cut says LASTLY. Quiet Nate Loomis guards the car because he hopes his own name is in it. The label on the door gives its destination as Terminus, a station nobody at the wreck has heard of, and people there take it for a joke.",
+   "answer": "A sign shop: a press, racks of blank plates, paint and a list. It cut new nameplates for places the Railway had bought and was about to rename. The last one cut says LASTLY. Quiet Nate Loomis guards the car because he hopes his own name is in it. He carries Late Reply, a revolver built from telegraph parts. The label on the door gives its destination as Terminus, a station nobody at the wreck has heard of, and people there take it for a joke.",
    "connects": [
     "Lastly",
     "The Meridian & Far Railway",
@@ -453,7 +453,7 @@
   },
   {
    "name": "The Watched Tree",
-   "see": "A thorn tree with purses, watches and a silver teapot hanging on it. Any thief could reach them. Eleven thieves are sitting round it at a distance, making sure that nobody does.",
+   "see": "A thorn tree with purses, watches and a silver teapot hanging on it. Any thief could reach them. Nine thieves are sitting round it at a distance, making sure that nobody does.",
    "question": "Who will look away first?",
    "do": "Hang something of value here and it is safe for as long as at least two people are watching. If the ground empties, it is anybody's. You are paid a little for sitting (a job any player can do).",
    "connects": [
@@ -497,7 +497,7 @@
   },
   {
    "name": "Since Tuesday",
-   "see": "Two drovers, Gil Ames and Hosanna Teal, shaking hands on a water deal. Neither will let go first, because that is the one who gets remembered as eager. It has been six days. Their cattle have wandered off together.",
+   "see": "Two drovers, Luke Ames and Hosanna Wynn, shaking hands on a water deal. Neither will let go first, because that is the one who gets remembered as eager. It has been six days. Their cattle have wandered off together.",
    "question": "What were the terms? Neither is sure now.",
    "do": "Feed them, scratch a nose, and carry terms back and forth, though they are eighteen inches apart (Telling). Find wording that lets both let go, and take a drover's tip.",
    "connects": [
@@ -564,7 +564,7 @@
   },
   {
    "name": "Verdict Soup",
-   "see": "A stall outside the pit at Buzzard Court. The soup is a nickel if they get off and a dime if they don't. Lottie Vance, who runs it, has the best record in the Territory for predicting which.",
+   "see": "A stall outside the pit at Buzzard Court. The soup is a nickel if they get off and a dime if they don't. Peg Tolland, who runs it, has the best record in the Territory for predicting which.",
    "question": "How does she know before the jury does?",
    "do": "Bet on a verdict (Gambling) or chop for her (Cooking). Do both on one day and she tells you what a guilty man does with his spoon.",
    "connects": [
@@ -601,7 +601,7 @@
    "question": "What does she do when the same man comes in by both doors?",
    "do": "Dig out a bullet or set a wrist (Doctoring). Patients in the left bed gossip about the right. You may carry nothing through the flap, and she looks.",
    "connects": [
-    "Caboose Eleven",
+    "Caboose Seven",
     "No Name"
    ],
    "v1": false
@@ -929,7 +929,7 @@
    "name": "Receipt Twenty-Nine",
    "giver": "Halloran, in the gatehouse at Truce",
    "hook": "Halloran has three guns that nobody has collected and an idea of where the owners went. He would like them returned. He gives you the receipts and asks you to get a signature for each.",
-   "turn": "The first owner, at the Pick of the Noon, wants hers back to sell. The second is Ignacio Leal at Lastly, who left it on purpose and has made ploughs and horseshoes ever since. The third receipt, twenty-nine, is for a man called Dace, on whose poster at the Wanted Wall the reward is offered by a T. Halloran. The gun is not lost property. It killed Halloran's brother, and Dace checked it in, was handed his receipt by the man he had robbed of a brother, and could not come back to face him.",
+   "turn": "The first owner, at the Pick of the Noon, wants hers back to sell. The second is Benicio Leal at Lastly, who left it on purpose and has made ploughs and horseshoes ever since. The third receipt, twenty-nine, is for a man called Dace, on whose poster at the Wanted Wall the reward is offered by a T. Halloran. The gun is not lost property. It killed Halloran's brother, and Dace checked it in, was handed his receipt by the man he had robbed of a brother, and could not come back to face him.",
    "choice": "Find Dace, who carries the roof, and give him the gun. Bring him to the gate so that the two can speak. Or tell Halloran that the owner is dead. If they speak, Dace works the far gate from then on. If you lie, Halloran thanks you and moves the gun to the shelf, and he knows.",
    "lives": [
     "gunslinger",
@@ -947,9 +947,9 @@
    "v1": true
   },
   {
-   "name": "The Crimes of Barnaby Flint",
+   "name": "The Crimes of Rollo Flint",
    "giver": "Gus Okoro, at the Paste Kettle",
-   "hook": "Gus once had a blank corner on the Wanted Wall and filled it with a bandit he had made up. He gave him a scar and forty dollars. Now Barnaby Flint has held up two coaches and Gus feels responsible. He wants him caught, quietly.",
+   "hook": "Gus once had a blank corner on the Wanted Wall and filled it with a bandit he had made up. He gave him a scar and forty dollars. Now Rollo Flint has held up two coaches and Gus feels responsible. He wants him caught, quietly.",
    "turn": "There is no Flint. There are at least nine of him. People with one bad deed to do have been using the name, because it is wanted already. But someone has also been leaving flour and shoes on doorsteps in Lastly, and signing for them the same way. That is Idris Quarles, spending what he is paid to lose.",
    "choice": "Take the poster down, and nine people have to be themselves again, Quarles included, who stops out of shyness. Leave it, and Flint goes on doing both kinds of thing. Or repaint it to say WANTED FOR SHOES. Then the robbers drop the name as embarrassing, and gifts turn up signed Flint in Lastly for good, some of them left by players.",
    "lives": [
@@ -990,7 +990,7 @@
    "name": "Two Cups",
    "giver": "Wendell Kwan, in the graveyard at Lastly",
    "hook": "Wendell has asked everyone in town what they would like said. Una Fell gave him hers in a minute. Then she asked if he would do one for whoever the other cup is for. She sets two every morning. She has always taken it for a habit.",
-   "turn": "You ask around for what is left. There is a peg too high for Una to reach. A chair at the forge is worn on the wrong side. Clem Arkwright knows a tune he played at a wedding, and has always said the town has had two weddings, though he can only describe one. The register is missing a line, neatly. She was married for eleven years. No name survives anywhere, and you will not find one.",
+   "turn": "You ask around for what is left. There is a peg too high for Una to reach. A chair at the forge is worn on the wrong side. Clem Arkwright knows a tune he played at a wedding, and has always said the town has had two weddings, though he can only describe one. The register is missing a line, neatly. She was married for twelve years. No name survives anywhere, and you will not find one.",
    "choice": "Give him a name, chosen by Una from three you suggest, and cut it. Cut the stone with no name and only what is known: he was tall, and somebody poured his coffee. Or cut nothing, and tell it at the hotel so that the town tells it. The stone, or the story, is kept in Lastly, and Una sets two cups on purpose now.",
    "lives": [
     "storyteller",

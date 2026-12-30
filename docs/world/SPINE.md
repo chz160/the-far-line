@@ -11,12 +11,14 @@ Things last only as long as people tell stories about them.
 - **The Hush** is what comes when nothing is told. It is not a creature or a person. It has no voice and no lines. It shows as missing sound, blank signs, worn faces on photographs, and people who pause before their own name.
 - **The Hushed** are people the Hush has mostly emptied. They are not monsters or zombies. They repeat one leftover habit. They can be brought back by someone who remembers them.
 - **The Quiet Engine** is a locomotive that makes no sound and leaves none behind it.
-- **Eleven minutes** is how long the Quiet Engine takes. Do not use eleven for anything else unless it is meant as that clue.
+- **Eleven minutes** is how long the Quiet Engine takes. Do not use eleven for anything else unless it is meant as that clue. Signal Eleven, the two noons at Dos Campanas, the marks on Nine-Fourteen Tank and the blanks in the High Lantern log are all that clue.
 
 ## The Meridian & Far Railway
 The company that built the loop. Its president, **Cornelius Thrale**, is the human antagonist. Track past the edge of the map cannot be laid with iron alone: each mile costs a name. The Quiet Engine collects them from places nobody will miss. Thrale began because his daughter was forgotten by everyone but him, and he believes she is at the end of the line. He is wrong about how to reach her, not about missing her. Her name, **Adeline**, is not learned until Act 3.
 
 The Railway is also useful, well run and widely liked. Most who work for it know nothing.
+
+**Railway trains run on time.** Where one is late, somebody stopped it. In La Frontera that is both armies, counting it.
 
 ## Factions
 | Faction | Wants | Methods |
@@ -40,6 +42,16 @@ The Railway is also useful, well run and widely liked. Most who work for it know
 **Harrow** was a town between Mudwater and San Perdido. The player arrives carrying a rail ticket stamped HARROW, which every new character has and nobody can explain.
 
 The story is always replayable by late arrivals. Only side events pass.
+
+## Facts more than one region uses
+| Fact | Settled |
+|---|---|
+| The tunnel crew | Forty-two. Forty were hired in Big Grass, thirty-nine hands and a paymaster. Two joined at the pass: the foreman, Ambrose Keel, and a cook, Harriet Lowe |
+| What became of them | All were struck from the payroll nine winters ago. Nineteen were at the far face and came out at Terminus. Twenty-three walked to Coldwater and were refused passage. Twenty-two of those were found dead on the road. Keel lived, and feeds the station stove as Eben |
+| The forty cards at the Long Table | Twenty-two match graves at Coldwater. Eighteen match people at Terminus. Keel and Harriet have no card |
+| The river | It left the desert nineteen years ago, all at once, one spring morning, because its name was sold. It is at Gallows Ferry now. In version 1 that is only a rumour |
+| The Mudwater scaffold | Twelve people died on it. It is now Gallows Bridge, and its crossbeam is a bench at Gallows Ferry |
+| The last rail inside the loop | The Harrow branch was lifted, all but the last mile, under the Wreck of the Noon Express. Caboose Seven stands three miles from it |
 
 ## Player characters
 You arrive with a ticket and a gap where your past should be. Never explain the player's past for them. Never call the player the chosen one: everyone on the train has the same ticket.
@@ -66,5 +78,5 @@ Inspiration is mood, not material. No names, characters, plots, lines, melodies 
 
 ## Names
 - Towns: one or two plain words with a second meaning.
-- People: short, sayable, period-plausible, no jokes on ethnicity. No two important people share a first name or a first syllable in the same region.
+- People: short, sayable, period-plausible, no jokes on ethnicity. No two important people share a first name or a first syllable in the same region. Unrelated people in different regions do not share a surname.
 - No real towns if avoidable.

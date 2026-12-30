@@ -45,7 +45,7 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 - **Alone.** Where a fight needs a second pair of hands, a townsperson comes along. They hold attention and never land the last shot.
 - **Late.** Every giver is a Keeper or stands in a Keeper's building, so chapters work whether a town is Thriving or Gone. Back issues of *The Long Memory* never go out of print.
 - **Together.** A posse can be on different chapters. Each player makes their own choice, and the game never averages them.
-- **In the Territory.** From chapter 6, Halloran issues a white token. While you carry it you cannot rob, shoot or be shot by players. You also cannot pick up anything except story items. Drop it whenever you like. *Proposal: needs the owner's yes.*
+- **In the Territory.** From your first visit to Truce, Halloran issues a white token. While you carry it you cannot rob, shoot or be shot by players. You also cannot pick up anything except story items. Drop it whenever you like. *Proposal: needs the owner's yes.*
 - **Guests.** A story character who has moved because of your choice may be drawn for you alone. They never block a path or run a shop. Players are never hidden from each other.
 - **Time.** A game day lasts two real hours, about 80 minutes light and 40 dark. *Proposal: needs the owner's yes.* No story step waits for the clock. Where a chapter needs night, dusk or morning, the player sits on a bench or takes a bed there, and the light changes for that player until the step ends. Keene's first of the month is whichever day you reach him. No clue in version 1 depends on a named weekday or date. It uses dawn, noon, dusk or night.
 - **Harrow's tune.** Five notes with the fourth missing. The gap is also shown, as a blank in the ribbon that draws the music on screen. It fills in chapter 8.
@@ -55,9 +55,9 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 
 **What happens.** You step off the train and into Odessa Pike's saloon, because it is the only door open. Breakfast goes in her debt book, which needs a name, and that is where you make your character. To clear the debt you run an errand to Mr. Lull across Gallows Bridge. The town built it from its scaffold the day it gave up hanging. The names in the planks belong to the people who died there. Lull says good morning to each.
 
-**What you do.** Walk, talk, trade and take a first job. Run two claim jumpers off a woodpile and learn grit. Then play a **standoff** with empty guns behind the saloon: three people, one breakfast bill, and the tune as the clock. Losing costs you the washing up.
+**What you do.** Walk, talk, trade and take a first job. Run three claim jumpers off a woodpile and learn grit. Then play a **standoff** with empty guns behind the saloon: three people, one breakfast bill, and the tune as the clock. Losing costs you the washing up.
 
-**Who you meet.** Odessa, Lull, Marshal Norbert Fry, and Zenobia Crisp, who edits *The Long Memory* above the feed store.
+**Who you meet.** Odessa, Lull, Marshal Gideon Fry, and Zenobia Tull, who edits *The Long Memory* above the feed store.
 
 **The turn.** The station map has a square of newer paper pasted between Mudwater and San Perdido. Underneath is a branch line with one stop, which has no name, and past it a tail of track marked GRAVEL. Zenobia finds the notice of closure in her own back files. It carries her byline. She does not remember writing it.
 
@@ -71,7 +71,7 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 ## Chapter 2. The Vein Is Close
 **Places:** Last Pan, the Leaning Headframe, the Bottomless Claim, the Key Oak. **Time:** 40 to 50 minutes.
 
-**What happens.** Zenobia has one lead: a paid advertisement from June Tansy's shovel shop. June's order book has an entry for forty shovels, collected and paid for, delivered to Harrow. She remembers the money. She does not remember the customer. Hob Tansy says somebody has been stealing his lamps, and he needs lamps, because the vein is close.
+**What happens.** Zenobia has one lead: a paid advertisement from June Tansy's shovel shop. June's order book has an entry for forty shovels, paid for and delivered to Harrow. She remembers the money. She does not remember the customer. Hob Tansy says somebody has been stealing his lamps, and he needs lamps, because the vein is close.
 
 **What you do.** Pan and dig enough to pay June for a look at her book. Then **track** the thief by lamp oil on grass and one boot heel worn flat. The trail climbs past the Leaning Headframe and ends at the Bottomless Claim.
 
@@ -91,9 +91,9 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 
 **What happens.** The key's brass matches the weights at Assay. Clerk Whitlow will only discuss it behind the privy. The company's master weights were cast from a bell bought cheaply, and since that day they have been getting lighter. Every scale in town is wrong because the thing they are checked against is being forgotten. His second ledger records the loss. It is down seven ounces.
 
-**What you do.** Take the **bounty** on Cora Haskett, who robbed the last man to carry that ledger out of town. **Track** her to Paymaster's Rock and bring her in alive. She goes to Fry's jail. The reward is a fixed sum, paid once per character, so nobody can farm her. Then go to the Stuck Dredge at night. The watchman nobody has seen by day runs it to dig up what the company tips in the river: iron nameplates, all blank.
+**What you do.** Take the **bounty** on Minnie Haskett, who robbed the last man to carry a copy of that ledger out of town. **Track** her to Paymaster's Rock and bring her in alive. She goes to Fry's jail. The reward is a fixed sum, paid once per character, so nobody can farm her. Then go to the Stuck Dredge at night. The watchman nobody has seen by day runs it to dig up what the company tips in the river: iron nameplates, all blank.
 
-**Who you meet.** Whitlow, the watchman and Cora, who counts out loud and is proud of getting to five.
+**Who you meet.** Whitlow, the watchman and Minnie, who counts out loud and is proud of getting to five.
 
 **The turn.** Whitlow puts a blank plate on the scale. Then he puts on an identical one from a crate the Railway sent to be weighed. That one is stamped with a town's name. It is heavier by nine pounds. "I am paid not to find that interesting," he says.
 
@@ -101,7 +101,7 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 **Its lasting effect.** Printed, you get honest weight at the public scales, and company men stop talking when you walk in. Left, Whitlow owes you, and sends word before trouble. Sold, you hold company credit and Whitlow calls you "sir".
 
 **Learned.** A name has weight. Somebody is weighing them.
-**Late.** If Cora was caught an hour ago by someone else, she has escaped. She always has. **Group.** One player calls her count while others throw the charges back.
+**Late.** If Minnie was caught an hour ago by someone else, she has escaped. She always has. **Group.** One player calls her count while others throw the charges back.
 **Music: "Seven Ounces."** A hammer and polite strings, tuned very slightly flat. The ribbon sags to match.
 
 ## Chapter 4. The Records Car
@@ -125,7 +125,7 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 ## Chapter 5. One Toll Over
 **Places:** San Perdido, the Unfinished Mission, the Witness Tree, Mercy. **Time:** 45 to 55 minutes.
 
-**What happens.** Inés Carrizo rings the San Perdido bell each evening, once for each of the day's dead. She always rings one more, and has stopped apologising for it. Someone told Brother Tomás in confession that they had sold a town. Tomás will sell you that. He has a price list.
+**What happens.** Inés Carrizo rings the San Perdido bell each evening, once for each of the day's dead. She always rings one more, and has stopped apologising for it. Years ago, while they still knew it, someone told Brother Tomás in confession that they had sold a town. Tomás will sell you that. He has a price list.
 
 **What you do.** Take the **bounty** on Roscoe Finlay, who is paid by the letter to shoot out signs. Find a rubbed-out **grave** by the road, ask three people about the man in it, and write his epitaph from what they say. The stone still reads clearly in the morning, which is the first proof that telling works. Then ride to Mercy and file an appeal against the sale of Harrow. Judge Amity Crane has never been appealed. No one had asked for the form.
 
@@ -133,7 +133,7 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 
 **The turn.** Dell remembers a porter from Harrow who tipped in lamp oil. "Lemuel Dray. Room six. He folded his own towels." Say the name to the Hushed man, wherever he is staying. He puts down his lamp. He asks what day it is, and then whether everyone got off safely.
 
-**The choice.** Tomás's confession book. Buy the page, and he stays in business. Steal the book, and return the pages to the people in them. Or persuade him to burn it. In all three you learn the same thing: the seller had good manners, and kept going back to sweep.
+**The choice.** Tomás's confession book. He filed the sale of a town under paperwork, so it has a price. Buy the page, and he stays in business. Steal the book, and return the pages to the people in them. Or persuade him to burn it. In all three you learn the same thing: the seller had good manners, and kept going back to sweep.
 **Its lasting effect.** Buy, and he will sell you rumours for good, and sell others rumours of you. Steal, and six strangers owe you small favours, and he preaches about you on Sundays. Burn, and he hears confessions free from then on, badly.
 
 **Learned.** The Hushed come back when somebody knows them. Judge Crane rules that a name can be sold only by someone who lived under it, and she needs to see where.
@@ -143,11 +143,11 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 ## Chapter 6. The Middle of It
 **Places:** Truce, the Wanted Wall, the Shortcut. **Time:** 45 to 55 minutes.
 
-**What happens.** Halloran takes your gun at the gate in Truce and gives you a receipt and a white token. The barber, who knows who is wanted, says the best tracker's notes are on the Wanted Wall. The oldest poster there has no face on it. It says: WANTED, ANYONE WHO REMEMBERS US. It is signed by Harrow. The reward is a shovel.
+**What happens.** Halloran takes your gun at the gate in Truce and gives you a receipt and a white token. You get the gun back at the far gate. The barber, who knows who is wanted, says the best tracker's notes are on the Wanted Wall. The oldest poster there has no face on it. It says: WANTED, ANYONE WHO REMEMBERS US. It is signed by Harrow. The reward is a shovel.
 
-**What you do.** **Track** in the Shortcut. People walk out of the middle and find they have nothing to say about it. You mark your path with chalk, because the place will not stay in your head. The prints you follow are neat, and a month apart. In the middle are a platform, a lamp post and a door frame with no wall. Lemuel's key fits. When the door opens, there is still no building. There is a floor, though, and it has been swept.
+**What you do.** **Track** in the Shortcut. People walk out of the middle and find they have nothing to say about it. You mark your path with chalk, because the place will not stay in your head. The prints you follow are neat, and a month apart. In the middle are a platform, a lamp post and a door frame with no wall. Lemuel has come with you, to see whether everyone got off. His key fits. When the door opens, there is still no building. There is a floor, though, and it has been swept.
 
-**Who you meet.** Halloran, the barber, and Keene with a broom.
+**Who you meet.** Halloran, the barber, Lemuel, and Keene with a broom.
 
 **The turn.** Keene comes on the first of each month. He sweeps, rides home, and has never put it in his expenses because he cannot think what to call it. Lemuel takes one look at him. "Mr. Keene," he says. "You were our town clerk." Before Keene can answer, all sound stops. A locomotive goes through with no smoke and no noise. For a minute you cannot hear your own theme, and the ribbon runs blank.
 
@@ -179,7 +179,7 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 ## Chapter 8. Last Name
 **Places:** the Round Yard, then Lastly. **Time:** 35 to 45 minutes.
 
-**What happens.** You walk down through the rings of graves at evening. Some belong to real players. Vale has swept the circle. Judge Crane has brought a folding chair. Lastly's register lies on the stone in the middle.
+**What happens.** You walk in at evening, between the spokes of graves. Some belong to real players. Vale has swept the circle. Judge Crane has brought a folding chair. Lastly's register lies on the stone in the middle.
 
 **What you do.** The **standoff**. You, Prosper Keene and Willa Teague. If you came with a book, a song or an epitaph of your own, Vale lets you put it by the register, and the first glance each opponent makes is held a beat longer. Before the tune starts he asks for a name from Harrow. You give one of the ten you read, and the line that went with it. He was not testing you. He wanted it said here.
 
@@ -205,7 +205,7 @@ Eight chapters, about 5 hours 25 minutes to 6 hours 45 minutes. Every chapter ca
 - Keene wants the register signed. Willa wants it burned. You need it to stay open.
 - **Hints.** Keene glances at whoever he has picked and then politely looks away. Willa's hand shifts first and her eyes follow. If you told Keene the truth in chapter 6, he may be aiming at nobody.
 - Aiming at nobody is allowed. If Keene does the same, Willa puts her match away and the town is saved.
-- Nobody dies. Luck runs out, a person goes down, and Lull's assistant helps them to a bench.
+- Nobody dies. Luck runs out, a person goes down, and Tib, Vale's apprentice, helps them to a bench.
 
 ### If you save Lastly
 You are standing when the tune ends, and the contract is void. You read out the names in the register, all twelve, and sign as witness. You choose who keeps the book: Birdie, who will use it to prop a window, or Zenobia, who will print it. Lastly's sign is repainted. The painter spaces it badly and the Y goes on the post.
@@ -251,7 +251,7 @@ You go down first, or the ink is dry before you draw. Keene signs, or Willa's ma
 
 **2.3 Fresh Paint.** *Santa Ceniza, the Wall of Names, El Descanso.* Names on the wall keep being painted over, and both armies blame the other. Lupe is doing it, to hide them from the Railway's buyers. The Republic has sold names for rails and the Cimbra rising has sold them for rifles, each for a sound reason. You carry one honest list past both. *Outline only: Mexican writers shape or replace this before it is built.*
 
-**2.4 The President's Stove.** *Coldwater, High Lantern, the Lost Tunnel.* Coldwater is warm because Cornelius Thrale pays for the coal, and you meet him feeding the station stove. He is good company. Wren's log has forty-one blanks in it, eleven minutes each. On those nights there are fresh marks on the Old Grade, going into a tunnel that has no other end. The people found frozen nearby were part of its track crew, struck from the payroll. Nineteen more were never found. Thrale does not deny the arithmetic: one mile, one name, and he chooses small ones.
+**2.4 The President's Stove.** *Coldwater, High Lantern, the Lost Tunnel.* Coldwater is warm because Cornelius Thrale pays for the coal, and you meet him warming his hands at the station stove. He is good company. Wren's log has forty-one blanks in it, eleven minutes each. On those nights there are fresh marks on the Old Grade, going into a tunnel that has no other end. The tunnel crew was forty-two, all struck from the payroll. Twenty-two were found dead on the road to Coldwater. The foreman, Ambrose Keel, feeds the station stove under another name. The other nineteen were never found on this side. Thrale does not deny the arithmetic: one mile, one name, and he chooses small ones.
 
 **2.5 Who Stopped Being Funny.** *Dry Gulch, Plumb Broke, Punchline Rock.* Clementine's company has a pause in its best sketch, and the audience still laughs at it. Someone used to stand there. You go through props, playbills and Deputy Biscuit's unreliable testimony to work out who, and then play the part yourself. The show brings the missing player home in front of everyone. It is the first time a crowd has done what you have been doing alone, and Thrale's buyer is in the third row, writing it down.
 
@@ -265,11 +265,11 @@ You go down first, or the ink is dry before you draw. Keene signs, or Willa's ma
 
 **What is owed to the forgotten?** Eight chapters.
 
-**3.1 Surveyors.** *Truce, No Name, Dead Man's Telegraph.* With the loop cut, the Railway drives a line straight through the Territory. Gentle Annie, the Unlisted and the marshals have one enemy for the first time and dislike it. **[Nations: to be created with Native writers]** This chapter is about whose land is being crossed and who answers for it. It cannot be finalised, and the Railway's route cannot be drawn, until those writers have shaped it. The dead telegraph starts tapping out ticket numbers.
+**3.1 Surveyors.** *Truce, No Name, Dead Man's Telegraph.* With the loop cut, the Railway drives a line straight through the Territory. Civil Ivy, the Unlisted and the marshals have one enemy for the first time and dislike it. **[Nations: to be created with Native writers]** This chapter is about whose land is being crossed and who answers for it. It cannot be finalised, and the Railway's route cannot be drawn, until those writers have shaped it. The dead telegraph starts tapping out ticket numbers.
 
 **3.2 Buzzard Court.** *Buzzard Court, the Counting House.* The outlaws hold a trial, since nobody else will. Judge Crane lends them her folding chair. Thrale comes when called, without a guard, and speaks well about grain, hospitals and the winters nobody starved. Players bring evidence from their own records: ledgers, lost towns, kept lines. You give one verdict among many, and it goes in the paper with your name on it.
 
-**3.3 One Way.** *The Lost Tunnel, Terminus.* The tunnel's other end is Terminus, which has a departures board and no arrivals. The Stationmaster has every ticket ever issued except yours. Old Pim is asleep by the signal levers, and wakes to ask whether he is still up at Sweetwater. Your name loses a letter on screen, and a companion has to say it to put it back. Prosper Keene is on the platform with a broom.
+**3.3 One Way.** *The Lost Tunnel, Terminus.* The tunnel's other end is Terminus, which has a departures board and no arrivals. The Stationmaster has every ticket ever issued except yours. Old Pim is asleep by the signal levers, and wakes to ask whether he is still up at Halfwater. Your name loses a letter on screen, and a companion has to say it to put it back. Prosper Keene is on the platform with a broom.
 
 **3.4 Harrow Street.** *Erstwhile, Hearsay.* The taken towns are here in pieces, put together by people who meant well. Harrow has a street, with the hotel on the wrong side, and Lemuel walks it and corrects things. Some of its people want to go home, and others have lives here. At Hearsay, Cobb and Finch keep a camp alive by lying, which settles nothing in the Tellers' argument. You decide who gets a ticket back, and must ask each one first.
 
@@ -303,7 +303,7 @@ They touch the story and never carry it. Missing all five costs nothing, and no 
 | **The Photographer** | Takes your picture on the empty platform. Forty people stand behind you in the print | His Act 3 print of Thrale has a gap beside him, with an arm around it |
 | **The Salesman** | Offers you a towel from room six, folded | Sells you back one thing you chose to lose |
 | **The Horse With No Rider** | Leads you out of the Shortcut if your chalk runs out | Waits at the gap at Halfwater, saddled |
-| **The Boy With Tomorrow's Paper** | Shows a front page about Lastly with the headline folded under. Will not unfold it | Has a blank edition in Act 3, and is frightened |
+| **The Boy With the Wet Posters** | Is pasting up a notice about Lastly with the last line folded under. Will not smooth it down | Has a blank poster in Act 3, and is frightened |
 
 ---
 
@@ -323,7 +323,7 @@ Twenty people. The region files have fuller entries.
 **Willa Teague**, smuggler, of the Unlisted. *Wants* to be nobody's property, on paper or off. *Hides* that her sister has begun to forget her. *Speaks* fast, and drops the word "I".
 "Never was here. Wasn't there either. Pass the beans."
 
-**Zenobia Crisp**, editor of *The Long Memory*. *Wants* one accurate issue. *Hides* the Harrow byline until you find it. *Speaks* in corrections.
+**Zenobia Tull**, editor of *The Long Memory*. *Wants* one accurate issue. *Hides* the Harrow byline until you find it. *Speaks* in corrections.
 "You said a mob. I counted. It was six men and a cousin."
 
 **Odessa Pike**, saloon-keeper, Mudwater. *Wants* every feud to stay below shooting, where it is profitable. *Hides* that she forgives most debts and writes them in anyway. *Speaks* like someone adding up.
@@ -332,7 +332,7 @@ Twenty people. The region files have fuller entries.
 **Mr. Lull**, undertaker, Mudwater. *Wants* everybody buried under the right name, spelled right. *Hides* that he knows no first name for himself. *Speaks* softly, with a pencil ready.
 "No hurry at all. One L or two?"
 
-**Marshal Norbert Fry**, Mudwater. *Wants* a quiet street and a deputy. *Hides* that he tunes pianos to make the rent. *Speaks* with long pauses, listening for something flat.
+**Marshal Gideon Fry**, Mudwater. *Wants* a quiet street and a deputy. *Hides* that he tunes pianos to make the rent. *Speaks* with long pauses, listening for something flat.
 "You're under arrest. Mind the step, it's loose."
 
 **June Tansy**, shovel-seller, Last Pan. *Wants* Hob to stop. *Hides* that she salts his claim so he won't be sad. *Speaks* in prices.
@@ -385,7 +385,7 @@ A flaw is part of the gun and can't be crafted away. Any player can earn any of 
 | **The Plaintiff**, a long rifle | Anselm Rook, bailiff at Mercy | Evidence in fourteen trials and never found guilty. Judge Crane signs it out | Pulls left. The amount is in the court record |
 | **Sunday Best**, a pocket pistol | Unknown. Tomás says he knows and names a price | Carried inside a hymn book through ten good years and one bad service | One shot, and it smells of incense, so others see a hint that you carry it |
 | **Late Reply**, a revolver | Orla Stitt, a line rider, from telegraph parts | She built it waiting for an answer from a station that had closed. Quiet Nate has it now | The key taps before it fires. In a standoff everyone sees and hears your first twitch |
-| **Forty-One**, a carbine | Bettina Colm, smith of Harrow | June sent one shovel too many. Bettina made the lock plate from its blade | The mark fades. If its story hasn't been told for a week, it shoots wide until somebody tells it |
+| **Forty-One**, a carbine | Bettina Colm, smith of Harrow | June sent one shovel too many. Bettina made the lock plate from its blade. The gun came back to June's shop, and she can't say who sent it | The mark fades. If its story hasn't been told for a week, it shoots wide until somebody tells it |
 
 ---
 
@@ -393,7 +393,7 @@ A flaw is part of the gun and can't be crafted away. Any player can earn any of 
 
 All four have one idea each, shown large and matched in sound and picture. One thumb moves and one acts. None relies on small text or colour alone, and all can be beaten alone.
 
-### Cora Haskett, "Counts to Five"
+### Minnie Haskett, "Counts to Five"
 **Where:** Paymaster's Rock. Chapter 3. **Who:** a powder hand who was docked a day's pay for every blast that went off early. She now takes great care, and payrolls.
 **The fight.** She counts aloud, and a numeral the size of a wagon wheel hangs over each charge. Stay clear, or tap the charge and swipe to throw it back before five. In the last part she loses her place and skips three.
 **How it ends.** She sits down and asks what number she was on.
@@ -426,7 +426,8 @@ Region writers should match these or raise an issue.
 - **The Wreck of the Noon Express:** the sealed car was the Railway's sign shop.
 - **The Wanted Wall:** the oldest poster is Harrow's.
 - **The Round Yard:** holds many people's graves, including forty empty ones from Harrow and those of players.
-- **The widow at Two Graves, the night watchman, the barber and the gravedigger** have no names here. The regions may give them some.
+- **People this file leaves unnamed** have names in the region files: the widow at Two Graves is Hester Monk, the night watchman is Ephraim Stroud, the barber is Leander Moss and the gravedigger is Wendell Kwan.
+- **The Lost Tunnel's crew:** forty-two. [SPINE.md](SPINE.md) has the count.
 
 ## Glossary
 

@@ -49,7 +49,7 @@
   {
    "name": "Terminus",
    "pitch": "A station with a departures board and no arrivals. It is clean, staffed and on time, and nobody has ever been met there. Players reach it on foot, through the back of a tunnel, and are asked for their tickets anyway.",
-   "layout": "One long platform runs east to west under a glass roof with a third of its panes gone. The ticket hall is in the middle, with two windows. The first is open. The second is shuttered from the inside and has a clean sill. The signal box stands at the west end, the refreshment room at the east, and the Lost Property Office fills the whole back of the building. Behind the station is Porter Street, with eleven houses built for staff the Railway never sent.",
+   "layout": "One long platform runs east to west under a glass roof with a third of its panes gone. The ticket hall is in the middle, with two windows. The first is open. The second is shuttered from the inside and has a clean sill. The signal box stands at the west end, the refreshment room at the east, and the Lost Property Office fills the whole back of the building. Behind the station is Porter Street, with twelve houses, built for more staff than the Railway ever sent.",
    "services": [
     "Ticket window, which also resets your return point",
     "Bank counter",
@@ -132,7 +132,7 @@
     "Bettina Colm, smith of Harrow, who made a gun from a shovel and would like to know if it is behaving",
     "Rosalba Quintana, a carpenter who hangs doors, and who will not hang one until she knows what was behind it",
     "Yee Wing-Sum, owner of the bathhouse, who has the only two buildings in town from the same place and charges for the story",
-    "Gus Merriday, mayor of Sample Street, elected by nine houses with nine different voting days"
+    "Hobart Merriday, mayor of Sample Street, elected by nine houses with nine different voting days"
    ],
    "fade": {
     "quiet": "The store opens on only four of its nine sets of opening hours. Curtains are drawn on Church Street. New pieces pile up in the Turnaround, unsorted.",
@@ -179,10 +179,10 @@
     }
    ],
    "people": [
-    "Valentina Ochoa, who keeps the slate and has never awarded a ten",
-    "Matthias Greer, who is deaf, tells the best stories in camp with his hands, and proved that signing keeps the tents up as well as shouting does",
+    "Catalina Ochoa, who keeps the slate and has never awarded a ten",
+    "Matthias Odell, who is deaf, tells the best stories in camp with his hands, and proved that signing keeps the tents up as well as shouting does",
     "Nessa Boyle, aged eight, who asks why, and so has saved the camp more often than anyone",
-    "Kwan Dai-Lung, the cook, who has one recipe and a different origin for it every night"
+    "Mak Dai-Lung, the cook, who has one recipe and a different origin for it every night"
    ],
    "fade": {
     "quiet": "One ring of tents instead of three. Cobb and Finch overlap less. You can see the prairie through the cook tent when nobody is asking for soup.",
@@ -356,13 +356,13 @@
     "The Quiet Engine",
     "Terminus",
     "The Mule From the Good Version",
-    "Munn's Eleven-Year Sandwich"
+    "Munn's Ten-Year Sandwich"
    ],
    "v1": false
   },
   {
-   "name": "Munn's Eleven-Year Sandwich",
-   "see": "A trestle, a striped awning and a tray of egg sandwiches made eleven years ago. Nobody told them the date, so they are fresh. Ferdie Munn sells them and asks you not to bring it up.",
+   "name": "Munn's Ten-Year Sandwich",
+   "see": "A trestle, a striped awning and a tray of egg sandwiches made ten years ago. Nobody told them the date, so they are fresh. Ferdie Munn sells them and asks you not to bring it up.",
    "question": "What happens if somebody does bring it up?",
    "do": "Cook a new batch with him, or eat an old one on a bet. If you say the date aloud, everyone at the trestle must step back smartly.",
    "connects": [
@@ -381,7 +381,7 @@
    "connects": [
     "The Lost Property Office",
     "Paymaster's Rock",
-    "Munn's Eleven-Year Sandwich",
+    "Munn's Ten-Year Sandwich",
     "The Doorstep Acre"
    ],
    "v1": false
@@ -531,7 +531,7 @@
   },
   {
    "name": "The Far Cup",
-   "see": "A tin cup on a post, three fields off. It has eleven dents, all from the left. A line of empty cartridges marks where to stand.",
+   "see": "A tin cup on a post, three fields off. It has nine dents, all from the left. A line of empty cartridges marks where to stand.",
    "question": "Who keeps setting it back up?",
    "do": "Use Gunplay to hit it. The ribbon shows the wind. After each hit the cup is back on its post before you can lower your sights.",
    "connects": [
@@ -621,7 +621,7 @@
   },
   {
    "name": "Bandstand for Twelve",
-   "see": "A painted bandstand with twelve chairs and eleven players. They have been Hushed for years and are note perfect. Every eighth bar they all leave the same gap and look at the same chair.",
+   "see": "A painted bandstand with twelve chairs and a player in all but one. They have been Hushed for years and are note perfect. Every eighth bar they all leave the same gap and look at the same chair.",
    "question": "What did the twelfth play?",
    "do": "Sit down and fill the gap on the ribbon. Any instrument will do. They nod if it fits, and one of them will turn a page for you.",
    "connects": [
@@ -686,7 +686,7 @@
   },
   {
    "name": "The Spelling Infirmary",
-   "see": "A long white tent with nine cots. The patients are losing letters. Dr. Imogen Sayles writes each name on the sole of its owner's foot, where it is out of the wind.",
+   "see": "A long white tent with nine cots. The patients are losing letters. Dr. Cecily Marrable writes each name on the sole of its owner's foot, where it is out of the wind.",
    "question": "Why does the letter E go first?",
    "do": "Use Doctoring to treat a patient: ask who knows them, find the missing letter in the word, and stitch the label back on. Your own missing letters are treated free.",
    "connects": [
@@ -790,7 +790,7 @@
   },
   {
    "name": "The Paint Shed",
-   "see": "A shed with one brush, eleven tins and a window that faces the signpost. The brush is wet. Every tin is labelled HERE, in case of confusion.",
+   "see": "A shed with one brush, a dozen tins and a window that faces the signpost. The brush is wet. Every tin is labelled HERE, in case of confusion.",
    "question": "Who last used the brush?",
    "do": "Mix a batch from moth dust, creek graphite and linseed, and repaint one worn sign on the trail. It stays bright for a week, with your initials on the back.",
    "connects": [
@@ -867,7 +867,7 @@
    "name": "Tea Tin Halt",
    "where": "Beside the Unlaid Track, buried at each new milepost, one tin a mile.",
    "found_by": "There is a pinch of tea leaves on the sleepers at the same place in every mile. The nineteen stop there each night and hold out cups that they do not have.",
-   "truth": "The crew buried their real payroll book a page at a time, because they had noticed names going missing from the official one. All nineteen are in it, with wages owed: among them Wu Jianguo, Ramón Cisneros, Esau Whitcombe and Harriet Lowe, cook, entered at a foreman's wage with a note that says SHE ASKED. Eighteen of the nineteen have a card waiting at the Long Table in Big Grass. Harriet was hired at Coldwater and has none.",
+   "truth": "The crew buried their real payroll book a page at a time, because they had noticed names going missing from the official one. All nineteen are in it, with wages owed: among them Wu Jinfu, Damián Cisneros, Esau Tarbell and Harriet Lowe, cook, entered at a foreman's wage with a note that says SHE ASKED. Eighteen of the nineteen have a card waiting at the Long Table in Big Grass. Harriet was hired at Coldwater and has none.",
    "reward": "The complete book. With it you can wake the crew one by one, by name, and all nineteen will hear you out in the quest Nineteen for Tea.",
    "connects": [
     "The Unlaid Track",
@@ -907,7 +907,7 @@
    "name": "One Height on a Doorframe",
    "where": "Inside the signal box at Terminus, behind the coats.",
    "found_by": "The lowest lever is worn bright at the height a child would hold it, and old Pim is a foot too tall for that. Move the coats that hang beside it.",
-   "truth": "There is one pencil line on the frame, at four foot three, with a date and the word PIM. Old Pim drew it from memory the day he walked home from Sweetwater, so he would have the boy to talk to. He still stoops to the low lever, out of habit. They had discussed lamp wicks. Then the boy asked whether the train came. The old man lied, and has regretted which lie he picked.",
+   "truth": "There is one pencil line on the frame, at four foot three, with a date and the word PIM. Old Pim drew it from memory the day he walked home from Halfwater, so he would have the boy to talk to. He still stoops to the low lever, out of habit. They had discussed lamp wicks. Then the boy asked whether the train came. The old man lied, and has regretted which lie he picked.",
    "reward": "Carry a message between them. You receive a signal flag that both of them salute, and a line of Pim's that nobody else hears.",
    "connects": [
     "Terminus",
@@ -1014,9 +1014,9 @@
   },
   {
    "name": "Which Side the Sun Comes Up",
-   "giver": "Gus Merriday, mayor of Sample Street, Erstwhile",
-   "hook": "Two halves of two towns share one street. Each half remembers the sunrise on its own side. Gus has nine houses, nine opinions and a shadow that points both ways before breakfast.",
-   "turn": "The two towns were neighbours. Each is remembering the same hill from opposite sides, and the street has been built inside out. Before they were sold they had not spoken for thirty years, over a borrowed ladder. The ladder is in Gus's shed.",
+   "giver": "Hobart Merriday, mayor of Sample Street, Erstwhile",
+   "hook": "Two halves of two towns share one street. Each half remembers the sunrise on its own side. Hobart has nine houses, nine opinions and a shadow that points both ways before breakfast.",
+   "turn": "The two towns were neighbours. Each is remembering the same hill from opposite sides, and the street has been built inside out. Before they were sold they had not spoken for thirty years, over a borrowed ladder. The ladder is in Hobart's shed.",
    "choice": "Turn one row of houses round, turn the other, or leave them and build a porch down the middle where people can watch both sunrises. The street stays as the town's builders vote it that week, and your own part is marked on a rail.",
    "lives": [
     "builder",
@@ -1053,8 +1053,8 @@
   {
    "name": "Nineteen for Tea",
    "giver": "Wu Lanying, in the refreshment room at Terminus",
-   "hook": "She has laid a place for her brother Jianguo every day since the tunnel. She has heard hammers at night, past the last signal. She cannot leave the stove, and asks you to carry out nineteen cups and see whether anyone takes one.",
-   "turn": "The crew are Hushed, and still working for a company that struck them off to save on funerals. Jianguo takes the cup, says it is too weak, and it is the first thing he has said in years. The rest look up. They think that the job is nearly done, and have thought so every night for nine years.",
+   "hook": "She has laid a place for her brother Jinfu every day since the tunnel. She has heard hammers at night, past the last signal. She cannot leave the stove, and asks you to carry out nineteen cups and see whether anyone takes one.",
+   "turn": "The crew are Hushed, and still working for a company that struck them off to save on funerals. Jinfu takes the cup, says it is too weak, and it is the first thing he has said in years. The rest look up. They think that the job is nearly done, and have thought so every night for nine years.",
    "choice": "Ask them to stop, and nineteen people sit down to tea, and the new rail ahead of the train has nobody to spike it. Ask them to pull up what they have laid, and the line gets a few yards shorter each night while Wu Lanying's brother works beside her customers. Or give them the hammers for good, and they build a second platform at Terminus, for arrivals. Whichever you choose, the refreshment room has nineteen regulars.",
    "lives": [
     "storyteller",
@@ -1075,7 +1075,7 @@
    "giver": "Rosalba Quintana, carpenter, Erstwhile",
    "hook": "Plates are going missing before they reach the sign store. A crew under Nan Dooley is catching them as they fall from the engine and selling them. Rosalba wants them back. She has doors with no towns.",
    "turn": "Nan's customers are people from the Spelling Infirmary who have lost their own names. A town's name, worn round the neck, keeps them from fading. Nan charges what they can pay, and is losing money. She has not mentioned this, for the sake of her reputation.",
-   "choice": "Take the plates by force and return them to Erstwhile, join Nan and help catch more, or persuade Dr. Sayles, Tobiah and Nan to share a counter. By force, the towns come back sooner and four patients get worse for a while. With Nan, you gain a rustler's fence for goods. Shared, everyone complains, and it works.",
+   "choice": "Take the plates by force and return them to Erstwhile, join Nan and help catch more, or persuade Dr. Marrable, Tobiah and Nan to share a counter. By force, the towns come back sooner and four patients get worse for a while. With Nan, you gain a rustler's fence for goods. Shared, everyone complains, and it works.",
    "lives": [
     "outlaw",
     "gunslinger",
@@ -1093,9 +1093,9 @@
   {
    "name": "The Twelfth Chair",
    "giver": "The conductor of the bandstand, who points",
-   "hook": "Eleven Hushed musicians leave the same gap every eighth bar. The conductor points his baton at the chair, then at you. The rest of the job is working out who used to sit there.",
-   "turn": "The twelfth was Sabina Holt, second clarinet. She was not taken. She walked out, because she had played the same eight bars for nine years and hated them. She lives in Hearsay under another name, and she still taps the gap with her foot.",
-   "choice": "Bring her back for one night, write a new part for the empty chair yourself, or teach the eleven a different tune. If she returns, the band wakes for as long as she plays. A new part is signed with your theme. A different tune confuses them badly, and then one of them laughs.",
+   "hook": "A band of Hushed musicians leaves the same gap every eighth bar. The conductor points his baton at the chair, then at you. The rest of the job is working out who used to sit there.",
+   "turn": "The twelfth was Sabina Loring, second clarinet. She was not taken. She walked out, because she had played the same eight bars for nine years and hated them. She lives in Hearsay under another name, and she still taps the gap with her foot.",
+   "choice": "Bring her back for one night, write a new part for the empty chair yourself, or teach the band a different tune. If she returns, the band wakes for as long as she plays. A new part is signed with your theme. A different tune confuses them badly, and then one of them laughs.",
    "lives": [
     "storyteller",
     "gambler",
@@ -1171,7 +1171,7 @@
   },
   {
    "name": "The Duel at Twenty Paces",
-   "giver": "Dr. Imogen Sayles, at the Spelling Infirmary",
+   "giver": "Dr. Cecily Marrable, at the Spelling Infirmary",
    "hook": "Two old men in cots nine and four are losing the same letters. Each says that he ran from a duel, long ago, and that the other man was the brave one. Each asks her not to repeat it.",
    "turn": "Neither ran. They agreed to walk away together, had supper, and went home to tell their families the other fellow was dead, so that no one would ask for a second go. Each has been mourned for forty years by people the other has never met. The lie held so well that it is eating them.",
    "choice": "Put them in one room, stage the duel with unloaded pistols and let them finish it properly, or print the truth in the paper. In one room, they bicker and improve. On the field, they both miss on purpose and are very proud. In print, two families arrive with questions and a cake.",

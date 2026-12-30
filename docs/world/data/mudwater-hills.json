@@ -2,7 +2,7 @@
  "name": "Mudwater Hills",
  "summary": "A wet valley of mines, mills and company scales, run by people you would lend a shovel but not a dollar. Everyone starts here, and by supper everyone owes somebody. It teaches work, debt, cards, grit and the first standoff. Then it lets you notice that nobody on the train remembers where they got on.",
  "approach": "By rail, on the day train, which stops at Mudwater for nine minutes and never ten. You see the Leaning Headframe before you see the town. Then you smell wet pine and lamp oil, and hear a piano with one bad key. The platform ends two planks short, so the first thing anyone does here is step in mud.",
- "layout": "One valley with the River Umber down the middle. Mudwater sits at the low end by the rails. Last Pan is at the high end, Assay on the far bank. Five trails join them, with a stop about every 30 seconds. The Plank Walk runs from Mudwater over Gallows Bridge to Assay: the Boot Bank, Perpetua's Cold Forge, the Apology Fence, Nine-Fourteen Tank, the Left Luggage Shed, Slack Banjo Porch, the Goose at Plank Nine, the Piano in the Ditch. The Lamp Road climbs from Mudwater to Last Pan, the Leaning Headframe and the Bottomless Claim: the Optimist's Milestones, the Canary Retirement, Knock Back Adit, Shovel Fence, the Bean Truce, the Three-Legged Mill, Oil Ring Steps, Shortchange Ledge. The Tally Road follows the river from Assay past the Stuck Dredge: Fair Weight Toll, the Scrip Kiln, Blank Row, Mott's Eel Line, the Drowned Ladder, the Warm Bench, Magpie Court, the Duck Ponds. The High Cut goes over the ridge from Last Pan to the Key Oak: the Butter Crack, Splinter Flume, the Stump Parliament, the Blue Coat Line, Two Mule Ledge, the Fogwright's Cabin, the Lock Shop With No Doors, the Rod Field. The Low Road leaves Mudwater for Paymaster's Rock and the Territory: the Second-to-Last Drink, the Stake Thicket, Short Paces, the Sleeping Wagon, Fipple Grave, Pole Forty-Two, the Slow Checkers, Turnback Post. From Turnback Post the road runs on to Truce.",
+ "layout": "One valley with the River Umber down the middle. Mudwater sits at the low end by the rails. Last Pan is at the high end, Assay on the far bank. Five trails join them, with a stop about every 30 seconds. The Plank Walk runs from Mudwater over Gallows Bridge to Assay: the Boot Bank, Perpetua's Cold Forge, the Apology Fence, Nine-Fourteen Tank, the Left Luggage Shed, Slack Banjo Porch, the Goose at Plank Nine, the Piano in the Ditch. The Lamp Road climbs from Mudwater to Last Pan, the Leaning Headframe and the Bottomless Claim: the Optimist's Milestones, the Canary Retirement, Knock Back Adit, Shovel Fence, the Bean Truce, the Three-Legged Mill, Oil Ring Steps, Shortchange Ledge. The Tally Road follows the river from Assay past the Stuck Dredge: Fair Weight Toll, the Scrip Kiln, Blank Row, Mott's Eel Line, the Drowned Ladder, the Warm Bench, Magpie Court, the Duck Ponds. The High Cut goes over the ridge from Last Pan to the Key Oak: the Butter Crack, Splinter Flume, the Stump Parliament, the Yellow Coat Line, Two Mule Ledge, the Fogwright's Cabin, the Lock Shop With No Doors, the Rod Field. The Low Road leaves Mudwater for Paymaster's Rock and the Territory: the Second-to-Last Drink, the Stake Thicket, Short Paces, the Sleeping Wagon, Fipple Grave, Pole Forty-Two, the Slow Checkers, Turnback Post. From Turnback Post the road runs on to Truce.",
  "history": "This valley was somebody's home long before the mines, and it still is. [Nations: to be created with Native writers]. The boom began when a cook washing pots in the Umber found colour in the pan and kept quiet for nearly an hour. Last Pan went up in a week. The Assay Company came next, with scales, and the Meridian & Far Railway after that, with a timetable. Mudwater grew where the rails met the mud because nobody could push a wagon any further. The gold thinned. The debts did not. One winter Mudwater hanged a man for stealing a horse, and in the morning the horse walked home. The town took its scaffold down and built a bridge with it.",
  "forgetting": "New arrivals can't remember which town they left. They pat their pockets, find a ticket stamped HARROW, and change the subject. Locals are used to it. Odessa Pike asks for a name and never for a place. Further out it shows in small ways: number plates gone smooth, an echo that comes back a word short, a luggage shed with more trunks than there were ever passengers.",
  "dangers": [
@@ -53,11 +53,11 @@
   {
    "name": "Mudwater",
    "pitch": "The main hub and railhead market. It is a street, a station and forty people selling each other the same mule. Everything is for sale and most of it is already pledged to somebody. It never fades below Quiet.",
-   "layout": "One wide street of mud with plank walks down both sides, running from the station to Gallows Bridge. Pike's saloon faces the platform. Next to it are the feed store, with *The Long Memory* printing upstairs, and Fry's jail, which has two cells and a piano. The market fills the middle of the street on barrels and doors, since nothing else stays above the mud. Lull's parlour is across the bridge, where it is quiet. The gun lane, the stable and the boarding house are behind the saloon.",
+   "layout": "One wide street of mud with plank walks down both sides, running from the station to Gallows Bridge. Pike's saloon faces the platform. The station wall has a railway map with a square of newer paper pasted between Mudwater and San Perdido. Under it is a branch with one unnamed stop and a tail marked GRAVEL. Next to it are the feed store, with *The Long Memory* printing upstairs, and Fry's jail, which has two cells and a piano. The market fills the middle of the street on barrels and doors, since nothing else stays above the mud. Lull's parlour is across the bridge, where it is quiet. The gun lane, the stable and the boarding house are behind the saloon.",
    "services": [
     "Bank and lockers at the station",
     "Player market and hired stalls",
-    "Pike's saloon: cards, breakfast, debt book, practice standoffs",
+    "Pike's saloon: cards, breakfast, debt book, practice standoffs, and Second Helping under the bar",
     "Gunsmith bench",
     "Stable and first horse",
     "Jail and bounty board",
@@ -75,15 +75,15 @@
     },
     {
      "name": "Mr. Lull",
-     "role": "undertaker, always measuring",
-     "wants": "He wants everybody measured in good time and buried under the right name.",
+     "role": "undertaker, who will not paint a name until he can spell it",
+     "wants": "He wants everybody buried under the right name, spelled right.",
      "secret": "He knows no first name for himself, and he has left a space for it on his own stone.",
-     "says": "No hurry at all. Five foot nine?"
+     "says": "No hurry at all. One L or two?"
     }
    ],
    "people": [
     "Marshal Gideon Fry, who has two cells, no deputy, and a tuning fork he says is for prisoners",
-    "Zenobia Tull, editor of The Long Memory, who corrects the menu at Pike's in pencil",
+    "Zenobia Tull, editor of The Long Memory, who corrects the menu at Pike's in pencil and has a notice of closure in her back files, with her own byline, that she does not remember writing",
     "Kit Leung, who owns the feed store and rents Zenobia the upstairs in exchange for the crossword",
     "Isaac Loftus, who took over Perpetua Goss's forge and will not take over her cakes",
     "Mabel Barlow, pig farmer, who has not spoken to a Strand in nine years except to shout"
@@ -107,10 +107,10 @@
   },
   {
    "name": "Last Pan",
-   "pitch": "A played-out gold camp that insists the next vein is close. The population is recorded on a slate as 'temporary'. Some of them have been temporary for eleven years.",
-   "layout": "Tents and half-cabins on steps cut into a gravel slope, with a flume running down the middle where a street would be. June's shovel shop is at the bottom, where you arrive hopeful. Hob's claim is at the top, where you find out. In between are the wash tables, a one-pan bakery, a claims slate and a bench facing uphill for people having a think.",
+   "pitch": "A played-out gold camp that insists the next vein is close. The population is recorded on a slate as 'temporary'. Some of them have been temporary for twelve years.",
+   "layout": "Tents and half-cabins on steps cut into a gravel slope, with a flume running down the middle where a street would be. June's shovel shop is at the bottom, where you arrive hopeful, with a spare room behind it and a lamp in the window. Hob's claim is at the top, where you find out. In between are the wash tables, a one-pan bakery, a claims slate and a bench facing uphill for people having a think.",
    "services": [
-    "Shovel shop: tools and repairs",
+    "Shovel shop: tools, repairs, and Forty-One, a carbine with a shovel blade for a lock plate",
     "Panning tables and claim rental",
     "Claims slate",
     "One-pan bakery",
@@ -135,9 +135,9 @@
     }
    ],
    "people": [
-    "Tabitha Fitch, who keeps retired canaries down the road and comes in for seed and arguments",
+    "Tabitha Grice, who keeps retired canaries down the road and comes in for seed and arguments",
     "Osgood Lamb, baker, who owns one pan and has turned down offers for it",
-    "Cyrus Bly, claims clerk, who rubs out the slate each spring and reads every name aloud first",
+    "Obadiah Bly, claims clerk, who rubs out the slate each spring and reads every name aloud first",
     "Nell Eades, who sorts the post and keeps one shelf for a father who went into the hill"
    ],
    "fade": {
@@ -188,7 +188,7 @@
     "Superintendent Beatrice Lorne, who believes in the company and checks her own flour at home",
     "Dr. Cordelia Vane, company doctor, who sells tonic from a stuck wagon the other six days",
     "Rosa Mott, who sells smoked eel at the wharf and will not be paid in scrip",
-    "Abner Teale, whistle man, who has never once been late and is tired of being congratulated"
+    "Jethro Sumner, whistle man, who has never once been late and is tired of being congratulated"
    ],
    "fade": {
     "quiet": "The lawns are still cut but the store shelves hold one tin each, spaced out to look like more. The whistle blows for a shift of nine people.",
@@ -384,7 +384,7 @@
   },
   {
    "name": "The Canary Retirement",
-   "see": "A warm shed with forty perches. Tabitha Fitch takes in mine canaries that are too old or too rude to work. Each has a name and a pension of seed.",
+   "see": "A warm shed with forty perches. Tabitha Grice takes in mine canaries that are too old or too rude to work. Each has a name and a pension of seed.",
    "question": "Why does one bird sing a line and then wait?",
    "do": "Borrow a canary for your next dig. It goes silent and fluffs up when the air is bad, so you can see it as well as hear it. Bring it back or pay in seed.",
    "connects": [
@@ -418,7 +418,7 @@
   },
   {
    "name": "The Bean Truce",
-   "see": "One pot, two camps. Tam Orley and Vic Soames both claim this creek and have not spoken since spring. They still share the cooking, because neither can afford two pots. A passing drover told them his outfit would have settled it with a handshake.",
+   "see": "One pot, two camps. Col Orley and Vic Soames both claim this creek and have not spoken since spring. They still share the cooking, because neither can afford two pots. A passing drover told them his outfit would have settled it with a handshake.",
    "question": "What happens on the day somebody buys a second pot?",
    "do": "Cook for both sides (Cooking). Good beans put them in a mood to sell you a day's rights on the creek.",
    "connects": [
@@ -583,8 +583,8 @@
    "v1": true
   },
   {
-   "name": "The Blue Coat Line",
-   "see": "A washing line strung across a gorge with one blue coat on it. Milton Garrod hangs it out every clear day. His wife wore it so that he could see her walking home.",
+   "name": "The Yellow Coat Line",
+   "see": "A washing line strung across a gorge with one yellow coat on it. Milton Garrod hangs it out every clear day. His wife wore it so that he could see her walking home.",
    "question": "Does he think she is coming?",
    "do": "He does not. He likes to see it move. Help him get it in before the rain, and he will tell you one thing about her. There are nineteen.",
    "connects": [
@@ -639,7 +639,7 @@
   },
   {
    "name": "The Second-to-Last Drink",
-   "see": "A bar made of a door across two barrels, run by Dot Merriman. The last drink is at Truce, she says, and it is worse.",
+   "see": "A bar made of a door across two barrels, run by Sal Merriman. The last drink is at Truce, she says, and it is worse.",
    "question": "Whose door was it?",
    "do": "Leave your valuables in her strongbox before you go on into the Territory. She writes a receipt and asks who should have them if you don't come back.",
    "connects": [
@@ -732,7 +732,7 @@
    "name": "The Lead Payroll",
    "where": "In the seam under Paymaster's Rock, behind a slab that Minnie Haskett never numbered.",
    "found_by": "Burnt envelopes are stuck to the rock but no melted coin. Look low on the shady side for grey drips, and dig where they stop.",
-   "truth": "The strongbox held lead slugs. Paymaster Edwin Sallow swapped the money at Assay and was paid to have it blown up. His travel receipt is for a one-way seat to Truce.",
+   "truth": "The strongbox held lead slugs. Paymaster Edwin Sallow swapped the money at Assay and had the strongbox blown up to cover it. His travel receipt is for a one-way seat to Truce.",
    "reward": "A slug stamped as a dollar, which Truce's barber will trade a rumour for, and Sallow's receipt.",
    "connects": [
     "Paymaster's Rock",
@@ -770,7 +770,7 @@
    "name": "The Same Ounce",
    "where": "In Last Pan, a mustard tin under June's counter and a slot in the back of her till.",
    "found_by": "Flakes in Hob's claim have file marks, and river gold is round. At dusk June comes down from the claim with yellow handprints on her apron. At dawn there are yellow handprints on Hob's trousers, and he is coming out of her shop.",
-   "truth": "June salts his claim every evening. Hob pans it out by lamplight and tips it back into the till every morning. It is the same ounce. It has gone round for eleven years.",
+   "truth": "June salts his claim every evening. Hob pans it out by lamplight and tips it back into the till every morning. It is the same ounce. It has gone round for twelve years.",
    "reward": "One flake, given to you separately by each of them, with a request to say nothing. If you do say nothing, both shops treat you as family.",
    "connects": [
     "Last Pan"
@@ -820,7 +820,7 @@
    "where": "The Canary Retirement, bottom perch, by the stove.",
    "found_by": "One bird sings three notes, stops for exactly one beat, then sings a fifth. Stand by the cage and the ribbon draws the notes as dots, with a ring where the fourth should be. Scrape the soot off its cage door and there is half a station name.",
    "truth": "It was the station canary at Harrow and learned a tune from the platform. It is waiting for somebody to put in the missing note. Nobody can yet.",
-   "reward": "A tail feather for your hat. After you have read the forty stones at the Round Yard, come back and tap the ring when it comes round. You whistle the note. The bird finishes the tune and goes to sleep.",
+   "reward": "A tail feather for your hat. After the contest at the Round Yard in chapter 8, come back and tap the ring when it comes round. You whistle the note. The bird finishes the tune and goes to sleep.",
    "connects": [
     "The Canary Retirement",
     "Harrow",
@@ -831,7 +831,7 @@
   {
    "name": "The Carpenter's Upright",
    "where": "Buried in a ring of bent nails, sixty yards from the Leaning Headframe.",
-   "found_by": "At six in the evening the tower's shadow lies perfectly straight, though the tower is not. Walk to its tip.",
+   "found_by": "At dusk the tower's shadow lies perfectly straight, though the tower is not. Walk to its tip.",
    "truth": "A tin with a plumb line and a notebook. The carpenter who built the tower measured its lean each week. Every jump has a date, and each date is the last issue in which The Long Memory mentions some town.",
    "reward": "The brass plumb bob, which gives sturdier building work, and a list of nine dates to look up at the paper.",
    "connects": [
@@ -896,11 +896,11 @@
    "name": "The Claim Dated Tomorrow",
    "where": "The Stake Thicket, near the middle.",
    "found_by": "All the stakes are weathered but one, cut from green wood. Read the date on it. Come back the next day and read it again.",
-   "truth": "It is always dated tomorrow. Under it is a folded scrap of newspaper with the next day's weather and one small notice. The stake is signed with a child's drawing of a cap. Who moves it is not explained.",
+   "truth": "It is always dated tomorrow. Under it is a folded corner of a poster, still wet with paste, with the next day's weather and one small notice. The stake is signed with a child's drawing of a cap. Who moves it is not explained.",
    "reward": "A true forecast for the hills for one day, so that you know when to be on the Rod Field and when not to.",
    "connects": [
     "The Stake Thicket",
-    "The Boy With Tomorrow's Paper",
+    "The Boy With the Wet Posters",
     "The Rod Field"
    ],
    "v1": true
@@ -940,7 +940,7 @@
   {
    "name": "A Coffin for the Night Shift",
    "giver": "Mr. Lull, in his parlour",
-   "hook": "The Assay Company has ordered a coffin for Ephraim Stroud, deceased, five foot eleven. Lull likes to check his own measurements. He would be obliged if you would find the body.",
+   "hook": "The Assay Company has ordered a coffin for Ephraim Stroud, deceased, five foot ten. Lull does not paint a name until he has seen who it belongs to. He would be obliged if you would find the body.",
    "turn": "The body is working nights. An auditor noticed that a dead man was using lamp oil, and a coffin closes the file. If he comes back to life he owes six years of company rent.",
    "choice": "Stand up in the office and have him declared alive, with his debts. Bury an empty coffin with an honest epitaph, so that he is free and officially gone. Or sell the spare death to one of the Unlisted, who could use it. The grave, or the name on the roll, stays.",
    "lives": [
@@ -960,8 +960,8 @@
   {
    "name": "Seven Paces to the Altar",
    "giver": "Isaac Loftus, on an errand at Pike's saloon",
-   "hook": "Carlotta Reyes and Otis Penn met in a standoff and want to be married in one, with empty guns, at Short Paces. They need a third. Isaac is supplying the pistols and is nervous, because one came back from polishing heavier than it left.",
-   "turn": "The groom's uncle, Virgil Penn, loaded it. Not to hurt anyone: he lent them both money, and thought one shot in the air would postpone things until he was paid. He has gone grey since he realised he does not know which gun it is.",
+   "hook": "Carlotta Medina and Elias Varley met in a standoff and want to be married in one, with empty guns, at Short Paces. They need a third. Isaac is supplying the pistols and is nervous, because one came back from polishing heavier than it left.",
+   "turn": "The groom's uncle, Homer Varley, loaded it. Not to hurt anyone: he lent them both money, and thought one shot in the air would postpone things until he was paid. He has gone grey since he realised he does not know which gun it is.",
    "choice": "During the tune, aim at nobody and the wedding is off for the day. Or pick the one whose gun hangs low. By the couple's rule, whoever you pick is out and must hand over the pistol unfired, so the loaded gun ends up in your hand. Afterwards tell the couple, or let the uncle tell them. The uncle becomes a regular standoff teacher at Short Paces, where the first lesson is checking the chamber, or Isaac agrees to bake again.",
    "lives": [
     "gunslinger",
@@ -1056,8 +1056,8 @@
   },
   {
    "name": "Forty Pounds of Butter",
-   "giver": "Dot Merriman, asking from Odessa's back room",
-   "hook": "Dot has a buyer for forty pounds of butter and a poor view of asking. It is all in the Butter Crack, signed. She wants a crew, a sack, and somebody who can ride Splinter Flume in the dark with a greased cargo.",
+   "giver": "Sal Merriman, asking from Odessa's back room",
+   "hook": "Sal has a buyer for forty pounds of butter and a poor view of asking. It is all in the Butter Crack, signed. She wants a crew, a sack, and somebody who can ride Splinter Flume in the dark with a greased cargo.",
    "turn": "One wrapped pat is far too heavy. Inside are the printing plates for company scrip. The buyer never wanted butter. He wants to print so much scrip that Assay's workers can clear their debts, and he is an Assay storekeeper.",
    "choice": "Hand over the plates and let the scrip collapse, return them to the company for a reward, or drop them in the river, where they will be dredged up. Company store prices for you change to match. The butter must go back, or eight households have a view of you.",
    "lives": [

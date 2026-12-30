@@ -3,7 +3,7 @@
  "summary": "The highest and coldest stretch of the railroad loop. Three small places keep fires going along one bad road. Warmth is the real money here: people pay by the log, the hour and the chair. It is also where the Railway drove a tunnel that has no other end, and paid for the first miles with the names of the men and women who dug it.",
  "approach": "The day train slows until you could walk beside it, and some people do, to keep their feet alive. The windows ice over from the bottom up. The first thing you see through the last clear inch is a red scarf on a pole. The first thing you hear at Coldwater is a stove door. A boy on the platform sells hot stones and asks for the last one back.",
  "layout": "Coldwater sits at the bottom, on the railroad. Four trails leave it. The Stage Road climbs through the trees to Widow's Rest, past Beck's Turn and the Frozen Coach. The Lantern Stair goes on from Widow's Rest, across the slope under the Avalanche Bell, to High Lantern above the clouds. The road doubles back on itself, so the bell slope hangs directly over Beck's Turn. The Old Grade is a dead branch line from Coldwater to the Lost Tunnel, with the crew's camp beside it. The Lake Trail drops from the Stage Road past the Black Lake and Trapper's Cathedral, and comes out among the pines of the Hollow. A rough smugglers' track leaves the Old Grade for the Territory. On a clear day High Lantern can be seen from all four trails. There are about nine clear days a year.",
- "history": "People travelled this pass long before the Railway and still do. [Nations: to be created with Native writers] The Railway came for the grade and stayed for the coal stop. Nine winters ago a crew of forty-two drove a tunnel into the mountain. The day it was finished they were struck off the payroll, and every other record, in one stroke. Nineteen were at the far face that day and were not seen here again. The other twenty-three walked to Coldwater to ask for passage and could not give a name for the waybill. Twenty-two were found on the road that week. Eight winters ago the High Lantern lamp was shuttered on orders for eleven minutes, and a stagecoach missed its turn. Six winters ago Coldwater was down to nine people and burning its own doors. Then the president of the Railway, Cornelius Thrale, began paying for its coal. He has never said why he picked Coldwater. People are too warm to press him.",
+ "history": "People travelled this pass long before the Railway and still do. [Nations: to be created with Native writers] The Railway came for the grade and stayed for the coal stop. Nine winters ago a crew of forty-two drove a tunnel into the mountain. The day it was finished they were struck off the payroll, and every other record, in one stroke. Nineteen were at the far face that day and were not seen here again. They had come out at Terminus. The other twenty-three, the foreman Ambrose Keel among them, walked to Coldwater to ask for passage and could not give a name for the waybill. Twenty-two were found dead on the road that week. Keel was not among them. Eight winters ago the High Lantern lamp was shuttered on orders for eleven minutes, and a stagecoach missed its turn. Six winters ago Coldwater was down to nine people and burning its own doors. Then the president of the Railway, Cornelius Thrale, began paying for its coal. He has never said why he picked Coldwater. People are too warm to press him.",
  "forgetting": "People found frozen here have no names in any record. Their boots are good and their pockets are full, but every paper they carry is blank where the name should be. Coldwater buries them under numbers. The cold gets the blame. Snow does the rest: it covers tracks, signs and graves by the same rule, and nobody finds that odd. The local habit is to say your full name aloud when you come in from outside. It is taught to children as manners.",
  "dangers": [
   "Cold, which wears down grit whenever you are away from a fire, a wall or company",
@@ -15,7 +15,7 @@
   "The Quiet Engine on the Old Grade, on nights when High Lantern goes dark"
  ],
  "animals": [
-  "Wolves, in one pack of eleven led by a grey female with a torn ear",
+  "Wolves, in one pack of nine led by a grey female with a torn ear",
   "Sled dogs, who choose their own drivers",
   "Shaggy pass ponies that can be ridden and dislike being thanked",
   "White hares, whose tracks go backwards for the first ten yards",
@@ -41,7 +41,7 @@
   "Old Ice Blue #8FB3C7",
   "The Scarf #C8202F"
  ],
- "music": "Key of D minor, 60 to 66 bpm, so it can sit under any player's theme at double time. The base is two cellos and a double bass holding open fifths and moving only by half steps. Wind is played by breath through a brass mouthpiece with no horn on it. The main motif is a music box: five plucked notes that rise a minor sixth, fall by step twice, and stop one note short of home while the comb keeps ticking. Coldwater adds a stove-door clank on beat four and a warm harmonium. Widow's Rest adds six soft voices humming, one per guest, and drops one when a guest leaves. High Lantern strips it back to the music box alone, answered by itself eleven seconds later. When you are freezing the music box winds down, and the ribbon on screen slows and frosts with it.",
+ "music": "Key of D minor, 60 to 66 bpm, so it can sit under any player's theme at double time. The base is two cellos and a double bass holding open fifths and moving only by half steps. Wind is played by breath through a brass mouthpiece with no horn on it. The main motif is a music box: five plucked notes that rise a minor sixth, fall by step twice, and stop one note short of home while the comb keeps ticking. Coldwater adds a stove-door clank on beat four and a warm harmonium. Widow's Rest adds six soft voices humming, one per guest, and drops one when a guest leaves. High Lantern strips it back to the music box alone, answered by itself from a long way off. When you are freezing the music box winds down, and the ribbon on screen slows and frosts with it.",
  "phrases": [
   "\"Name first, then boots.\" (Said to anyone coming in from outside.)",
   "\"That's a two-log problem.\" (It can wait till morning.)",
@@ -56,7 +56,7 @@
    "layout": "One street, bent around the station so that no door faces the wind. The station hall is in the middle, with the stove in the middle of that. Pipes from the stove run out through six buildings and back. The stage yard and sledwright are uphill. The coal yard is by the track. The numbered graves are behind the station, on the warm side, because somebody insisted.",
    "services": [
     "Rail station and stage office",
-    "Station stove, which restores grit and holds eleven rentable chairs",
+    "Station stove, which restores grit and holds ten rentable chairs",
     "Coal yard and market",
     "Sledwright, dog hire and stabling",
     "Nurse's ward for frostbite",
@@ -68,14 +68,14 @@
      "name": "Marta Voss",
      "role": "who runs the stage line",
      "wants": "She wants one winter in which everyone she sends up the road arrives.",
-     "secret": "She turned twenty-two people away from her counter nine winters ago because they could not give a name for the waybill. She thought they were drunk, and she has the refused slips in a cash box.",
+     "secret": "She turned a crew of twenty-three away from her counter nine winters ago because they could not give a name for the waybill. She thought they were drunk. Twenty-two of them were found dead on the road, and she has the refused slips in a cash box.",
      "says": "Name, destination, and what you'd like done if you don't get there."
     },
     {
      "name": "Eben",
      "role": "who feeds the station stove",
      "wants": "He wants to be warm, and has not managed it in nine winters.",
-     "secret": "He is the last of the tunnel crew and does not remember it. The name he uses is the one cast on the stove: EBEN SORLEY & SONS, FOUNDERS. Nobody has ever read that side of it aloud to him.",
+     "secret": "He was foreman of the tunnel crew, the only one of its twenty-three on this side to get back to a fire, and he does not remember it. The name he uses is the one cast on the stove: EBEN SORLEY & SONS, FOUNDERS. Nobody has ever read that side of it aloud to him.",
      "says": "Closer. The stove doesn't bite, it only looks it."
     }
    ],
@@ -90,7 +90,7 @@
     "quiet": "Two of the six stove pipes are capped. Nobody rents the far chairs. The boy sells stones to the train crew only.",
     "dilapidated": "Doors are missing from half the street, burned for heat. Sleepers live in the coal bins. Snow comes in at the stage office and has its own corner.",
     "ruin": "Six chimneys stand in a ring with drifts between them. The pipes still run from one to the next, so you can follow a warm line under the snow and dig up what people hid along it.",
-    "gone": "The station hall stands alone. The stove is lit, Marta's counter is open, and there are eleven chairs around it. The train still slows."
+    "gone": "The station hall stands alone. The stove is lit, Marta's counter is open, and there are ten chairs around it. The train still slows."
    },
    "revive": "Players haul coal and timber, uncap the stove pipes one at a time, and hang doors. Each pipe warms one building, and the players who reopen it choose what that building is. A town rebuilt by traders comes back with a covered market along the pipe. One rebuilt by drovers comes back with stables on the warm side. One rebuilt by storytellers puts names on the numbered graves, and people there greet you by yours.",
    "connects": [
@@ -265,7 +265,7 @@
    "name": "The Lost Tunnel",
    "see": "A finished stone portal with a date plate left blank, and two clean rails going in. There is no far entrance on any map, and nobody on the other side of the mountain has seen one. Snow does not settle within ten feet of it.",
    "question": "Where does it come out?",
-   "answer": "At Terminus. The rails stop being ordinary about four hundred paces in. The first forty-two miles beyond were paid for, a name to a mile, with the names of the forty-two who dug it, the only time the Railway spent people instead of a place. Until Act 3 a player who walks in finds the dark, a warm draught, and then the entrance again.",
+   "answer": "At Terminus. The rails stop being ordinary about four hundred paces in. The first forty-two miles beyond were paid for, a name to a mile, with the names of the forty-two who dug it, the only time the Railway spent people without buying them first. Until Act 3 a player who walks in finds the dark, a warm draught, and then the entrance again.",
    "connects": [
     "Terminus",
     "The Quiet Engine",
@@ -277,8 +277,8 @@
  ],
  "stops": [
   {
-   "name": "The Eleven Chairs",
-   "see": "Eleven chairs in rings around the station stove, each with a price chalked on its back. The front row costs a dollar. The back row costs a joke.",
+   "name": "The Ten Chairs",
+   "see": "Ten chairs in rings around the station stove, each with a price chalked on its back. The front row costs a dollar. The back row costs a joke.",
    "question": "Who paid for chair four until the end of time, and why does no one sit in it?",
    "do": "Rent a chair to recover grit fast, or play Gambling hands to move one row closer.",
    "connects": [
@@ -335,7 +335,7 @@
    "do": "Read the prints with Tracking. The harness was unbuckled, not broken. The driver let them go first.",
    "connects": [
     "The Frozen Coach",
-    "The Eleven Chairs",
+    "The Ten Chairs",
     "High Lantern"
    ],
    "v1": false
@@ -353,7 +353,7 @@
   },
   {
    "name": "Supper Rock",
-   "see": "A flat rock with eleven bare patches in the snow around it, evenly spaced. At dusk eleven wolves come and sit in them.",
+   "see": "A flat rock with nine bare patches in the snow around it, evenly spaced. At dusk nine wolves come and sit in them.",
    "question": "Who taught them to wait their turn?",
    "do": "Leave cooked meat and be let by for one night. Better Cooking buys a longer truce.",
    "connects": [
@@ -731,7 +731,7 @@
    "name": "Bunk Twenty-Three",
    "where": "Under the end bunk in Bunkhouse Nine, on the wall side.",
    "found_by": "The other bunks each have a number burned into the rail. The end one has a scorch where a number was, and a burn on the post the shape of a left palm. Eben has the matching scar, from the stove, he thinks.",
-   "truth": "A carving says AMBROSE KEEL IS COLD AND WILL SAY SO. Eben is Ambrose Keel. He has been saying so ever since.",
+   "truth": "A carving says AMBROSE KEEL IS COLD AND WILL SAY SO. Eben is Ambrose Keel, the foreman. He has been saying so ever since.",
    "reward": "Ambrose's shovel, which clears snow at twice the speed, and a true thing to tell a friend or keep from him.",
    "connects": [
     "Bunkhouse Nine",
@@ -743,7 +743,7 @@
    "name": "The Handle Rack",
    "where": "In a snowed-over tool store fifty paces above the tunnel portal.",
    "found_by": "The twenty-two belongings in the bunkhouse include a heap of mismatched pick heads and no handles. A crew that size keeps a rack. The ravens near the portal are lining nests with ash shavings from uphill.",
-   "truth": "The crew carved their names inside the sockets, where the wood goes into the iron, because handles got stolen. Nobody at the Railway thought to look there. Amos Fairley, Ho Gan, Teodor Brisk, Patience Rudd and eighteen others can all still be read. The nineteen at the far face had their tools with them.",
+   "truth": "The crew carved their names inside the sockets, where the wood goes into the iron, because handles got stolen. Nobody at the Railway thought to look there. Jude Fairley, Ho Gan, Janko Brisk, Patience Howe and eighteen others can all still be read. The nineteen at the far face had their tools with them.",
    "reward": "Twenty-two names, which open the epitaphs at the Number Field.",
    "connects": [
     "The Lost Tunnel",
@@ -834,7 +834,7 @@
    "reward": "A pass pony descended from Trouble, who will not take you round that corner fast.",
    "connects": [
     "Beck's Turn",
-    "The Eleven Chairs",
+    "The Ten Chairs",
     "Coldwater"
    ],
    "v1": false
@@ -933,7 +933,7 @@
   {
    "name": "Please Don't Strike Up",
    "giver": "Isak Thorne",
-   "hook": "A brass band of fourteen has been booked at High Lantern by mistake. They are halfway up the Lantern Stair, in high spirits. The next half mile is under the Avalanche Bell. Their leader, Percival Stamp, believes that music lifts the feet.",
+   "hook": "A brass band of fourteen has been booked at High Lantern by mistake. They are halfway up the Lantern Stair, in high spirits. The next half mile is under the Avalanche Bell. Their leader, Bertram Stamp, believes that music lifts the feet.",
    "turn": "The band is not a mistake. Wren booked them. She wanted a noise loud enough to make Isak talk about the last time that slope came down.",
    "choice": "Stuff the instruments and get them over in silence, or turn them round and break their hearts. Then help Wren ask Isak straight out, or let him play the triangle and say nothing.",
    "lives": [
@@ -950,7 +950,7 @@
    "v1": false
   },
   {
-   "name": "Eleven Chairs, One Winner",
+   "name": "Ten Chairs, One Winner",
    "giver": "Fong Sui-lin",
    "hook": "Once a month the seats round the station stove are played for. The front row has not changed hands since October, and Fong Sui-lin is tired of cold customers. She will stake you if you will knock out three dentists who are clearly working together.",
    "turn": "They are not dentists. They are Railway clerks, sent to win every chair, so that Coldwater will learn to ask permission before sitting down. Chair four is on their list.",
@@ -961,7 +961,7 @@
    ],
    "places": [
     "Coldwater",
-    "The Eleven Chairs",
+    "The Ten Chairs",
     "Beck's Turn"
    ],
    "solo": "The other players at the table are townspeople. A posse can fill seats, pass signals, or watch the clerks' sleeves.",
@@ -988,10 +988,10 @@
    "v1": false
   },
   {
-   "name": "The Twelfth Wolf",
+   "name": "The Tenth Wolf",
    "giver": "Zora Kettle",
-   "hook": "Something has been taking stock from the sheds at night, and there is a bounty on the wolves for it. Zora can count tracks. The pack is eleven. There were twelve sets. The twelfth walks on its heels.",
-   "turn": "The twelfth is a man in an old sheepskin coat, wool side out. The wolves seem to think he is a very large sheep who has made his mind up. He was a sheepherder, and the Hush has left him one habit: he counts animals at dusk and brings home any that are missing. He has been putting other people's sheep in with the wolves, who have not touched one.",
+   "hook": "Something has been taking stock from the sheds at night, and there is a bounty on the wolves for it. Zora can count tracks. The pack is nine. There were ten sets. The tenth walks on its heels.",
+   "turn": "The tenth is a man in an old sheepskin coat, wool side out. The wolves seem to think he is a very large sheep who has made his mind up. He was a sheepherder, and the Hush has left him one habit: he counts animals at dusk and brings home any that are missing. He has been putting other people's sheep in with the wolves, who have not touched one.",
    "choice": "Claim the bounty on the pack, turn in the man, or find out his name from the brands in his count and walk him home. The sheep need returning in every case, and object.",
    "lives": [
     "gunslinger",

@@ -10,10 +10,17 @@ Towns nobody visits fade. Legends are hard to kill. Somewhere past the end of th
 
 ## Read in this order
 
-1. [Vision](docs/VISION.md): what the game is, what is decided and what is still open
-2. [World bible](docs/WORLD_BIBLE.md): nine regions, 27 towns, 54 landmarks (first draft)
-3. [What MMO history teaches](docs/RESEARCH.md): what worked, what failed, and how sure we are
-4. [Mechanics map](docs/mechanics/): MMO mechanics in four tiers, from concepts to exact numbers
+1. [Vision](docs/VISION.md): what the game is
+2. [Version 1 scope](docs/V1_SCOPE.md): what the first release holds, and what it doesn't
+3. [Decisions](docs/DECISIONS.md): working defaults, and the questions only the owner can answer
+4. [World bible](docs/WORLD_BIBLE.md): the index to nine regions and 576 places
+5. [Spine](docs/world/SPINE.md) and [story](docs/world/STORY.md): the rules of the world and the main story. **These and the region pages give away every secret**
+6. [Research for version 1](docs/research/): servers, data, phones, sound, law, design and operations, with sources
+7. [What MMO history teaches](docs/RESEARCH.md) and the [mechanics map](docs/mechanics/)
+
+The plan itself is in [Issues](https://github.com/chz160/the-far-line/issues), one milestone at a time.
+
+Region pages are written from `docs/world/data/`. Edit the data, then run `python3 tools/world.py check` and `python3 tools/world.py render`.
 
 ## First thing to build
 

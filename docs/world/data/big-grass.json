@@ -3,7 +3,7 @@
  "summary": "Cattle country. The grass is taller than a dog and shorter than a horse, and you can watch your next appointment coming for an hour. People here agree on nothing about water and everything about manners. Thirty years ago a range war ended without anyone winning. A town was built to make peace, and that town is now missing. The cattle remember the way to it. The people say they don't.",
  "approach": "By rail you come down out of the Mudwater cuttings and the walls of the valley simply stop. Passengers go quiet, then somebody makes a remark about hats. Halter is visible forty minutes before you arrive, first as dust, then as noise. On foot from Fencepost you come in under the last strand of wire, and a dog looks at your boots.",
  "layout": "Three towns and three roads. The Count Road runs from Halter to Halfwater Junction beside the railway. The Wire Road follows the long fence from Halfwater to Fencepost, with the Territory in view on the open side. The Old Drive leaves Halter, passes Thunder Hollow and the Burnt Mile, and heads for a market nobody will name. The Church Without a Town stands at the end of it. The Bone Corral is an hour's walk from Fencepost by daylight. The Long Table sits where the Old Drive comes nearest the road to Coldwater. There are few trees, so landmarks work as signposts. The tallest thing in the region is a windmill.",
- "history": "[Nations: to be created with Native writers] This grass had peoples, roads and law before the first herd was driven onto it, and has them now. That history is not drafted here, and nothing below should be read as the start of the story. The cattle families came in with the railway. The Marshes backed the rails and the Dunns backed the drives. Hollis Cade would not join either side, or the Drovers' Table. In the dry year the quarrel over water became the Line War. It lasted nineteen days. It ended the night the Burnt Mile burned and three people died: Everett Marsh, Wendell Dunn, who was seventeen, and a cook called Amos Hobbs who had gone back for the mules. Everyone blamed Cade. Cade said he had not done it, then spent all his money building a town halfway between the two families, with a church, a market and two of every kind of door. He called it Amends. People took that as a confession. The town did well for twenty years. Cade died. Then the storekeeper signed a paper from the Meridian & Far Railway that he understood to be about a siding. The name was sold. The market went, then the street, then the subject.",
+ "history": "[Nations: to be created with Native writers] This grass had peoples, roads and law before the first herd was driven onto it, and has them now. That history is not drafted here, and nothing below should be read as the start of the story. The cattle families came in with the railway. The Marshes backed the rails and the Dunns backed the drives. Hollis Cade would not join either side, or the Drovers' Table. In the dry year the quarrel over water became the Line War. It lasted nineteen days. It ended the night the Burnt Mile burned and three people died: Everett Marsh, Walter Dunn, who was seventeen, and a cook called Amos Hobbs who had gone back for the mules. Everyone blamed Cade. Cade said he had not done it, then spent all his money building a town halfway between the two families, with a church, a market and two of every kind of door. He called it Amends. People took that as a confession. The town did well for twenty years. Cade died. Then the storekeeper signed a paper from the Meridian & Far Railway that he understood to be about a siding. The name was sold. The market went, then the street, then the subject.",
  "forgetting": "Herds follow trails to towns that are no longer there. A trail boss counts nine hundred head out of Halter and finds them at dawn standing in a neat line, facing nothing, waiting for a gate. People cover for it. They say the cattle are stupid. Ask why the Old Drive is worn so deep and they talk about the weather. Near the church the crickets stop in a square, four streets by three.",
  "dangers": [
   "Stampedes, which show as a dust line on the horizon a full minute early",
@@ -71,7 +71,7 @@
      "says": "I have two dollars. I have two dollars. Sir, are you bidding or is that a wasp?"
     },
     {
-     "name": "Old Tully",
+     "name": "Old Hames",
      "role": "liveryman, who can name any horse",
      "wants": "He wants to find out the name of one particular horse before he dies.",
      "secret": "He keeps a stall made up for a riderless horse that looked in one night, because it is the only horse he ever met that he had no name for, and he told people he was asleep.",
@@ -82,7 +82,7 @@
     "Ivo Lark, pen clerk, whose books have been out by nine hundred head since before he was hired.",
     "Consuelo Vega, owns the biggest horse string in the region and has never raised her voice at an animal or lowered it for a banker.",
     "Lavinia Thaxter, horse doctor, who will see people if they lie still.",
-    "Augusta Tillery, chair of the Drovers' Table, who settles disputes over a real table and charges for scratches."
+    "Honoria Tillery, chair of the Drovers' Table, who settles disputes over a real table and charges for scratches."
    ],
    "fade": {
     "quiet": "Three pens stand open and swept. Bess sells the same forty head round and round, and bidders are asked to look surprised.",
@@ -188,7 +188,7 @@
    "people": [
     "Milo Teasdale, who guides people into the Territory, and is also what they are being guided past.",
     "Zadie Crowe, runs the Strand and keeps a slate of who went out, with a space beside each name for who came back.",
-    "Otis Fairly, smith, who makes gate hinges for a town that has one gate.",
+    "Nathan Brough, smith, who makes gate hinges for a town that has one gate.",
     "Vashti Coe, retired brand clerk, who walks with a white stick and changes the subject."
    ],
    "fade": {
@@ -236,7 +236,7 @@
    "name": "The Long Table",
    "see": "A dinner table for forty in open grass, laid with a white cloth, tin plates and folded napkins. The cloth is clean. The candles are new. Thirty-nine chairs match, and one is better.",
    "question": "Who is late?",
-   "answer": "The track crew hired to lift the branch line to Amends. There were thirty-nine of them and a paymaster. The Railway sent them up to the pass first for a short job, a tunnel, and took on two more hands there. All forty-two were struck from the payroll. Twenty-two are the people found frozen near Coldwater. One is alive in Coldwater and does not know his name. The rest have not been seen on the loop since. Their cook, Dorcas Penny, was told they would be back for supper. She has been Hushed for years, and setting the table is her one habit. These are not Harrow's forty, though players will ask, and the story should let them wonder for a while.",
+   "answer": "The track crew hired to lift the branch line to Amends. There were thirty-nine of them and a paymaster. The Railway sent them up to the pass first for a short job, a tunnel, and took on a foreman, Ambrose Keel, and a cook, Harriet Lowe, up there. All forty-two were struck from the payroll. Twenty-two are the people found dead on the road to Coldwater. Keel is alive in Coldwater and does not know his name. The other nineteen came out at Terminus and have not been seen on the loop since. Their camp cook here, Dorcas Penny, was told they would be back for supper. She has been Hushed for years, and setting the table is her one habit. These are not Harrow's forty, though players will ask, and the story should let them wonder for a while.",
    "connects": [
     "Coldwater",
     "The Lost Tunnel",
@@ -306,7 +306,7 @@
   },
   {
    "name": "Rudd's Loose Ends",
-   "see": "A barn hung with forty thousand feet of used rope. Mabel Rudd buys it by the coil and can tell what each piece was tied to. A framed letter from Mudwater cancels a standing order. Under it she has written twelve names, the last of them Martin Sayle. She dusts it.",
+   "see": "A barn hung with forty thousand feet of used rope. Selma Rudd buys it by the coil and can tell what each piece was tied to. A framed letter from Mudwater cancels a standing order. Under it she has written twelve names, the last of them Martin Sayle. She dusts it.",
    "question": "Why does she ask every customer what the rope is for, and wait for the answer?",
    "do": "Throw a loop at a wooden steer that swings on a hinge, further off each time (Riding). Rope it five times running and keep the lariat.",
    "connects": [
@@ -350,7 +350,7 @@
   },
   {
    "name": "The Cloud Office",
-   "see": "A desk, a chair and an umbrella on a low rise. Quincy Bell writes down clouds in a ledger, with times. He has a stamp for the ones that were wrong.",
+   "see": "A desk, a chair and an umbrella on a low rise. Quincy Dale writes down clouds in a ledger, with times. He has a stamp for the ones that were wrong.",
    "question": "What does he do with the clouds he is owed?",
    "do": "Buy a forecast that tells you truly what the region's weather will do for the next hour, and plan a drive around it.",
    "connects": [
@@ -415,8 +415,8 @@
   },
   {
    "name": "The Quarter-Mile Wash",
-   "see": "Fern Abbott's drying line, a quarter mile of sheets, with a wind that makes them all lean the same way. You see riders as shadows before you see riders.",
-   "question": "Whose is the shirt with eleven holes, all mended?",
+   "see": "Delia Rowntree's drying line, a quarter mile of sheets, with a wind that makes them all lean the same way. You see riders as shadows before you see riders.",
+   "question": "Whose is the shirt with ten holes, all mended?",
    "do": "Slip between the sheets to shake off anyone following you, or stand still and pick out a wanted man by his shadow.",
    "connects": [
     "Halfwater Junction",
@@ -479,8 +479,8 @@
   },
   {
    "name": "The Stovepipe Rooms",
-   "see": "A length of stovepipe sticking up out of flat ground, smoking. Beside it is a trapdoor and a bell. Below are three bunks and Odile Roy, who says you have let the weather in.",
-   "question": "Who has paid for the third bunk for eleven years and never used it?",
+   "see": "A length of stovepipe sticking up out of flat ground, smoking. Beside it is a trapdoor and a bell. Below are three bunks and Josette Roy, who says you have let the weather in.",
+   "question": "Who has paid for the third bunk for twelve years and never used it?",
    "do": "Sleep underground to wait out a storm, and trade a story with whoever has the other bunk. A good one raises your Telling.",
    "connects": [
     "Widow's Rest",
@@ -645,7 +645,7 @@
   },
   {
    "name": "The Smoke Ladder",
-   "see": "A lookout made of wagon tongues lashed end to end, with a seat at the top and Ulysses Fenn in it. There is a bell, a spyglass and a bucket on a string for his lunch.",
+   "see": "A lookout made of wagon tongues lashed end to end, with a seat at the top and Ulysses Crabb in it. There is a bell, a spyglass and a bucket on a string for his lunch.",
    "question": "Why does he write down one smoke every evening that nobody else can see?",
    "do": "Take a watch and call the direction of a real grass fire. An early call starts the bucket line for everyone in the region.",
    "connects": [
@@ -656,7 +656,7 @@
   },
   {
    "name": "The Long Horn",
-   "see": "A brass horn eleven paces long, propped on wagon wheels and pointing west. It was built to call one farmhand to dinner. Mice have the narrow end.",
+   "see": "A brass horn twelve paces long, propped on wagon wheels and pointing west. It was built to call one farmhand to dinner. Mice have the narrow end.",
    "question": "How far away was he?",
    "do": "Blow it in time with the ribbon. Your theme carries a very long way out here, and other players see and hear which direction it comes from.",
    "connects": [
@@ -751,7 +751,7 @@
   {
    "name": "The Chapel Deed",
    "where": "Under the lectern in the Church Without a Town.",
-   "found_by": "The hymn board shows 4, 11 and 2. Open the hymn book at those numbers and read the first word of each: Look, Beneath, Reading. The lectern has four screws and one of them is clean.",
+   "found_by": "The hymn board shows 4, 12 and 2. Open the hymn book at those numbers and read the first word of each: Look, Beneath, Reading. The lectern has four screws and one of them is clean.",
    "truth": "Hollis Cade filed the chapel separately from the town, to belong to anyone who needs it. That is why nobody could sell it. The deed gives the town's name as Amends.",
    "reward": "You may be married, buried or sheltered here free of charge, and the chapel becomes a place you can return to when you fall.",
    "connects": [
@@ -763,10 +763,10 @@
   },
   {
    "name": "The Blank Stall",
-   "where": "The last stall on the left in Tully's livery at Halter.",
-   "found_by": "Tully says good night to every horse by name. At the last stall he stops, touches his hat and says nothing. The stall is empty, the straw is fresh, and the nameplate has been polished blank.",
-   "truth": "The Horse With No Rider looked in once. Tully could not name it. He has kept a bed made up ever since, partly from manners and partly from pride.",
-   "reward": "Offer Tully a name for the plate. If he likes it he teaches you to read any horse's temper and past owners at a glance.",
+   "where": "The last stall on the left in Hames's livery at Halter.",
+   "found_by": "Hames says good night to every horse by name. At the last stall he stops, touches his hat and says nothing. The stall is empty, the straw is fresh, and the nameplate has been polished blank.",
+   "truth": "The Horse With No Rider looked in once. Hames could not name it. He has kept a bed made up ever since, partly from manners and partly from pride.",
+   "reward": "Offer Hames a name for the plate. If he likes it he teaches you to read any horse's temper and past owners at a glance.",
    "connects": [
     "Halter",
     "The Horse With No Rider"
@@ -969,8 +969,8 @@
   },
   {
    "name": "Who Lit The Mile",
-   "giver": "Augusta Tillery, chair of the Drovers' Table, Halter",
-   "hook": "Augusta wants a line for the Table's history: WHO LIT IT. She already has the line for who to blame. She wants it signed by somebody from outside.",
+   "giver": "Honoria Tillery, chair of the Drovers' Table, Halter",
+   "hook": "Honoria wants a line for the Table's history: WHO LIT IT. She already has the line for who to blame. She wants it signed by somebody from outside.",
    "turn": "Both families confess to you, separately, and each believes it was the only one. There never was a first fire. Hollis Cade had ridden through the smoke to warn them, and he let himself be blamed because it stopped the shooting.",
    "choice": "Clear Cade by name, and the Table loses face and some of its land. Write that both families lit it, and they must speak to each other. Or write that nobody knows, and the peace holds, on top of a lie.",
    "lives": [
@@ -1014,7 +1014,7 @@
    "giver": "Consuelo Vega, Halter",
    "hook": "Consuelo has sold the same horse six times. He is called Reasonable. He is fast, sound and handsome, and he keeps coming home. She wants him sold to someone who will stay sold to.",
    "turn": "He leaves any owner who lies about him. The last six said he was easy. The Halter Sweepstake is on Saturday, and three gamblers have asked you, privately, what sort of horse he is.",
-   "choice": "Tell the truth at the rail, lose your odds and keep the horse. Lie, collect, and run the race on foot from the second furlong. Or sell him to Old Tully, who will tell him the truth daily.",
+   "choice": "Tell the truth at the rail, lose your odds and keep the horse. Lie, collect, and run the race on foot from the second furlong. Or sell him to Old Hames, who will tell him the truth daily.",
    "lives": [
     "gambler",
     "drifter",
@@ -1029,10 +1029,10 @@
    "v1": false
   },
   {
-   "name": "Supper For Thirty-Nine",
+   "name": "Supper For Forty",
    "giver": "Dorcas Penny, by the Long Table",
    "hook": "Dorcas cannot ask for anything. She lays the table, looks up the road and clears it again. One evening there is a note under the salt in an older hand: IF I FORGET WHY, FEED THEM.",
-   "turn": "Coldwater has a row of graves with no names. You have a table with thirty-nine cards and the paymaster's. Twenty-two match. Eighteen do not match any grave, and nobody at Coldwater can say why. At the first match, Dorcas says the name before you do. Then she sits down, which she has not done in years.",
+   "turn": "Coldwater has a row of graves with no names. You have a table with forty cards. Twenty-two match. Eighteen do not match any grave, and nobody at Coldwater can say why. At the first match, Dorcas says the name before you do. Then she sits down, which she has not done in years.",
    "choice": "Read her every name and let her put the plates away. Cook the meal, fill the chairs with whoever will come, and make it a yearly supper. Or carry the twenty-two cards to Coldwater so the graves have names, and leave her one plate to wash.",
    "lives": [
     "storyteller",
@@ -1088,7 +1088,7 @@
   },
   {
    "name": "One Smoke Too Many",
-   "giver": "Ulysses Fenn, the Smoke Ladder",
+   "giver": "Ulysses Crabb, the Smoke Ladder",
    "hook": "Every evening at six Ulysses logs a smoke where there is nothing to burn. The Table wants to retire him for it. He asks you to ride out and tell him he's wrong.",
    "turn": "There is no fire. There is a smell of onions. From the top of the ladder at suppertime he has been watching the chimneys of a town that is not there. He counts them. Last month there were nine, and tonight there are six.",
    "choice": "Log it as weather, and he keeps his job and doubts his eyes. Tell the Table it is a town, and lose him the job but get it written down. Or carry wood to the chapel and light the stove at six each evening, so the count goes up by one that is real.",

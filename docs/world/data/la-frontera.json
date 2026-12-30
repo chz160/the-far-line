@@ -1,7 +1,7 @@
 {
  "name": "La Frontera",
  "summary": "A border country with two governments, one railway and two official times, both by decree. The Republic wants order. The Cimbra rising wants land returned. Both have good people and real crimes, and both have started selling things that were not theirs. The region asks what a cause is worth once nobody can say how it began. This is a draft: Mexican writers shape or replace it before it is built.",
- "approach": "By rail, late, because both armies stop every train to count it and neither will accept the other's count. The train slows for a rose-coloured water tower with curtains in its windows, and is counted again. A girl sells lemonade through the carriage window and tells you which side holds the capital today. By road, you come in from the Bonelight past the lime kilns, and arrive white to the knee. By the canyon, you come up Smuggler's Stair from the Territory, and nobody asks.",
+ "approach": "By rail, on time to the border and late after it, because both armies stop every train to count it and neither will accept the other's count. The train slows for a rose-coloured water tower with curtains in its windows, and is counted again. A girl sells lemonade through the carriage window and tells you which side holds the capital today. By road, you come in from the Bonelight past the lime kilns, and arrive white to the knee. By the canyon, you come up Smuggler's Stair from the Territory, and nobody asks.",
  "layout": "Five short roads, each eight stops long. The Lime Road runs from the Bonelight in the west to Santa Ceniza. The Quarrel Road climbs from there to Dos Campanas. The Shore Road circles the reservoir and its steeple. The Picket Line follows the loop railway east to El Descanso. The Goat Road goes up through the orchard hills, past the Dance Floor, and stops at the canyon. Across the canyon is the Territory. The reservoir sits in the middle, so the steeple can be seen from every road and used to find your way.",
  "history": "Twenty-six years ago an estate was building a bridge here. A cimbra is the timber frame that holds up an arch until the last stone is in. The estate had hired the timber by the day and pulled it out four days early to save the money. The arch fell and nine masons died. Their families lived in estate houses and were told to leave them. Amparo Siles, a mason's widow, read the timber bill aloud in the plaza of Santa Ceniza. That was the start of the Cimbra rising. The Republic came in to restore order, and did restore some. It built a dam, a hospital and a school, and drowned the village of Las Orillas to do it. The capital has changed hands fourteen times. The rising's slogan is still 'Four days'. Most of the people who shout it think it is how long the war was meant to last. The land has older claims on it than either side's. [Nations: to be created with Native writers]",
  "forgetting": "A revolution is lost when people forget why it began. Here it goes in order: first the reason, then the date, then the names, and the anger last. Soldiers on both sides give different causes and none of them mentions a bridge. The Hush shows as slogans with a word missing, flags whose stripes nobody can explain, and marching songs where a whole company hums the second verse. The Railway's buyers know this. A name is cheaper once nobody can say what it was for.",
@@ -81,7 +81,7 @@
    "people": [
     "Octavio Berrún, the Republic's prefect, who built the hospital and cannot sleep near the reservoir",
     "Ximena Toral, a printer who sets type for the Cimbra by night and government notices by day, and corrects the spelling in both",
-    "Wu Shulan, pigment dealer, who sells rose and turquoise at the same price and has never been asked for any other colour",
+    "Peng Shulan, pigment dealer, who sells rose and turquoise at the same price and has never been asked for any other colour",
     "Sterling Haddon, the Railway's buyer, who learns everybody's children's names and means it kindly",
     "Nico, nine, who carries Lupe's ladder and can tell you what colour any house was under any year"
    ],
@@ -91,7 +91,7 @@
     "ruin": "The arcade is a row of arches with no roof. Fallen plaster shows fourteen colours in section, and under them a fresco of a bridge. The statue's plinth is still there with a bucket on it.",
     "gone": "The benches, Lupe's paint shed and the Wall of Names are left. The Colonel still locks the plaza gate at night. There is no fence on either side of it."
    },
-   "revive": "Players bring lime from the kilns, pigment from Wu Shulan and timber for the arcade, then vote in a small ballot box on the colour. The plaza keeps the winning colour, and the losing one stays on the shutters. If the fresco was found while the town was a ruin, it can be left uncovered. Santa Ceniza then has one wall that neither side may paint, and shopkeepers there will tell you what 'Four days' means.",
+   "revive": "Players bring lime from the kilns, pigment from Peng Shulan and timber for the arcade, then vote in a small ballot box on the colour. The plaza keeps the winning colour, and the losing one stays on the shutters. If the fresco was found while the town was a ruin, it can be left uncovered. Santa Ceniza then has one wall that neither side may paint, and shopkeepers there will tell you what 'Four days' means.",
    "connects": [
     "Wall of Names",
     "Dos Campanas",
@@ -250,9 +250,9 @@
   },
   {
    "name": "Cannon Orchard",
-   "see": "Apricot trees in rows, each grown up through the barrel or carriage of an old field gun. The fruit is excellent. Pickers hang their hats on the elevating screws. Eleven of the trees have no gun.",
+   "see": "Apricot trees in rows, each grown up through the barrel or carriage of an old field gun. The fruit is excellent. Pickers hang their hats on the elevating screws. Thirteen of the trees have no gun.",
    "question": "What battle was this?",
-   "answer": "It was not one. Both sides list it as a victory. Most of the gunners on each side were seasonal fruit pickers who knew each other from the harvest. Eleven people were killed in the first ten minutes. Then the gun crews stopped, buried the guns muzzle up and planted them. The eleven bare trees are the graves. The generals were told that the ground was too soft.",
+   "answer": "It was not one. Both sides list it as a victory. Most of the gunners on each side were seasonal fruit pickers who knew each other from the harvest. Thirteen people were killed in the first ten minutes. Then the gun crews stopped, buried the guns muzzle up and planted them. The thirteen bare trees are the graves. The generals were told that the ground was too soft.",
    "connects": [
     "Santa Ceniza",
     "The Armoured Engine",
@@ -360,9 +360,9 @@
    "v1": false
   },
   {
-   "name": "Eleven Governors",
+   "name": "Twelve Governors",
    "see": "A crate of stone heads beside the Lime Road gate. The statue in the plaza has a screw thread in its neck. The heads are numbered, and several share a nose.",
-   "question": "Why do the numbers go up to twelve?",
+   "question": "Why do the numbers go up to thirteen?",
    "do": "Carry a head to the plaza and screw it on. The market gossips about the new governor until somebody changes it.",
    "connects": [
     "Santa Ceniza"
@@ -538,7 +538,7 @@
   },
   {
    "name": "The Four-Ten Colony",
-   "see": "A small platform where sixteen people are waiting for the 4:10. They have curtains, hens and a mayor. The 4:10 has been due for six years.",
+   "see": "A small platform where sixteen people are waiting for the 4:10. They have curtains, hens and a mayor. The Railway struck the 4:10 from its timetable six years ago and told everyone but them.",
    "question": "What if it comes?",
    "do": "Trade for hens' eggs and carry their letters up the line. They will save your place in the queue.",
    "connects": [
@@ -625,7 +625,7 @@
   },
   {
    "name": "Chairs in the Shade",
-   "see": "Eleven kitchen chairs under eleven trees, none of them matching. A woman moves each into the shade as the sun goes round. She does not sit.",
+   "see": "Thirteen kitchen chairs under thirteen trees, none of them matching. A woman moves each into the shade as the sun goes round. She does not sit.",
    "question": "Why does she never sit?",
    "do": "Move the chairs with her for an afternoon. She says one thing about each person. You can carry those lines to a stonecutter.",
    "connects": [
@@ -772,14 +772,14 @@
    "v1": false
   },
   {
-   "name": "The Twelfth Head",
+   "name": "The Thirteenth Head",
    "where": "Bricked into the base of the plinth at Santa Ceniza.",
-   "found_by": "The crate holds eleven heads and the numbers run to twelve. The neck of the statue is threaded left-handed, and none of the eleven quite fits. The brick with no paint on it is the newest in the plaza.",
+   "found_by": "The crate holds twelve heads and the numbers run to thirteen. The neck of the statue is threaded left-handed, and none of the twelve quite fits. The brick with no paint on it is the newest in the plaza.",
    "truth": "The statue was made for a woman, Amparo Siles, who read out the timber bill. The face has been wearing smooth in the dark. Every government since has reused her body and altered the coat.",
    "reward": "The head. Fit it, and for a day people in the plaza stop and nearly remember. Telling and Building skill.",
    "connects": [
     "Santa Ceniza",
-    "Eleven Governors"
+    "Twelve Governors"
    ],
    "v1": false
   },
@@ -799,7 +799,7 @@
    "name": "The Round Letter",
    "where": "In a plugged gun barrel in the third row of the Cannon Orchard.",
    "found_by": "One tree grows beside its gun and not through it. That muzzle has a wooden stopper carved like an apricot. Pickers touch it for luck and cannot say why.",
-   "truth": "It is the gunners' refusal, signed by both sides. The names are written in a ring so that nobody can be called first. There are eighty-eight, and eleven more are added in the middle in another hand.",
+   "truth": "It is the gunners' refusal, signed by both sides. The names are written in a ring so that nobody can be called first. There are eighty-eight, and thirteen more are added in the middle in another hand.",
    "reward": "The letter. Any surname in it opens a door in the hill farms. Gunsmithing skill from the stopper's fit.",
    "connects": [
     "Cannon Orchard",
@@ -890,7 +890,7 @@
    "connects": [
     "The Plate Wall",
     "The Photographer",
-    "The Twelfth Head"
+    "The Thirteenth Head"
    ],
    "v1": false
   }
@@ -910,7 +910,7 @@
     "Santa Ceniza",
     "Dos Campanas",
     "The Folding Court",
-    "Eleven Governors",
+    "Twelve Governors",
     "The Tellers"
    ],
    "solo": "All of it can be done alone. The witnesses are old, sit still and like company.",
@@ -958,7 +958,7 @@
   {
    "name": "A Head for the Plaza",
    "giver": "Colonel Paz Arriaga, Santa Ceniza",
-   "hook": "Both sides are sending an envoy to the festival, and each expects to see its own governor on the statue. The Colonel has eleven heads, one body and two hours. She asks if you are good with your hands.",
+   "hook": "Both sides are sending an envoy to the festival, and each expects to see its own governor on the statue. The Colonel has twelve heads, one body and two hours. She asks if you are good with your hands.",
    "turn": "The envoys arrive together. Each praises the statue warmly before looking up. Neither can say which governor it is, and each quietly asks you.",
    "choice": "Tell each envoy it is theirs, tell both it is the other's, or leave the neck bare and say it is waiting for someone. Leave it bare, and the plinth collects flowers and questions. Fill it, and that governor turns up in schoolbooks with your invented history.",
    "lives": [
@@ -968,7 +968,7 @@
    ],
    "places": [
     "Santa Ceniza",
-    "Eleven Governors",
+    "Twelve Governors",
     "Abad's Kilns"
    ],
    "solo": "One person can lift a head with the plaza's winch. Nico holds the ladder and gives opinions.",
@@ -998,7 +998,7 @@
    "name": "Forty Trumpets",
    "giver": "Delfina Osorio, on the Shore Road",
    "hook": "Delfina has forty crates to move down the canyon by Friday. The paperwork says trumpets. She winks. The price is very good for trumpets.",
-   "turn": "They are trumpets. They were bought for a school band by a man who used the last of a village's money. The crates marked 'fish' at the siding were the rifles. The carter saw the mistake at the school gate, and those have gone down an old lime kiln.",
+   "turn": "They are trumpets. They were bought for a school band by a man who used the last of a village's money. The rifles were some of the crates marked 'fish' at the siding, sent to the school by mistake. The carter saw what they were at the school gate and put them down an old lime kiln. The rest are still in the wagon.",
    "choice": "Get the rifles out and swap them back, which means carrying them through two patrols. Or leave the rifles in the kiln, which is lit on Monday, deliver the trumpets to the school and tell the buyer why. Swap, and you are trusted with worse cargo. Leave them, and the school gets its band, and a player can later hear it.",
    "lives": [
     "outlaw",
