@@ -1,6 +1,6 @@
 # Version 1 scope
 
-What "v1" means. Draft: numbers and choices marked *owner* need the owner's yes.
+What "v1" means. Draft: numbers and choices marked *owner* need the owner's yes. Choices behind it are in [DECISIONS.md](DECISIONS.md).
 
 ## In one sentence
 A free browser MMO, comfortable on a phone, where players live a western life across two regions and the lawless road between them, fight three-way standoffs, and keep fading towns alive by visiting, rebuilding and telling stories about them.
@@ -14,9 +14,9 @@ A free browser MMO, comfortable on a phone, where players live a western life ac
 ## Content
 | Area | v1 amount |
 |---|---|
-| Regions | Mudwater Hills and the Dollars Desert in full, and a slice of the Territory |
+| Regions | Mudwater Hills and the Bonelight in full, and a slice of the Territory |
 | Towns | 8: Mudwater, Last Pan, Assay; San Perdido, Mercy, Two Graves; Truce and Lastly |
-| Landmarks | 15: 12 in the two regions; the Shortcut, Wreck of the Number Nine and Wanted Wall |
+| Landmarks | 15: 12 in the two regions; the Shortcut, Wreck of the Noon Express and Wanted Wall |
 | Stops | 92: 40 + 40 + 12 |
 | Secrets | 34: 15 + 15 + 4 |
 | Main story | Act 1 complete, 8 chapters, 5 to 7 hours, playable alone |
@@ -44,14 +44,16 @@ Accounts and characters; zones with handoff and copies; quests; skills; items, t
 | Must feel alive with | 10 |
 | In one zone copy | 60 |
 | Frame rate | 60 target, 30 floor, on a mid-range phone |
-| First load | Under 10 MB compressed to walk in the first town |
-| Running cost | A monthly ceiling, alarmed *(owner sets the figure)* |
+| First load | Under 6 MB compressed to walk in the first town |
+| Running cost | A monthly ceiling, alarmed *(owner sets the figure)*. Estimates: about $30 at 10 online all month, $125 to $306 at 300, $402 to $1,007 at 1,000 |
+| Who and where | 16 and over, United States first *(owner)* |
 
 ## Not in v1
 Payments, shops for real money or paid membership; app stores; the other six regions; Acts 2 and 3; player-owned land and housing; posse wars over territory; raids; seasons; voice chat; free-form player building; languages other than English, though text must be ready to translate; controllers.
 
 ## Rules that do not bend
 - The server decides every result. The client only asks.
+- Standoffs cost nothing to enter and pay only fame.
 - No real money, and nothing with money value, can be won, lost or bought in v1. Card games use game money only.
 - The main story never disappears.
 - Everything heard is also seen, and the reverse.

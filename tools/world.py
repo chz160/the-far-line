@@ -7,8 +7,8 @@
 import json, pathlib, re, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'docs/world/data'
-SLUGS = ['mudwater-hills', 'big-grass', 'dollars-desert', 'la-frontera', 'white-pass', 'dry-gulch', 'the-hollow', 'the-far-line', 'the-territory']
-V1 = {'mudwater-hills': (3, 6, 40, 15, 10), 'dollars-desert': (3, 6, 40, 15, 10), 'the-territory': (2, 3, 12, 4, 4)}
+SLUGS = ['mudwater-hills', 'big-grass', 'the-bonelight', 'la-frontera', 'white-pass', 'dry-gulch', 'the-hollow', 'the-far-line', 'the-territory']
+V1 = {'mudwater-hills': (3, 6, 40, 15, 10), 'the-bonelight': (3, 6, 40, 15, 10), 'the-territory': (2, 3, 12, 4, 4)}
 KINDS = {'towns': 3, 'landmarks': 6, 'stops': 40, 'secrets': 15, 'quests': 10}
 NEED = {
     'towns': ['name', 'pitch', 'layout', 'services', 'keepers', 'people', 'fade', 'revive', 'connects', 'v1'],
@@ -30,7 +30,7 @@ def spine():
     return {'Harrow', 'The Quiet Engine', 'Cornelius Thrale', 'Adeline', 'The Hush', 'The Meridian & Far Railway', 'The Tellers', 'The Long Memory',
             'The Unlisted', 'The Assay Company', "The Drovers' Table", 'The Devil', 'The Photographer', 'The Salesman', 'The Horse With No Rider',
             "The Boy With Tomorrow's Paper", 'Main story', *[json.loads((DATA / f'{s}.json').read_text())['name'] for s in SLUGS if (DATA / f'{s}.json').exists()],
-            'Mudwater Hills', 'Big Grass', 'The Dollars Desert', 'La Frontera', 'White Pass', 'Dry Gulch', 'The Hollow', 'The Far Line', 'The Territory'}
+            'Mudwater Hills', 'Big Grass', 'The Bonelight', 'La Frontera', 'White Pass', 'Dry Gulch', 'The Hollow', 'The Far Line', 'The Territory'}
 
 def check(only=None):
     w, bad = load(), []

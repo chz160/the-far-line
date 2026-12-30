@@ -84,19 +84,19 @@ Open range, long days and old grudges over water.
 | Town | What it is | Keepers |
 |---|---|---|
 | **Halter** | The cattle market, where the auction never quite stops. | Bess Corrigan, the auctioneer; Old Tully, who can name any horse |
-| **Sweetwater Junction** | Two rail lines, one well and two families who both own it. | Abel Marsh and Ruth Dunn, rival well-keepers; Pim, the signal boy who never seems to age |
+| **Halfwater Junction** | Two rail lines, one well and two families who both own it. | Abel Marsh and Ruth Dunn, rival well-keepers; Pim, the signal boy who never seems to age |
 | **Fencepost** | The last town before the wire ends. | Ansel Reed, who mends the fence each morning; his dog |
 
 | Landmark | What you see | The question | Connects to |
 |---|---|---|---|
 | **The Bone Corral** | A pen built from cattle ribs | What was it built to hold? | Fencepost |
-| **Lonesome Windmill** | A windmill turning with no wind | What is it pumping? | Sweetwater Junction |
+| **Lonesome Windmill** | A windmill turning with no wind | What is it pumping? | Halfwater Junction |
 | **The Long Table** | A dinner table set for forty in open grass | Who is late? | Coldwater |
 | **Thunder Hollow** | A dip where hoofbeats echo from nowhere | Which herd is it? | Halter |
 | **The Burnt Mile** | A black strip where nothing regrows | Who lit it? | The range war quests |
 | **Church Without a Town** | A white chapel, alone | Where did its town go? | Saint Nobody |
 
-## 3. The Dollars Desert
+## 3. The Bonelight
 
 Heat, silence and close-ups. Three people want the same grave.
 
@@ -108,7 +108,7 @@ Heat, silence and close-ups. Three people want the same grave.
 
 | Town | What it is | Keepers |
 |---|---|---|
-| **San Perdido** | A bounty town of white walls and closed shutters. | Inés Calavera, bell-ringer; Brother Tomás, who hears confessions and sells them |
+| **San Perdido** | A bounty town of white walls and closed shutters. | Inés Carrizo, bell-ringer; Brother Tomás, who hears confessions and sells them |
 | **Mercy** | A well, a hotel and a judge who has never once been appealed. | Judge Amity Crane; Dell, the hotel clerk who recalls every guest |
 | **Two Graves** | A crossroads named for a promise. | Sexton Vale, who tends the great graveyard; a widow waiting on the second grave |
 
@@ -185,7 +185,7 @@ The comic country. Animals talk, bandits are useless, and somebody is stealing t
 |---|---|---|
 | **Dry Gulch** | A theatre town of crows, badgers and one very tired mule. | Clementine, a mule who has run every show for thirty years; Deputy Biscuit, a prairie dog afraid of holes |
 | **Slowly** | A settlement on the back of something that takes a year to cross the valley. | Gramma Oakum, a badger who steers; a hen who sells maps that go out of date |
-| **Plumb Broke** | A bank town with no money. | Mr. Pinch, a pack rat banker; the bank's only robber, who is on staff |
+| **Plumb Broke** | A bank town with no money. | Mr. Tuttle, a pack rat banker; the bank's only robber, who is on staff |
 
 | Landmark | What you see | The question | Connects to |
 |---|---|---|---|
@@ -216,7 +216,7 @@ Swamp and pinewood where the dead keep their appointments.
 |---|---|---|---|
 | **The Devil's Card Table** | A poker table in a clearing | What did the last winner lose? | The Devil, a rare visitor |
 | **Upside-Down House** | A house hanging from its own roots | Who is still home? | Candlewick |
-| **The Ghost Cavalry Road** | Hoofprints that fill with water | What order are they still following? | Thunder Hollow |
+| **The Warning Road** | Hoofprints that fill with water | What order are they still following? | Thunder Hollow |
 | **The Talking Well** | It answers in the voices of people you've met | Is it remembering, or listening? | Saint Nobody |
 | **Hangman's Garden** | White flowers grown over a pulled-down scaffold | Who tends it, and for whom? | Gallows Bridge |
 | **The Sunken Stage** | A flooded opera house | Who is the audience? | The Storyteller quests |
@@ -233,7 +233,7 @@ The railroad runs on past the map, to where forgotten things go.
 
 | Town | What it is | Keepers |
 |---|---|---|
-| **Terminus** | A station with a departures board and no arrivals. | The Stationmaster, who has every ticket but yours; Pim, older here than in Sweetwater Junction |
+| **Terminus** | A station with a departures board and no arrivals. | The Stationmaster, who has every ticket but yours; Pim, older here than in Halfwater Junction |
 | **Erstwhile** | A town assembled from pieces of vanished ones. | Mrs. Before, who remembers streets that never existed; a tailor who mends signs |
 | **Hearsay** | A camp that exists only while someone is talking. | Two old liars, Cobb and Finch, who take turns sleeping |
 
@@ -265,7 +265,7 @@ No law, the best loot, and the short way to everywhere.
 | Landmark | What you see | The question | Connects to |
 |---|---|---|---|
 | **The Shortcut** | A canyon that halves any journey | Why does nobody say what is in the middle? | Every trade route |
-| **Wreck of the Number Nine** | A derailed train, still being looted | What was in the sealed car? | Terminus |
+| **Wreck of the Noon Express** | A derailed train, still being looted | What was in the sealed car? | Terminus |
 | **Buzzard Court** | Stone seats around a pit | Who judges outlaws? | Mercy |
 | **The Counting House** | A bank with its vault blown open | Why is the door still locked? | Paymaster's Rock |
 | **Wanted Wall** | A cliff covered in posters | Which is the oldest? | The bounty board |
@@ -273,7 +273,7 @@ No law, the best loot, and the short way to everywhere.
 
 ## Threads that cross regions
 
-- **Pim** is a boy at Sweetwater Junction and an old man at Terminus.
+- **Pim** is a boy at Halfwater Junction and an old man at Terminus.
 - **The Hand** and **The Big Boot** suggest something enormous once walked here.
 - **The missing river** links the Stranded Riverboat, the Drowned Church and Gallows Ferry.
 - **The two stages**, the Prop Yard and the Sunken Stage, are the same theatre.

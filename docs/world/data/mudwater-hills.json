@@ -1,0 +1,1118 @@
+{
+ "name": "Mudwater Hills",
+ "summary": "A wet valley of mines, mills and company scales, run by people you would lend a shovel but not a dollar. Everyone starts here, and by supper everyone owes somebody. It teaches work, debt, cards, grit and the first standoff. Then it lets you notice that nobody on the train remembers where they got on.",
+ "approach": "By rail, on the day train, which stops at Mudwater for nine minutes and never ten. You see the Leaning Headframe before you see the town. Then you smell wet pine and lamp oil, and hear a piano with one bad key. The platform ends two planks short, so the first thing anyone does here is step in mud.",
+ "layout": "One valley with the River Umber down the middle. Mudwater sits at the low end by the rails. Last Pan is at the high end, Assay on the far bank. Five trails join them, with a stop about every 30 seconds. The Plank Walk runs from Mudwater over Gallows Bridge to Assay: the Boot Bank, Perpetua's Cold Forge, the Apology Fence, Nine-Fourteen Tank, the Left Luggage Shed, Slack Banjo Porch, the Goose at Plank Nine, the Piano in the Ditch. The Lamp Road climbs from Mudwater to Last Pan, the Leaning Headframe and the Bottomless Claim: the Optimist's Milestones, the Canary Retirement, Knock Back Adit, Shovel Fence, the Bean Truce, the Three-Legged Mill, Oil Ring Steps, Shortchange Ledge. The Tally Road follows the river from Assay past the Stuck Dredge: Fair Weight Toll, the Scrip Kiln, Blank Row, Mott's Eel Line, the Drowned Ladder, the Warm Bench, Magpie Court, the Duck Ponds. The High Cut goes over the ridge from Last Pan to the Key Oak: the Butter Crack, Splinter Flume, the Stump Parliament, the Blue Coat Line, Two Mule Ledge, the Fogwright's Cabin, the Lock Shop With No Doors, the Rod Field. The Low Road leaves Mudwater for Paymaster's Rock and the Territory: the Second-to-Last Drink, the Stake Thicket, Short Paces, the Sleeping Wagon, Fipple Grave, Pole Forty-Two, the Slow Checkers, Turnback Post. From Turnback Post the road runs on to Truce.",
+ "history": "This valley was somebody's home long before the mines, and it still is. [Nations: to be created with Native writers]. The boom began when a cook washing pots in the Umber found colour in the pan and kept quiet for nearly an hour. Last Pan went up in a week. The Assay Company came next, with scales, and the Meridian & Far Railway after that, with a timetable. Mudwater grew where the rails met the mud because nobody could push a wagon any further. The gold thinned. The debts did not. One winter Mudwater hanged a man for stealing a horse, and in the morning the horse walked home. The town took its scaffold down and built a bridge with it.",
+ "forgetting": "New arrivals can't remember which town they left. They pat their pockets, find a ticket stamped HARROW, and change the subject. Locals are used to it. Odessa Pike asks for a name and never for a place. Further out it shows in small ways: number plates gone smooth, an echo that comes back a word short, a luggage shed with more trunks than there were ever passengers.",
+ "dangers": [
+  "Claim jumpers, who work in threes and argue about shares while fighting",
+  "Cave-ins, which creak twice first, with dust falling on the side that will go",
+  "Bad air in old adits. The canary stops before you do",
+  "The Umber in flood, brown and quick, carrying timber",
+  "Bears on the High Cut, interested in butter",
+  "Debt. Miss three payments and a polite man comes to count your chairs"
+ ],
+ "animals": [
+  "Pit mules that will not walk under a new beam until they have sniffed it",
+  "Ridge ponies, short and sure-footed, the first horse most players can afford",
+  "Black bears",
+  "Magpies that prefer brass to silver",
+  "Eels",
+  "Retired canaries",
+  "Ducks stained three colours by the settling ponds",
+  "One goose"
+ ],
+ "goods": [
+  "Gold dust, usually less than you were told",
+  "Pyrite, sold honestly as pyrite in one shop only",
+  "Pine timber and pit props",
+  "Lamp oil",
+  "Shovels",
+  "Smoked eel",
+  "Company scrip, good at Assay and accepted with a sigh elsewhere",
+  "Ochre and slate-blue dye"
+ ],
+ "weather": "Rain most mornings, thin sun by noon, fog in the river bends at dusk. A heavy rain raises the Umber, closes the low ford and washes new gold into the gravel. Dry lightning on the ridge comes about once a week. Every change is seen before it matters: the ridge goes dark, the mules turn round, the lamps come out.",
+ "palette": [
+  "Ochre mud #B5762A",
+  "Wet timber #4A3527",
+  "Lamplight #F2B84B",
+  "Umber river #6E4A2A",
+  "Slate rain #5C6B73"
+ ],
+ "music": "All motifs are original. The base is 84 bpm in D minor, played on a slack-tuned banjo, a saloon upright with one dead key, and a hammer on a rail for the beat. The main motif is six notes: it climbs a third, thinks about it, and slides back a half step flat of where it began. Last Pan plays it in D major, a little too fast, at 96 bpm, and never reaches the last note. Assay plays it on clipped strings and a small bell, square on the beat and very slightly flat. Fights add a stamped boot and a bass drum at 126 bpm. On the Low Road the instruments leave one at a time until there is only the banjo and your own whistle. Harrow's tune, five notes with the fourth missing, can hide inside any of these. The dead piano key falls where the missing note would be, and the ribbon shows it as a gap.",
+ "phrases": [
+  "\"The vein is close.\" It means no.",
+  "\"Put it in the book.\" Said of any debt, favour or insult.",
+  "\"Company ounce.\" Anything a bit less than promised.",
+  "\"He's owed a horse.\" Said of someone wrongly blamed.",
+  "\"Mind the last two planks.\" Goodbye, and good luck."
+ ],
+ "towns": [
+  {
+   "name": "Mudwater",
+   "pitch": "The main hub and railhead market. It is a street, a station and forty people selling each other the same mule. Everything is for sale and most of it is already pledged to somebody. It never fades below Quiet.",
+   "layout": "One wide street of mud with plank walks down both sides, running from the station to Gallows Bridge. Pike's saloon faces the platform. Next to it are the feed store, with *The Long Memory* printing upstairs, and Fry's jail, which has two cells and a piano. The market fills the middle of the street on barrels and doors, since nothing else stays above the mud. Lull's parlour is across the bridge, where it is quiet. The gun lane, the stable and the boarding house are behind the saloon.",
+   "services": [
+    "Bank and lockers at the station",
+    "Player market and hired stalls",
+    "Pike's saloon: cards, breakfast, debt book, practice standoffs",
+    "Gunsmith bench",
+    "Stable and first horse",
+    "Jail and bounty board",
+    "The Long Memory's office: records, songs, notices",
+    "Undertaker: epitaphs and grave plots",
+    "Railway platform to San Perdido"
+   ],
+   "keepers": [
+    {
+     "name": "Odessa Pike",
+     "role": "saloon-keeper, and supplier to both sides of every feud",
+     "wants": "She wants every feud to stay below shooting, where it is profitable.",
+     "secret": "She forgives most debts and writes them in anyway, because people who owe her come back and people who don't might drift off and be forgotten.",
+     "says": "That's one breakfast, one plate, and one opinion I didn't order."
+    },
+    {
+     "name": "Mr. Lull",
+     "role": "undertaker, always measuring",
+     "wants": "He wants everybody measured in good time and buried under the right name.",
+     "secret": "He knows no first name for himself, and he has left a space for it on his own stone.",
+     "says": "No hurry at all. Five foot nine?"
+    }
+   ],
+   "people": [
+    "Marshal Gideon Fry, who has two cells, no deputy, and a tuning fork he says is for prisoners",
+    "Zenobia Tull, editor of The Long Memory, who corrects the menu at Pike's in pencil",
+    "Kit Leung, who owns the feed store and rents Zenobia the upstairs in exchange for the crossword",
+    "Isaac Loftus, who took over Perpetua Goss's forge and will not take over her cakes",
+    "Mabel Barlow, pig farmer, who has not spoken to a Strand in nine years except to shout"
+   ],
+   "fade": {
+    "quiet": "Half the barrels in the market are gone and the mud has started to grow grass. Pike's plays cards with two tables instead of six. The train still stops, and Odessa stands on the platform to be asked for something. This is as low as Mudwater goes.",
+    "dilapidated": "Never reached as a town. Single buildings can get here: the boarding house loses its porch, the gun lane roofs sag, and claim jumpers sleep in the stable. The street around them stays open.",
+    "ruin": "Never reached as a town. A neglected building behind the saloon can fall to its chimney, which shows a cellar full of unpaid bills. Odessa puts a table there and calls it outdoor seating. The scaffold footings beside it are left clear. Mr. Lull keeps a chair by them, and nobody else uses it.",
+    "gone": "Never happens. Too many people owe money here. If a back lane building goes entirely, its plot keeps a peg with the owner's name on it so that it can be put back."
+   },
+   "revive": "Players trade in the street, sit at the tables, take jobs from the board and haul timber for the plank walks. Each filled stall lays another plank. Whoever does most chooses what the street is known for that month: guns, cards, horses or print. The sign over the platform is repainted to say so, and the walks run further each time, though the last two planks are always missing.",
+   "connects": [
+    "Gallows Bridge",
+    "Last Pan",
+    "Assay",
+    "San Perdido",
+    "Harrow",
+    "The Long Memory"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Last Pan",
+   "pitch": "A played-out gold camp that insists the next vein is close. The population is recorded on a slate as 'temporary'. Some of them have been temporary for eleven years.",
+   "layout": "Tents and half-cabins on steps cut into a gravel slope, with a flume running down the middle where a street would be. June's shovel shop is at the bottom, where you arrive hopeful. Hob's claim is at the top, where you find out. In between are the wash tables, a one-pan bakery, a claims slate and a bench facing uphill for people having a think.",
+   "services": [
+    "Shovel shop: tools and repairs",
+    "Panning tables and claim rental",
+    "Claims slate",
+    "One-pan bakery",
+    "Bunk tent",
+    "Prop yard for mine timber",
+    "Hob's free advice"
+   ],
+   "keepers": [
+    {
+     "name": "Hob Tansy",
+     "role": "miner, still digging",
+     "wants": "He wants the next vein, and to be the one who tells June about it.",
+     "secret": "He has known for years that she salts his claim, and he tips the dust back into her till each morning.",
+     "says": "Smell that? That's nearly it."
+    },
+    {
+     "name": "June Tansy",
+     "role": "shovel-seller, and his wife",
+     "wants": "She wants Hob to stop, but not on a day when he is sad.",
+     "secret": "She salts his claim with gold dust, and she has twice packed a bag to leave and unpacked it.",
+     "says": "Two dollars. Two-fifty if you tell me it's for gold."
+    }
+   ],
+   "people": [
+    "Tabitha Fitch, who keeps retired canaries down the road and comes in for seed and arguments",
+    "Osgood Lamb, baker, who owns one pan and has turned down offers for it",
+    "Cyrus Bly, claims clerk, who rubs out the slate each spring and reads every name aloud first",
+    "Nell Eades, who sorts the post and keeps one shelf for a father who went into the hill"
+   ],
+   "fade": {
+    "quiet": "The bakery opens one day in three. Claims on the slate have been rubbed out and nobody has chalked new ones. Hob says it is nice to have the elbow room.",
+    "dilapidated": "Tents have rotted to their ropes. The flume leaks and has made an ice-cold pond where the wash tables were. Claim jumpers dig under the bunk tent because it is out of the rain.",
+    "ruin": "Stone hearths stand on steps that lead nowhere. June has stacked the unsold shovels along the line of the old street, so you can still tell where it went. The slope has slipped and shows older diggings underneath.",
+    "gone": "A gravel hill, a shovel shop and a lamp moving about at the top. The two of them shout the news to each other at suppertime. The claims slate is propped against June's door with one line on it: BACK SOON."
+   },
+   "revive": "Players rent claims, prop tunnels and carry timber up for the flume. When water runs the whole length again, tents become cabins. The town takes its new trade from whatever players dug most: a gravel works, a lamp-oil press, a dye yard. Hob announces that this proves the gold is close. Each revival adds one more step to the slope, and the first name on the new slate is the player who did the most lifting.",
+   "connects": [
+    "The Bottomless Claim",
+    "The Leaning Headframe",
+    "Mudwater",
+    "The Round Yard"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Assay",
+   "pitch": "A tidy company town where every scale is slightly wrong. The lawns are measured. The whistle blows for starting, stopping and enjoying lunch.",
+   "layout": "A square grid on the only level ground in the valley. The scale hall is in the middle with a brass balance twelve feet high. The company store, the office and the bank face it on three sides. The fourth side is the river wharf. Behind the office is the privy where Whitlow does his talking, and below the wharf are the boiler room and the path to the Stuck Dredge. Curtains must be closed by nine.",
+   "services": [
+    "Public scales and ore buyer",
+    "Company store, scrip only",
+    "Bank with a good safe",
+    "Contracts board: hauling and guard work",
+    "Tool room: precise gun parts",
+    "Company doctor on Tuesdays",
+    "River wharf"
+   ],
+   "keepers": [
+    {
+     "name": "Clerk Whitlow",
+     "role": "weights clerk, who keeps two ledgers",
+     "wants": "He wants to be asked the right question under oath.",
+     "secret": "His second ledger records how much the master weights have lost, and he hides it in a drawer marked SECOND LEDGER.",
+     "says": "I am sixty-one per cent sure we are being watched."
+    },
+    {
+     "name": "Ephraim Stroud",
+     "role": "night watchman, seen by nobody in daylight",
+     "wants": "He wants to put every blank nameplate from the river back where it came from.",
+     "secret": "The company listed him dead by mistake six years ago, and he stays out of the morning roll call so that nobody has to correct it.",
+     "says": "Evening. You didn't see me, and I'd call that good manners."
+    }
+   ],
+   "people": [
+    "Superintendent Beatrice Lorne, who believes in the company and checks her own flour at home",
+    "Dr. Cordelia Vane, company doctor, who sells tonic from a stuck wagon the other six days",
+    "Rosa Mott, who sells smoked eel at the wharf and will not be paid in scrip",
+    "Abner Teale, whistle man, who has never once been late and is tired of being congratulated"
+   ],
+   "fade": {
+    "quiet": "The lawns are still cut but the store shelves hold one tin each, spaced out to look like more. The whistle blows for a shift of nine people.",
+    "dilapidated": "Weeds stand in a perfect grid. Doors hang open on Blank Row and robbers use the bank as a bank. Whitlow still weighs an empty pan each morning and writes down the result.",
+    "ruin": "The great balance leans in a hall with no roof, one pan full of rain. The office wall has come down, so anyone can read thirty years of complaints. The wharf path is open to people who should not be on it.",
+    "gone": "A small office with a clerk in it, a boiler room with a lamp in the window after dark, and a square of level ground. Grass still grows in straight lines. Whitlow and Stroud leave each other notes and have never compared handwriting."
+   },
+   "revive": "Players bring ore, take hauling contracts and rebuild the wharf and store. When it returns, the player who did the most sits on a board of five townspeople who decide how it is run: company store, shared store, or open market. The lawns come back either way. After each revival one more sign is hand-painted instead of stamped, and the scale hall hangs a card that states the error in ounces.",
+   "connects": [
+    "The Stuck Dredge",
+    "Gallows Bridge",
+    "Harrow",
+    "The Assay Company"
+   ],
+   "v1": true
+  }
+ ],
+ "landmarks": [
+  {
+   "name": "The Leaning Headframe",
+   "see": "A mine tower ninety feet high, tilted over the valley like a man trying to hear. The wheel at the top still turns when it rains. You can see it from the train, and from every trail except one. Surveyors have wedged it, roped it and written to it.",
+   "question": "What is it leaning away from?",
+   "answer": "The Bottomless Claim, half a mile behind it. The footings are sound. It has moved a little further each time a town on the loop has gone, and it has never moved back. Climb it at dusk and every lamp in the valley can be counted.",
+   "connects": [
+    "The Bottomless Claim",
+    "Last Pan",
+    "Harrow"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Bottomless Claim",
+   "see": "A square shaft in bare ground, twelve feet across, with a rail worn smooth by elbows. Drop a stone and there is no sound of landing. A rope hangs over the edge. Some nights there is a small light on the end of it, going down.",
+   "question": "Who keeps lowering lamps into it?",
+   "answer": "Lemuel Dray, porter of Harrow, one of the Hushed. He is lighting the way for passengers to step down. Where the lamps go is not answered. Hob once lowered six hundred feet of line and brought up a knot he had not tied. In Mudwater they say it comes out on the Far Line. That is a rumour and stays one.",
+   "connects": [
+    "Harrow",
+    "Last Pan",
+    "The Leaning Headframe",
+    "The Far Line"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Gallows Bridge",
+   "see": "A plank bridge over the Umber, wide enough for one wagon and an apology. The town built it from its own scaffold on the day it swore off hanging. Twelve planks have a name cut in them. The letters are deep, and Mr. Lull keeps them clear of mud with a spoon.",
+   "question": "Whose names are cut into the planks?",
+   "answer": "The twelve people who died on the scaffold, for robbery, for killing, and in one case for nothing. The last was Martin Sayle, hanged for a horse that came home by itself. The town knew by breakfast. It cut his name first. Some travellers say a ferry in the Hollow has a timber from the same scaffold. Nobody here has gone to look.",
+   "connects": [
+    "Mudwater",
+    "Assay",
+    "Gallows Ferry"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Stuck Dredge",
+   "see": "A river machine the size of a hotel, sunk to its roof in the Umber. By day herons stand on it. By night the buckets turn, slowly, with a lamp in the wheelhouse and nobody on the company roster aboard.",
+   "question": "Why does it still turn at night?",
+   "answer": "Ephraim Stroud runs it. The company tips crates of blank iron nameplates in the river, and he digs them back up, washes them and stacks them by size. He cannot read them. He thinks somebody ought to have them ready.",
+   "connects": [
+    "Assay",
+    "The Quiet Engine"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Paymaster's Rock",
+   "see": "A boulder as big as a church, split clean in half by dynamite. You can ride a horse through the gap. Burnt scraps of company envelope are still pressed into the stone. Minnie Haskett has numbered the good hiding places in chalk, up to five.",
+   "question": "Where did the payroll go?",
+   "answer": "It was never in the blast. The paymaster swapped it for lead slugs before the coach left Assay. The real money went into the Territory. People at Truce say it reached the Counting House, and was gone before anyone blew the vault. Some say to ask at No Name. People have, and were given beans. Where it stopped is not known here.",
+   "connects": [
+    "Assay",
+    "No Name",
+    "Truce",
+    "The Counting House"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Key Oak",
+   "see": "An old oak on the ridge hung with hundreds of keys. Door keys, cash box keys, one for a church. In wind it sounds like a cook looking for a spoon. Every key has a tag, and about half the tags are blank.",
+   "question": "Which doors do they open?",
+   "answer": "One door in each place that has faded. The last person out of a town locks up and hangs the key here. Nobody arranged it. When a town comes back, its key is found on the ground under the tree. Harrow's still hangs here, brass, with no tag. A porter carries the tag in his pocket.",
+   "connects": [
+    "Harrow",
+    "Last Pan",
+    "Lastly",
+    "The Hush"
+   ],
+   "v1": true
+  }
+ ],
+ "stops": [
+  {
+   "name": "The Boot Bank",
+   "see": "A shed with racks of single boots pulled out of Mudwater's street. Each has a ticket saying where it was found and how loudly.",
+   "question": "Why has nobody claimed the pair that is dry?",
+   "do": "Pull a stuck boot from the mud with a timed heave (Brawling). Return it for pennies, or keep it and hope for the other one.",
+   "connects": [
+    "Mudwater",
+    "Lastly"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Perpetua's Cold Forge",
+   "see": "A smithy with cake tins hung beside the bullet moulds. Perpetua Goss made guns and wedding cakes here. Isaac Loftus runs it now and only does the guns.",
+   "question": "Who ordered the cake still boxed on the top shelf?",
+   "do": "Repair a worn gun at the bench (Gunsmithing). Isaac checks the work by tapping it and frowning.",
+   "connects": [
+    "Mudwater",
+    "Short Paces"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Apology Fence",
+   "see": "A property fence with a sentence cut in every rail. The Barlows and the Strands have been apologising to each other for nine years, and each apology is a little worse than the last.",
+   "question": "Who started it, and has either side read it from the beginning?",
+   "do": "Mend a rail (Building) and build a short apology from the phrases already cut in the fence. Send it to a friend, a posse member or someone you traded or fought with today. Blocked players cannot send or receive one, and every rail has a report button.",
+   "connects": [
+    "Mudwater"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Nine-Fourteen Tank",
+   "see": "A water tank on legs beside the line. Lin Baozhen has chalked rows of small marks on one leg, eleven to a row, with dates.",
+   "question": "What takes eleven minutes and is not in the timetable?",
+   "do": "Swing the spout across as the day train rolls in. Hit the mark and Lin gives you a free ride one stop. Miss and you are wet.",
+   "connects": [
+    "Mudwater",
+    "San Perdido",
+    "The Quiet Engine"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Left Luggage Shed",
+   "see": "More trunks than Mudwater has ever had visitors, stacked to the roof. The labels say who should collect them. The ink stops where the town should be.",
+   "question": "Whose is the hatbox that has been dusted?",
+   "do": "Open a trunk (Safecracking), read what is inside, and match it to one of three people in the market. Guess right and they remember one small thing.",
+   "connects": [
+    "Mudwater",
+    "Harrow"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Slack Banjo Porch",
+   "see": "An empty house with a good porch. A banjo hangs by the door with one string let down. Everyone who passes is allowed one phrase.",
+   "question": "Who tuned it that low, and was it on purpose?",
+   "do": "Add a few notes of your own theme. The porch keeps the last twelve players' phrases and plays them as one tune (Telling).",
+   "connects": [
+    "Mudwater",
+    "The Long Memory"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Goose at Plank Nine",
+   "see": "A plank path over a bog, one person wide. A goose stands on the ninth plank. It has a customer's hat.",
+   "question": "What is it guarding?",
+   "do": "Pay it corn, sneak past in its blind spot, or run. It remembers which you chose and tells no one.",
+   "connects": [
+    "Mudwater",
+    "Gallows Bridge"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Piano in the Ditch",
+   "see": "An upright piano that fell off a wagon and was left. Ferns grow from the lid. It is in perfect tune.",
+   "question": "Who tunes a piano in a ditch?",
+   "do": "Play for passers-by for tips. After dark, hide behind the bank and see a marshal arrive with a fork, look both ways, and take off his hat.",
+   "connects": [
+    "Mudwater",
+    "Gallows Bridge"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Optimist's Milestones",
+   "see": "Seven milestones painted by Hob Tansy, each giving the distance to Last Pan. They read NEARLY, NEARLY, CLOSE, NEARLY, LOOK UP, SORRY, NEARLY.",
+   "question": "What was the sixth one sorry about?",
+   "do": "Sprint between stones to train your wind. Reach the seventh without stopping and June knocks a dime off a shovel.",
+   "connects": [
+    "Last Pan",
+    "Mudwater"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Canary Retirement",
+   "see": "A warm shed with forty perches. Tabitha Fitch takes in mine canaries that are too old or too rude to work. Each has a name and a pension of seed.",
+   "question": "Why does one bird sing a line and then wait?",
+   "do": "Borrow a canary for your next dig. It goes silent and fluffs up when the air is bad, so you can see it as well as hear it. Bring it back or pay in seed.",
+   "connects": [
+    "Last Pan",
+    "The Bottomless Claim"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Knock Back Adit",
+   "see": "A fallen tunnel mouth with a crowd's worth of footprints and no crowd. Knock on the rubble and something knocks back, politely, the same number of times.",
+   "question": "Who is trapped, them or you?",
+   "do": "Set props and clear rock (Building, Prospecting). Watch for the dust that falls on the side about to go.",
+   "connects": [
+    "Last Pan",
+    "The Leaning Headframe"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Shovel Fence",
+   "see": "A fence made of June's returned shovels, blades up. Every handle has a tag with the reason. 'Snapped.' 'Unlucky.' 'Husband came back.'",
+   "question": "Why is one tag dated the week forty shovels were sold together?",
+   "do": "Fit a new handle and sell the shovel, or buy one with a history and a small, odd bonus.",
+   "connects": [
+    "Last Pan",
+    "Harrow",
+    "The Round Yard"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Bean Truce",
+   "see": "One pot, two camps. Tam Orley and Vic Soames both claim this creek and have not spoken since spring. They still share the cooking, because neither can afford two pots. A passing drover told them his outfit would have settled it with a handshake.",
+   "question": "What happens on the day somebody buys a second pot?",
+   "do": "Cook for both sides (Cooking). Good beans put them in a mood to sell you a day's rights on the creek.",
+   "connects": [
+    "Last Pan",
+    "The Drovers' Table"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Three-Legged Mill",
+   "see": "A stamp mill built for five hammers with three left. It pounds out a limping beat you can hear from the ridge. Miners along the road walk in time to it without knowing.",
+   "question": "Who took the other two hammers?",
+   "do": "Feed ore on the empty beats. The gaps light up as they come round. Good timing gives more gold (Prospecting).",
+   "connects": [
+    "Last Pan",
+    "The Leaning Headframe"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Oil Ring Steps",
+   "see": "Stone steps cut into the hill. Each has a neat ring of lamp oil on the left side, where somebody puts down a lamp to rest.",
+   "question": "Who climbs up with a full lamp and comes down with none?",
+   "do": "Track the rings and one worn boot heel uphill (Tracking). Fresh rings shine. Old ones hold dust.",
+   "connects": [
+    "The Bottomless Claim",
+    "Harrow"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Shortchange Ledge",
+   "see": "A flat rock facing the whole valley. Shout and the echo comes back one word short. Regulars have worked out that the missing word is always a name.",
+   "question": "Where do the words go?",
+   "do": "Shout the name of a fading town and say one true thing about it (Telling). It slows that town's decline a little, once a day.",
+   "connects": [
+    "Last Pan",
+    "The Hush",
+    "Lastly"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Fair Weight Toll",
+   "see": "A company weighbridge with a brass dial and a sign praising honesty. It says every wagon is heavier than it is. The toll is by the pound.",
+   "question": "Has anyone ever argued and won?",
+   "do": "Bet the tollman on your wagon's weight before you roll on (Gambling). Work out how far wrong the dial is and he pays up once, waives the toll for the day, and moves it.",
+   "connects": [
+    "Assay",
+    "Gallows Bridge"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Scrip Kiln",
+   "see": "A brick kiln where worn company money is burned on Fridays. Half-burnt notes drift down the road. Children play shop with them, and so do two adults.",
+   "question": "Why does the company burn more than it prints?",
+   "do": "Piece scraps into a passable note and try to spend it. The storekeeper gets a look of concentration. Fail and the bounty is one dollar, in scrip.",
+   "connects": [
+    "Assay",
+    "The Assay Company"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Blank Row",
+   "see": "Twenty company cottages with iron number plates, all worn smooth. The people here give directions by curtains. 'Third yellow, past the sad one.'",
+   "question": "Why does the cottage with no chimney have smoke?",
+   "do": "Deliver a bag of post using only what neighbours tell you. A wrong door costs time. The right one usually has pie.",
+   "connects": [
+    "Assay",
+    "The Unlisted"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Mott's Eel Line",
+   "see": "Rosa Mott's traps, tied along the bank with red wool. She smokes the catch in an old company safe with holes drilled in it.",
+   "question": "What did the safe hold before eels?",
+   "do": "Haul the traps before the current drags them. You get eels, buttons, and now and then an iron plate with nothing on it. Rosa buys the first, wears the second and will not touch the third.",
+   "connects": [
+    "Assay",
+    "The Stuck Dredge"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Drowned Ladder",
+   "see": "The top six rungs of a ladder, standing up out of the river and leaning on nothing. The highest rung is wet on dry days.",
+   "question": "What is climbing it?",
+   "do": "Dive from the ladder and hold your breath to salvage what the river has. A lamp on your belt dims as your air runs low.",
+   "connects": [
+    "The Stuck Dredge",
+    "Assay"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Warm Bench",
+   "see": "A bench facing the Stuck Dredge. There is a coffee can on it, still warm, every morning. There is only ever one cup.",
+   "question": "Who drinks coffee here and leaves before sunrise?",
+   "do": "Sit until your grit is whole. Leave a full can at dusk and by dawn someone has cleaned your gun and left it wrapped in newspaper.",
+   "connects": [
+    "The Stuck Dredge",
+    "Assay"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Magpie Court",
+   "see": "Four dead elms and thirty magpies, who sit in rows and shout. They steal brass, hold what looks like a hearing about it, and put it in a nest.",
+   "question": "What are they deciding?",
+   "do": "Leave something shiny on the stump and take what they swap for it. They undervalue silver. They have views on buttons.",
+   "connects": [
+    "Assay",
+    "The Key Oak"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Duck Ponds",
+   "see": "Three company settling ponds: ochre, rust and slate blue. The ducks match whichever they slept on. One duck is all three and seems pleased.",
+   "question": "What is the company settling?",
+   "do": "Wash and treat a stained duck (Doctoring), and keep the rinse as dye for your clothes.",
+   "connects": [
+    "Assay",
+    "The Stuck Dredge"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Butter Crack",
+   "see": "A split in the ridge that stays cold in August. Half the valley keeps butter in it, wrapped in cloth and signed. A bear knows about this. One pat at the back is said to come from Coldwater, over the mountains, though nobody has met the cow.",
+   "question": "Who put the lock on the bear's side?",
+   "do": "Store food so that it keeps for days, or bring somebody's butter down past the bear. Throw it a decoy. It accepts lard.",
+   "connects": [
+    "Last Pan",
+    "Coldwater"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Splinter Flume",
+   "see": "Two miles of wooden trough carrying water and pine logs down to the river. A sign forbids riding it. The sign is worn from people leaning on it to climb in.",
+   "question": "What is the record, and why is it in brown pencil?",
+   "do": "Ride a log to the bottom (Riding), leaning on the bends. Send cut timber down for any rebuilding job.",
+   "connects": [
+    "Last Pan",
+    "Mudwater"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Stump Parliament",
+   "see": "A clear-cut hillside where loggers held meetings, one man to a stump. Hats are nailed to the seats of members who left. The last motion was to stop cutting. It passed, and there was one tree still up.",
+   "question": "Did they count the vote before or after?",
+   "do": "Take a stump and vote on which valley repair gets the week's free timber. Plant a sapling on the way out (Building).",
+   "connects": [
+    "Last Pan",
+    "The Key Oak"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Blue Coat Line",
+   "see": "A washing line strung across a gorge with one blue coat on it. Milton Garrod hangs it out every clear day. His wife wore it so that he could see her walking home.",
+   "question": "Does he think she is coming?",
+   "do": "He does not. He likes to see it move. Help him get it in before the rain, and he will tell you one thing about her. There are nineteen.",
+   "connects": [
+    "Last Pan",
+    "Two Graves"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Two Mule Ledge",
+   "see": "A ledge with a treadmill on it and two mules in the treadmill. It winds baskets of supplies up from the valley. One mule is asleep. The baskets still arrive.",
+   "question": "Which one is doing the work, and does the other know?",
+   "do": "Load the baskets so that both sides balance, by dragging crates from one to the other (Building). A level load comes up fast and pays the full rate. A bad one wakes the mule.",
+   "connects": [
+    "Last Pan",
+    "The Key Oak"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Fogwright's Cabin",
+   "see": "Alban Reese gets up at four and puts fog in jars. The shelves are labelled by river bend. He says it is a poor living but a quiet one.",
+   "question": "Why is one jar clear?",
+   "do": "Buy a jar and smash it to slip away from claim jumpers. It works in open country against outlaws and bears, never in a standoff.",
+   "connects": [
+    "The Key Oak",
+    "Mirror Flats"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Lock Shop With No Doors",
+   "see": "Yun Kwong was a town locksmith. The town is gone, and she cannot say its name, but she remembers every lock. She is making them again, one at a time, and hanging them on her wall.",
+   "question": "Which house had two locks on the inside?",
+   "do": "Practise on any lock (Safecracking) while she watches your hands. Bring her a tag from the Key Oak and she can tell you about the door.",
+   "connects": [
+    "The Key Oak",
+    "Harrow"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Rod Field",
+   "see": "A bald hill planted with old drill rods. Lightning hits it instead of the town. The grass around each rod has turned to glass.",
+   "question": "Who stood here long enough to plant the last one?",
+   "do": "In a storm, hang a blade or barrel on a rod and get off the hill. The rod hums and glows before it is hit. A good strike tempers the steel (Gunsmithing).",
+   "connects": [
+    "Last Pan",
+    "The Leaning Headframe"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Second-to-Last Drink",
+   "see": "A bar made of a door across two barrels, run by Dot Merriman. The last drink is at Truce, she says, and it is worse.",
+   "question": "Whose door was it?",
+   "do": "Leave your valuables in her strongbox before you go on into the Territory. She writes a receipt and asks who should have them if you don't come back.",
+   "connects": [
+    "Mudwater",
+    "Truce"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Stake Thicket",
+   "see": "A plot ten yards square with two hundred claim stakes in it. Every one says MINE and most are signed. There has never been any gold.",
+   "question": "Why is the wood of one stake still green?",
+   "do": "Fight three claim jumpers for your spot, or read the dates and prove who was first. They respect paperwork more than you'd think.",
+   "connects": [
+    "Mudwater",
+    "Paymaster's Rock"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Short Paces",
+   "see": "A duelling ground with a barn at one end, so that ten paces is really seven. There is a bench, a bucket and a sign: EMPTY GUNS BEFORE NOON.",
+   "question": "Did anyone ever win from the barn end?",
+   "do": "Practise a standoff against two locals. They show their glances and hand twitches slowly, so you can learn what a hint looks like (Gunplay).",
+   "connects": [
+    "Mudwater",
+    "The Round Yard"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Sleeping Wagon",
+   "see": "A medicine wagon up to its axles in dried mud. Dr. Cordelia Vane is asleep on the seat with her hat on. The bottles are labelled A, B and NO.",
+   "question": "What did she put in NO?",
+   "do": "Mix a tonic from what grows by the road (Doctoring). She wakes up only if you are about to get it wrong.",
+   "connects": [
+    "Assay",
+    "Mercy"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Fipple Grave",
+   "see": "A roadside grave with no name on it, marked by a tin whistle stuck in the ground. When the wind is from the west it plays one note.",
+   "question": "Did they ask for the whistle, or was it all anyone had?",
+   "do": "Clear the weeds and add a line to the marker about what you think they were like (Telling). Visitors vote for the line that stays a week.",
+   "connects": [
+    "The Round Yard",
+    "Two Graves"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Pole Forty-Two",
+   "see": "The telegraph poles are numbered as they go down the road: 39, 40, 42. There is a hole where the other should be. The wire hangs across the gap without sagging.",
+   "question": "What is holding it up?",
+   "do": "Climb and splice the wire by matching the ends, by colour and by stripe. Then send one preset message to a friend or posse member in the desert. While you are up there, a few words of a townsperson's telegram run along the ribbon and are heard as taps. They are never another player's. Riders say there is a dead line in the Territory that taps like this.",
+   "connects": [
+    "San Perdido",
+    "Dead Man's Telegraph"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Slow Checkers",
+   "see": "A checkerboard painted on a flat stone. Mudwater plays Truce, one move a week. The moves come by whoever is passing. Mudwater is winning, in a manner of speaking.",
+   "question": "Who is playing for Truce?",
+   "do": "Carry the next move to Truce, or put money on the game (Gambling). You may also lie about the move, and people have.",
+   "connects": [
+    "Truce",
+    "Mudwater"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Turnback Post",
+   "see": "The last post of the valley road. A board lists who has gone into the Territory, in chalk. A tick means they came back. There are more ticks than you would expect, in the same handwriting.",
+   "question": "Who is ticking off people who haven't returned?",
+   "do": "Chalk your name up before you go. If someone reads it aloud while you're away, you start the road with a little more grit.",
+   "connects": [
+    "The Territory",
+    "The Shortcut",
+    "Truce"
+   ],
+   "v1": true
+  }
+ ],
+ "secrets": [
+  {
+   "name": "The Lead Payroll",
+   "where": "In the seam under Paymaster's Rock, behind a slab that Minnie Haskett never numbered.",
+   "found_by": "Burnt envelopes are stuck to the rock but no melted coin. Look low on the shady side for grey drips, and dig where they stop.",
+   "truth": "The strongbox held lead slugs. Paymaster Edwin Sallow swapped the money at Assay and was paid to have it blown up. His travel receipt is for a one-way seat to Truce.",
+   "reward": "A slug stamped as a dollar, which Truce's barber will trade a rumour for, and Sallow's receipt.",
+   "connects": [
+    "Paymaster's Rock",
+    "Assay",
+    "Truce",
+    "The Counting House"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Plank Laid Face Down",
+   "where": "Gallows Bridge, second plank from the Assay side.",
+   "found_by": "Lull says good morning to twelve planks but always steps over one more without speaking. Get under the bridge at low water and read its underside.",
+   "truth": "It says JOSIAH CREWE, HANGMAN. He built the bridge himself and asked to be left off it. The town put him on, where he would not have to see it.",
+   "reward": "Lull gives you Crewe's carpenter's rule. You may ask him to turn the plank, or leave it. Either is written in your record.",
+   "connects": [
+    "Gallows Bridge",
+    "Mudwater"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Present, Deceased",
+   "where": "The Assay boiler room, behind the coal.",
+   "found_by": "The company roll in the office has a line through EPHRAIM STROUD, but the lamp oil order still has his initials every month. Follow the oil barrel after the evening whistle.",
+   "truth": "Six years of his own death notices, filed neatly. A flood drowned another man wearing his coat. He tried to correct it once and was told that the form for that had to be signed in person by the deceased.",
+   "reward": "He lends you a dark coat that makes outlaws slower to notice you at night, and will talk to you from then on.",
+   "connects": [
+    "Assay",
+    "The Stuck Dredge"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Same Ounce",
+   "where": "In Last Pan, a mustard tin under June's counter and a slot in the back of her till.",
+   "found_by": "Flakes in Hob's claim have file marks, and river gold is round. At dusk June comes down from the claim with yellow handprints on her apron. At dawn there are yellow handprints on Hob's trousers, and he is coming out of her shop.",
+   "truth": "June salts his claim every evening. Hob pans it out by lamplight and tips it back into the till every morning. It is the same ounce. It has gone round for eleven years.",
+   "reward": "One flake, given to you separately by each of them, with a request to say nothing. If you do say nothing, both shops treat you as family.",
+   "connects": [
+    "Last Pan"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Harrow Points",
+   "where": "Under cinders beside the rails, eighty steps from Nine-Fourteen Tank.",
+   "found_by": "Lin's chalk rows all sit on the leg that faces away from the main line. Stand there after rain. One strip of ground dries first, and it curves.",
+   "truth": "A set of buried railway points. A branch line left here for Harrow. The lever still moves, and has been greased.",
+   "reward": "A track spike stamped H, for your wall. Pull the lever and for ten seconds the yard makes no sound and the ribbon goes pale.",
+   "connects": [
+    "Nine-Fourteen Tank",
+    "Harrow",
+    "The Quiet Engine"
+   ],
+   "v1": true
+  },
+  {
+   "name": "Odessa's Other Column",
+   "where": "Pike's saloon in Mudwater, the last page of the debt book.",
+   "found_by": "Add up any page of the book when she turns it to you. The total is always too small, and the unpaid lines that don't count have a coffee ring beside them.",
+   "truth": "The rings are debts she has forgiven. There are four hundred. The last page lists people who left owing nothing, and she has not had news of a single one.",
+   "reward": "She tears out one of your own debts and drinks your coffee. Bring news of a name on the last page and she tells you a true story about the town, one per name.",
+   "connects": [
+    "Mudwater",
+    "The Long Memory"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Room Behind Number Eight",
+   "where": "Under Blank Row, through the back of a wardrobe in the cottage with no chimney.",
+   "found_by": "Smoke comes from a cottage that has no chimney, and its curtains are the only ones nobody gives directions by. Take it post addressed to nobody, and watch where the draught comes from.",
+   "truth": "A safe house of the Unlisted. On the wall is a list of all their names, in pencil. Each of them has added their own in private and thinks nobody else knows about it.",
+   "reward": "A back door out of Assay that is good while you're being chased, and the right to leave your own name on the wall.",
+   "connects": [
+    "Blank Row",
+    "The Unlisted",
+    "Truce"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Bird That Waits",
+   "where": "The Canary Retirement, bottom perch, by the stove.",
+   "found_by": "One bird sings three notes, stops for exactly one beat, then sings a fifth. Stand by the cage and the ribbon draws the notes as dots, with a ring where the fourth should be. Scrape the soot off its cage door and there is half a station name.",
+   "truth": "It was the station canary at Harrow and learned a tune from the platform. It is waiting for somebody to put in the missing note. Nobody can yet.",
+   "reward": "A tail feather for your hat. After you have read the forty stones at the Round Yard, come back and tap the ring when it comes round. You whistle the note. The bird finishes the tune and goes to sleep.",
+   "connects": [
+    "The Canary Retirement",
+    "Harrow",
+    "The Round Yard"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Carpenter's Upright",
+   "where": "Buried in a ring of bent nails, sixty yards from the Leaning Headframe.",
+   "found_by": "At six in the evening the tower's shadow lies perfectly straight, though the tower is not. Walk to its tip.",
+   "truth": "A tin with a plumb line and a notebook. The carpenter who built the tower measured its lean each week. Every jump has a date, and each date is the last issue in which The Long Memory mentions some town.",
+   "reward": "The brass plumb bob, which gives sturdier building work, and a list of nine dates to look up at the paper.",
+   "connects": [
+    "The Leaning Headframe",
+    "The Long Memory",
+    "Harrow"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Jar Marked Sunday",
+   "where": "The Fogwright's Cabin, top shelf, behind River Bend Four.",
+   "found_by": "Every jar on the shelves is cloudy except one. Put a hand on it and it hums. Alban moves you along if you ask. He does it with a cold cup in his hand and looks at the stove, which is out. Light the stove and make him coffee, and he sits down and answers.",
+   "truth": "Alban was buying jars in Harrow on the morning its bell came down to be sold for brass. He caught the last stroke by accident. He does not like to think about how.",
+   "reward": "You may open it once. It rings, and for a minute every scale in the valley reads true. Alban gives you the empty jar.",
+   "connects": [
+    "The Fogwright's Cabin",
+    "Assay",
+    "Harrow"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Honest Deck",
+   "where": "Pike's saloon in Mudwater, inside the leg of table four.",
+   "found_by": "Before the first hand every dealer reaches under table four and gives a loose nail two half turns, one each way, for luck. None of them know why. Do it with both turns the same way.",
+   "truth": "Every deck in the house carries the same tiny mark, put there by Odessa so that all the cheats cancel out. The one clean deck is hidden here because the last time it was used, a very courteous stranger lost the first hand and thanked everybody, and it made them uneasy.",
+   "reward": "You learn to see the mark, which helps against townsfolk dealers only. Player tables always use clean cards dealt by the server.",
+   "connects": [
+    "Mudwater",
+    "The Devil"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The True Ounce",
+   "where": "Magpie Court, the highest nest on the north elm.",
+   "found_by": "Leave two brass weights on the stump and the birds always take the heavier one, even when both are stamped the same. Follow the bird that carries it badly.",
+   "truth": "A company one-ounce weight from before the bell brass. It is the only right weight in the hills. The magpies have been comparing everything to it.",
+   "reward": "Show it to Whitlow and he sits down for a while. Keep it and you can always tell how far any scale is out.",
+   "connects": [
+    "Magpie Court",
+    "Assay",
+    "Harrow"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Drowned Parlour",
+   "where": "At the foot of the Drowned Ladder, thirty feet down, through a skylight.",
+   "found_by": "The top rung is wet on dry days and has fish scales on it. Wait at dawn. An otter comes up it, looks round, and goes home.",
+   "truth": "The dredge undercut the bank and a house slid in whole. The family got out and were paid in scrip. They left the table laid and a note for the dredgemen: KEY'S UNDER THE MAT.",
+   "reward": "A fiddle in a waxed case, in tune, and the family's name to give to Zenobia. She prints it. Nobody had.",
+   "connects": [
+    "The Drowned Ladder",
+    "The Stuck Dredge",
+    "The Long Memory"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Claim Dated Tomorrow",
+   "where": "The Stake Thicket, near the middle.",
+   "found_by": "All the stakes are weathered but one, cut from green wood. Read the date on it. Come back the next day and read it again.",
+   "truth": "It is always dated tomorrow. Under it is a folded scrap of newspaper with the next day's weather and one small notice. The stake is signed with a child's drawing of a cap. Who moves it is not explained.",
+   "reward": "A true forecast for the hills for one day, so that you know when to be on the Rod Field and when not to.",
+   "connects": [
+    "The Stake Thicket",
+    "The Boy With Tomorrow's Paper",
+    "The Rod Field"
+   ],
+   "v1": true
+  },
+  {
+   "name": "The Key Hung Early",
+   "where": "The Key Oak, on a low branch facing the valley.",
+   "found_by": "Every tag on the tree is dry except one, which smells of June's shovel grease. The key fits a town that is still there.",
+   "truth": "It is the key to the shovel shop at Last Pan. June hung it the winter she packed her bag. She walked home before dark and has never been able to say why she left the key.",
+   "reward": "Take it to June and she puts it in her apron and overcharges you nothing. Leave it, and next spring there is a second key beside it. Hob's writing says IN CASE.",
+   "connects": [
+    "The Key Oak",
+    "Last Pan"
+   ],
+   "v1": true
+  }
+ ],
+ "quests": [
+  {
+   "name": "The Barlow Pig",
+   "giver": "Odessa Pike, in her saloon",
+   "hook": "The Barlows and the Strands have feuded for nine years over a stolen pig. Now Enoch Strand has bought a real gun, and Odessa, who sells both sides their lamp oil and bandages, wants it back below shooting. She asks you to find out who took the pig.",
+   "turn": "The pig is in Odessa's cellar. She won it at cards on the first night and meant to say so. It is very old, sleeps on flour sacks and is called Evidence.",
+   "choice": "Bring the pig up and end the feud, which costs Odessa trade and gets you thanked by two families who now have nothing to talk about. Or keep her secret and move the feud to Saturday fist fights with rules. The street has a Saturday bout or a shared Barlow and Strand stall from then on.",
+   "lives": [
+    "gambler",
+    "drifter",
+    "gunslinger"
+   ],
+   "places": [
+    "Mudwater",
+    "The Apology Fence"
+   ],
+   "solo": "One player can question both families, read the fence from the first rail, and win or sneak the way into the cellar. The one brawl is with Enoch, who has a bad knee.",
+   "v1": true
+  },
+  {
+   "name": "A Coffin for the Night Shift",
+   "giver": "Mr. Lull, in his parlour",
+   "hook": "The Assay Company has ordered a coffin for Ephraim Stroud, deceased, five foot eleven. Lull likes to check his own measurements. He would be obliged if you would find the body.",
+   "turn": "The body is working nights. An auditor noticed that a dead man was using lamp oil, and a coffin closes the file. If he comes back to life he owes six years of company rent.",
+   "choice": "Stand up in the office and have him declared alive, with his debts. Bury an empty coffin with an honest epitaph, so that he is free and officially gone. Or sell the spare death to one of the Unlisted, who could use it. The grave, or the name on the roll, stays.",
+   "lives": [
+    "storyteller",
+    "outlaw",
+    "drifter"
+   ],
+   "places": [
+    "Mudwater",
+    "Assay",
+    "The Stuck Dredge",
+    "The Warm Bench"
+   ],
+   "solo": "One player can wait on the bench until dark, then choose talk, forgery or a short night-time break-in. No fight is needed.",
+   "v1": true
+  },
+  {
+   "name": "Seven Paces to the Altar",
+   "giver": "Isaac Loftus, on an errand at Pike's saloon",
+   "hook": "Carlotta Reyes and Otis Penn met in a standoff and want to be married in one, with empty guns, at Short Paces. They need a third. Isaac is supplying the pistols and is nervous, because one came back from polishing heavier than it left.",
+   "turn": "The groom's uncle, Virgil Penn, loaded it. Not to hurt anyone: he lent them both money, and thought one shot in the air would postpone things until he was paid. He has gone grey since he realised he does not know which gun it is.",
+   "choice": "During the tune, aim at nobody and the wedding is off for the day. Or pick the one whose gun hangs low. By the couple's rule, whoever you pick is out and must hand over the pistol unfired, so the loaded gun ends up in your hand. Afterwards tell the couple, or let the uncle tell them. The uncle becomes a regular standoff teacher at Short Paces, where the first lesson is checking the chamber, or Isaac agrees to bake again.",
+   "lives": [
+    "gunslinger",
+    "gambler",
+    "builder"
+   ],
+   "places": [
+    "Mudwater",
+    "Perpetua's Cold Forge",
+    "Short Paces"
+   ],
+   "solo": "The couple are the other two in the standoff. A loss means a grazed hat and a repeat. The clue is shown as well as heard: the loaded gun hangs lower in its holster.",
+   "v1": true
+  },
+  {
+   "name": "The Company Against a Goose",
+   "giver": "Marshal Gideon Fry, from the corner table at Pike's saloon",
+   "hook": "The Assay Company has charged the Goose at Plank Nine with robbing a toll clerk. Fry does not want to jail a goose. He wants less to be seen refusing. There will have to be a trial, and somebody has to speak for the goose.",
+   "turn": "The clerk was not robbed. He had been skimming tolls and hiding them under the ninth plank, and the goose moved in on top. It was guarding eggs. It happened to be guarding ninety dollars.",
+   "choice": "Defend the goose and expose the clerk, who has three children and was being paid short himself. Settle it by returning the money quietly. Or lift the money and let the goose be convicted. If convicted, it serves one week, in the cell with the piano, and comes out worse.",
+   "lives": [
+    "storyteller",
+    "outlaw",
+    "gambler"
+   ],
+   "places": [
+    "Mudwater",
+    "The Goose at Plank Nine",
+    "Fair Weight Toll",
+    "Assay"
+   ],
+   "solo": "One player gathers three pieces of evidence and picks lines in court. The jury is six townsfolk, and each shows plainly what they care about.",
+   "v1": true
+  },
+  {
+   "name": "Flat on Purpose",
+   "giver": "Zenobia Tull, collecting her post at Pike's saloon",
+   "hook": "Someone is stealing piano wire. Pike's has lost six notes and Fry has gone pale about it. Zenobia wants the thief's name, spelled correctly.",
+   "turn": "Frankie Doyle is using the wire to mend the telegraph at Pole Forty-Two. Her brother went into the Territory and she has been listening for him every night. She did hear someone, once. He was asking for her.",
+   "choice": "Give the wire back, and Pike's gets its notes and Frankie gets a job at the jail. Leave it up, and the piano stays short but the line carries messages at half price. Or carry her note to Truce yourself, where her brother is alive, embarrassed and washing dishes.",
+   "lives": [
+    "storyteller",
+    "drifter",
+    "builder"
+   ],
+   "places": [
+    "Mudwater",
+    "The Piano in the Ditch",
+    "Pole Forty-Two",
+    "Truce"
+   ],
+   "solo": "One player can track the wire scraps and climb the pole. The ride to Truce is optional, and the note is a story item, so it cannot be lost.",
+   "v1": true
+  },
+  {
+   "name": "Both Ends of the Tunnel",
+   "giver": "Hob Tansy, at his claim",
+   "hook": "Hob hears knocking at Knock Back Adit and has started digging to save them. So has a crew from the far side. Both are tired and both think the other side is trapped.",
+   "turn": "They are knocking at each other, but there is a third knock between them. When you break through, a miner is sitting by a dry lamp, tapping the wall. He has been there fourteen years and it has mostly emptied him. Nobody on the shift list matches. Nell Eades at the post shelf would know his boots.",
+   "choice": "He is Samuel Eades, Nell's father. Tell him it has been fourteen years. He wakes all the way up, grieves, is angry with the camp for not digging further, and goes to work propping other people's tunnels. Or let him think it was one long shift. He is cheerful and Nell has him at supper, but she must keep it up every day and asks you to help. Or tell Nell first and do what she asks: she wants to tell him herself, alone, with the camp kept out of it. Last Pan gets a tunnel inspector, a happy man at the post shelf who asks after dead friends, or a closed door and a place on Nell's shelf for your own letters.",
+   "lives": [
+    "builder",
+    "drifter",
+    "storyteller"
+   ],
+   "places": [
+    "Last Pan",
+    "Knock Back Adit",
+    "The Canary Retirement"
+   ],
+   "solo": "Townsfolk set the heavy props with you, so one player can clear the tunnel at their own pace. A borrowed canary marks bad air.",
+   "v1": true
+  },
+  {
+   "name": "Whose Bridge It Is",
+   "giver": "Mr. Lull, on behalf of The Long Memory",
+   "hook": "The paper wants a plaque for Gallows Bridge and has two stories. In one, the town was ashamed and swore off hanging. In the other, it needed a bridge and was short of timber. Lull asks you to find out before somebody carves it.",
+   "turn": "Both are true. The meeting after Martin Sayle's death was tied. The deciding vote came from Josiah Crewe, the hangman, who then offered to do the carpentry for nothing. Sayle's sister is alive and has the horse's grandson.",
+   "choice": "Decide what the plaque says: the shame, the timber, or the vote and who cast it. Ask Sayle's sister first, or don't. She has an answer, and it is not the one people expect: she wants the horse mentioned. Your words stay on the bridge as you see it, with your name beneath.",
+   "lives": [
+    "storyteller",
+    "builder",
+    "drifter"
+   ],
+   "places": [
+    "Mudwater",
+    "Gallows Bridge",
+    "The Long Memory"
+   ],
+   "solo": "All of it is talking, reading and one ride. No fight. If the player has found the plank laid face down, there is a fourth wording.",
+   "v1": true
+  },
+  {
+   "name": "Forty Pounds of Butter",
+   "giver": "Dot Merriman, asking from Odessa's back room",
+   "hook": "Dot has a buyer for forty pounds of butter and a poor view of asking. It is all in the Butter Crack, signed. She wants a crew, a sack, and somebody who can ride Splinter Flume in the dark with a greased cargo.",
+   "turn": "One wrapped pat is far too heavy. Inside are the printing plates for company scrip. The buyer never wanted butter. He wants to print so much scrip that Assay's workers can clear their debts, and he is an Assay storekeeper.",
+   "choice": "Hand over the plates and let the scrip collapse, return them to the company for a reward, or drop them in the river, where they will be dredged up. Company store prices for you change to match. The butter must go back, or eight households have a view of you.",
+   "lives": [
+    "outlaw",
+    "gambler",
+    "builder"
+   ],
+   "places": [
+    "Mudwater",
+    "The Butter Crack",
+    "Splinter Flume",
+    "The Scrip Kiln",
+    "Assay"
+   ],
+   "solo": "One player can do it at night with lard for the bear. With a posse, one person distracts, one lifts and one rides. A spilled run can be tried again at once.",
+   "v1": true
+  },
+  {
+   "name": "Two Number Fours",
+   "giver": "Clerk Whitlow, at his desk, in a lowered voice",
+   "hook": "Whitlow has found money for new number plates on Blank Row and would like them fitted before anyone asks where he found it. The trouble is that two families both remember living at Number Four, and both can describe the wallpaper.",
+   "turn": "Both are right. There were two rows once. The other was pulled down on paper first and then in fact, and its people were moved in without being told. They have been apologising to each other for using the wrong cupboard.",
+   "choice": "Number the row as the company has it. Build a cottage for the second family on the old plot. Or drop the numbers and let each household paint a name. Blank Row keeps the plates, the extra house or the painted names from then on.",
+   "lives": [
+    "builder",
+    "storyteller",
+    "drifter"
+   ],
+   "places": [
+    "Assay",
+    "Blank Row",
+    "Mott's Eel Line"
+   ],
+   "solo": "One player can gather timber in a few short loads, and neighbours help with the roof. The work can stop and start.",
+   "v1": true
+  },
+  {
+   "name": "Your Move, Truce",
+   "giver": "Odessa Pike, who holds the stakes",
+   "hook": "The Slow Checkers has gone on for years and there is six hundred dollars riding on it. Mudwater will win in two moves. Truce has just made a very good one. Odessa smells a ringer and wants to know who they have got.",
+   "turn": "They have nobody. Truce's player died last spring. Passing riders found no move waiting, felt bad about it, and each made one up. The best game anyone has played on that road was played by forty strangers being polite.",
+   "choice": "Tell both towns and call it a draw, with the stakes going on a stone for the dead man. Keep quiet and play it out for the money. Or sit down as Truce yourself and play against Mudwater. The stone, or your name as Truce's player, stays by the board.",
+   "lives": [
+    "gambler",
+    "storyteller",
+    "drifter"
+   ],
+   "places": [
+    "Mudwater",
+    "The Slow Checkers",
+    "Turnback Post",
+    "Truce"
+   ],
+   "solo": "One player can carry moves and ask at the gate in Truce. The road can be robbed, but nothing the quest needs can be lost. The final game is four moves and can be replayed.",
+   "v1": true
+  }
+ ]
+}

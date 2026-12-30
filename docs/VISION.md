@@ -23,8 +23,8 @@ You do things and become known for them: gunslinger, outlaw, drifter, builder, g
 ### The standoff
 - Three players each secretly pick a target, and can change it until the draw.
 - Others see only hints: a glance, a shifting hand.
-- The melody is the clock. You draw when it ends. A visual cue always matches it.
-- It can be decided beforehand: someone may have emptied your gun.
+- The melody is the clock. The draw comes when it ends, and your last choice counts. Nobody has to be quick. A visual cue always matches it.
+- In story and unranked play it can be decided beforehand: someone may have emptied your gun.
 - The surrounding graves belong to real players.
 
 ### Music
@@ -50,7 +50,7 @@ Low-poly 3D, flat colours and hard ink-black shadows. A high camera in normal pl
 
 ### Order of work
 1. The standoff
-2. Mudwater Hills, the Dollars Desert and a slice of the Territory between them
+2. Mudwater Hills, the Bonelight and a slice of the Territory between them
 3. Other regions, opened only as the population grows
 
 ## Open questions
