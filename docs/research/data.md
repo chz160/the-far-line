@@ -57,7 +57,18 @@ Creating money is a transfer from a named "world source" account; destroying it 
 
 ### Cost shapes the ledger
 
-Paid-plan storage includes [50 million rows written a month, then $1 per million](https://developers.cloudflare.com/durable-objects/platform/pricing/), and 5 GB, then $0.20 per GB-month. Deletes count as writes. [Each index touched adds a row](https://developers.cloudflare.com/workers/platform/pricing/).
+Paid-plan storage includes [50 million rows written a month, then $1 per million](https://developers.cloudflare.com/durable-objects/platform/pricing/), and 5 GB, then $0.20 per GB-month. Deletes count as writes. [Each index row updated adds one](https://developers.cloudflare.com/durable-objects/api/sqlite-storage-api/), and Cloudflare bills the `rowsWritten` figure.
+
+Counted with Cloudflare's published runtime on a PC, not on a real bill:
+
+| Change to one row | Integer key | Text key | Text key, `WITHOUT ROWID` | Integer key and 2 indexes |
+|---|---|---|---|---|
+| Insert | 1 | 2 | 1 | 3 |
+| Update or upsert, no indexed column | 1 | 1 | 1 | 1 |
+| `INSERT OR REPLACE` over a row | 1 | 2 | 1 | 3 |
+| Delete | 1 | 1 | 1 | 1 |
+
+So use integer keys or `WITHOUT ROWID`, and an upsert rather than `INSERT OR REPLACE`.
 
 *Design sums, assuming 10 rows and 600 bytes an operation, for the Bank alone:*
 
@@ -67,7 +78,7 @@ Paid-plan storage includes [50 million rows written a month, then $1 per million
 | 300 | one per 10 s | 778 million | about $728 | 47 GB |
 | 1,000 | one per 10 s | 2,592 million | about $2,542 | 156 GB |
 
-The table leaves out requests (about $1, $12 and $39) and the cost of trimming. Trimming is charged as writes, one per row deleted plus its index rows, so it could add a large share. The second case fills the object in about 6 days, the third in about 2. So batch gathering, book ammunition when loaded rather than per shot, use few indexes, and trim archived ledger rows.
+The table leaves out requests (about $1, $12 and $39) and the cost of trimming. Trimming is charged as writes. In the count above a delete is one row however many indexes there are, so it adds at most one write for each ledger row kept. The second case fills the object in about 6 days, the third in about 2. So batch gathering, book ammunition when loaded rather than per shot, use few indexes, and trim archived ledger rows.
 
 **Spending limits.** Since 13 November 2026 Cloudflare offers [account-wide limits per product](https://developers.cloudflare.com/changelog/post/2026-11-13-spend-management/). At a Durable Objects limit, [new requests, SQL reads and writes and new alarms are refused](https://developers.cloudflare.com/durable-objects/platform/spend-management/). Late alarms are held, and dropped if more than seven days old. Stored data is not counted, the limit is not an exact maximum, and staging in the same account can use it up. Limits made in the dashboard do not email anyone by themselves; add an alert.
 
@@ -181,7 +192,7 @@ Limits here are *design* starting values.
 - Whether Safari and Firefox also cap cookies at 400 days, and how iOS 26 treats Home Screen cookies. Test on real phones.
 - SimpleWebAuthn 14 running in Workers. Not tested.
 - That EU data exports must be "machine-readable" (GDPR Article 20). This is from memory; the search did not return the text. JSON would meet it.
-- How much trimming adds to the row cost. It depends on the final tables.
+- How much trimming adds to a real bill. It depends on the final tables.
 - How children's privacy law applies to chat and guest cookies. This needs legal advice.
 - The *New World* points rest on press reports; no official technical account was found.
 

@@ -62,7 +62,7 @@ Rows may not add to 100% because of rounding. What this shows:
 
 ### Loss on death
 
-- Ultima Online lost "an extraordinary number" of players to random killing. Its population [roughly doubled](https://www.raphkoster.com/?p=32112) after a safe world was added.
+- Ultima Online lost "an extraordinary number" of players to random killing. Its developers say subscribers [roughly doubled](https://www.raphkoster.com/2018/03/28/uo-postmortem-from-gdc2018/) after a safe world was added; published counts show slower growth, about 1.6 times in a year.
 - EVE's boss called the first ship loss the moment when a newcomer [commits or quits](https://pcgamer.com/eve-online-to-implement-grief-counselling-when-new-players-lose-their-first-ship). Claims that early death *causes* people to stay are secondhand.
 - Albion Online uses steps: [safe, then knocked down, then full loss](https://guildorder.com/fr/games/albion/guides/open-world-survival-and-flagging).
 - Old School RuneScape gives [15 minutes](https://oldschool.runescape.wiki/w/Gravestone) to reach your grave. The clock stops when you log out or idle for more than 10 seconds, which suits phones.
@@ -85,7 +85,7 @@ Rows may not add to 100% because of rounding. What this shows:
 
 - Early World of Warcraft research found that others mostly serve as [audience, company and spectacle](https://dx.doi.org/10.1145/1124772.1124834).
 - A 2026 review pooled nine studies: people enjoyed human opponents more than computer ones, with a [medium-to-large effect (g = 0.63, likely range 0.32 to 0.94)](https://arxiv.org/pdf/2607.24749), though studies varied widely **[read]**.
-- Yet after PUBG added bots in 2020, play time rose [about 50%](https://news.ufl.edu/2026/07/ai-game-opponents/) and team play 28%, according to a university study. Players knew some opponents were bots but could not tell which. We should not copy that: it would poison a game about reputation.
+- Yet after PUBG added bots in 2020, weekly play time rose [about 49%](https://business.gmu.edu/news/2026-04/fake-it-until-they-make-it-fueling-confidence-and-persistence-ai) and time with friends 28%, but games played only 17%, according to a university study of 3,798 players. It covers one shooter during the first lockdowns and did not measure whether people came back. Players knew some opponents were bots but could not tell which. We should not copy that: it would poison a game about reputation.
 - Labels also keep us clear of the law. The EU's duty to tell people when they are dealing with an AI system [has applied since 2 August 2026](https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force). Simple scripted drifters may fall outside it; we could not confirm how it treats games.
 - Dark Souls and Death Stranding leave [traces from absent players](https://www.cheatcc.com/articles/how-death-stranding-s-asynchronous-multiplayer-works/), such as warnings and bridges.
 - Guild Wars 2 events [give full experience to everyone who takes part](https://wiki.guildwars2.com/wiki/Event), with no group needed.
@@ -149,10 +149,9 @@ Rows may not add to 100% because of rounding. What this shows:
 
 - No good study of people playing three-way duels under rules like ours. One [27-student test](https://www.stat.berkeley.edu/~aldous/Research/Ugrad/MoonSooChoi.poster.pdf) with five players differed from theory. Our calculation ignores hints, grudges and emptied guns. It checks fixed choices, not every random mixture with unequal guns.
 - No study directly comparing labelled with unlabelled bots on retention.
-- No reliable next-day return figure for browser MMOs, or from Poki or CrazyGames. We should set our baseline from our own first month.
+- Any next-day return figure for a browser MMO, or any browser figure for 7 or 30 days. CrazyGames gives [6.7% next day on average](https://docs.crazygames.com/resources/monetizing-action/) and calls [10 to 15% strong](https://docs.crazygames.com/resources/basic-launch-metrics/), without sample sizes. Use those as a rough guide and set our baseline from our own first month.
 - Whether 0.6 seconds suits gunfights. No source tests it; prototype 0.4 and 0.6.
 - How much of a dead player's gear Albion destroys. Shop and fan guides say about 30%, without a source. No decision rests on it.
-- EVE's bounty percentage as finally shipped: both posts giving 20% came out before the December 2012 release.
 - That Guild Wars 2 events scale with numbers in exactly the way we want; the search did not return the rules.
 - That 80 Days had 600,000 words on phones. Search supports "more than half a million", and about 750,000 for the later PC version.
 - Not rechecked: Koster's remark on a single reputation scale, the Death Stranding article, and the 27-student test above.
