@@ -118,4 +118,4 @@ Issues are written against these. Say so if you want one changed, and the issues
 | D72 | Bodies stay 5 minutes in the wild and 2 in town, or 5 where the town is Dilapidated or worse. A player's body stays 90 seconds, then a mound with the goods. Less blood is a setting, off to begin with |
 
 ## What only the owner can do
-31 issues labelled [`needs-owner`](https://github.com/chz160/the-far-line/issues?q=is%3Aissue+is%3Aopen+label%3Aneeds-owner): money, accounts, papers to sign, public steps and taste. Each issue says how long it takes, what the options are, what is recommended, and what happens without an answer. The first ones are the accounts and test phones, because the standoff can't be tested without them.
+30 issues labelled [`needs-owner`](https://github.com/chz160/the-far-line/issues?q=is%3Aissue+is%3Aopen+label%3Aneeds-owner): money, accounts, papers to sign, public steps and taste. Each issue says how long it takes, what the options are, what is recommended, and what happens without an answer. The first ones are the accounts and test phones, because the standoff can't be tested without them.

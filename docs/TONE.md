@@ -111,4 +111,4 @@ Never use real film, book or character names in the game, exact lines, existing 
 
 - 16 and over. The violence and the story are the same for everybody. Under 18, the card tables and the Gambling skill are closed, and free text is with mutual friends only. That is about real people and real law, not about the world being too hard for them.
 - The title page has a plain content note before play, which names no age because the age question comes after it: strong violence, blood, death, hanging, alcohol, tobacco, gambling with game money, and chat with others.
-- A **less blood** setting and a **skip finishing scenes** setting exist for those who want them. Both are off to begin with. There are no other warnings. Somebody who doesn't like this game doesn't have to play it.
+- A **less blood** setting, a **skip finishing scenes** setting and a **warning before hanging scenes** exist for those who want them. All are off to begin with. That is all there is. Somebody who doesn't like this game doesn't have to play it.

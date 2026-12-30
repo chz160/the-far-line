@@ -127,7 +127,7 @@ Each screen draws the nearest 12 bodies and 30 stains, until D13's benchmark say
 
 - **Gore.** Wounds look like wounds. Limbs come off only in written scenes and blasts, for cost.
 - **"Less blood"** is a switch, off to begin with. It removes spray, pools and open wounds, never a death.
-- **Content note,** before play: *"This game is very violent. People and animals are killed, with blood, bodies and hangings. It also has alcohol, tobacco, gambling with game money, and chat with others. This is our own advice, not an official rating."* It gives no age, because it can be read before the age question.
+- **Content note,** before play: *"This game is very violent. People and animals are killed, with blood, bodies and hangings. It also has alcohol, tobacco, gambling with game money, and chat with others. This is our own advice, not an official rating."* It gives no age, because it can be read before the age question. A warning before hanging scenes is a setting, off to begin with, as [Microsoft suggests](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/123) **[opened]**.
 
 ## Everyone else dies for real
 
