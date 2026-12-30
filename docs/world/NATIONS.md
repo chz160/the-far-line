@@ -1,6 +1,6 @@
 # The nations
 
-Canon, second only to [SPINE.md](SPINE.md). Three Native nations own most of the ground this game is played on. They are the Orrimay, the Tolvat and the Hessik.
+Canon, second only to [SPINE.md](SPINE.md). [TONE](../TONE.md) rules on violence. Three Native nations own most of the ground this game is played on. They are the Orrimay, the Tolvat and the Hessik.
 
 ## In one page
 
@@ -11,9 +11,10 @@ Canon, second only to [SPINE.md](SPINE.md). Three Native nations own most of the
 | Seat | Ossimer, 8,000 people | Steddar, 6,000 | Hask in summer, Coldwater in winter |
 | People | About 40,000 | About 22,000 | About 15,000 |
 | Quarrel at home | Should the river come back? | Should the grass be let? | Is mine money clean? |
+| What they are ashamed of | Twenty-nine people sent off a landing | A gate that opened at breakfast | A locked hut, and six people nobody warned |
 | What the Railway calls them | The O'Rimmeys | Toll Flats | The Hassocks |
 
-**The seats are off the playable map.** Players see their lamps, freight, newspapers and lawyers. No place is added to the 576. Every person below stands somewhere that already exists, or off the map.
+**The seats are off the playable map.** Players see their lamps, freight, newspapers and lawyers. No place is added to the 576. Everybody below stands somewhere that already exists, off the map, or in a grave.
 
 **The loop is a tenant.** The nations kept their title and let the ground. Mudwater pays Ossimer a dollar a lot each year, and Odessa Pike pays for the whole street and adds it to breakfasts. Assay digs under a Hessik mineral lease. The Marshes and Dunns graze on Tolvat paper. San Perdido and Mercy bought their sites from the Orrimay, fairly. Most people on the loop have forgotten they have a landlord. The landlords have not.
 
@@ -33,9 +34,13 @@ The name means *tied up here*, as a boat is. A Railway clerk heard it as O'Rimme
 
 **Economy.** River freight, now mostly wagon freight. Rope, orchards, brick, printing, marine insurance and lawyers.
 
-**Law on land and passage.** Water and the first sixty paces of bank belong to the nation and cannot be sold. Anyone may land and walk through. Staying past the third night takes a mooring receipt. Title lapses if no dues are paid for twenty years.
+**Law on land and passage.** Water and the first sixty paces of bank belong to the nation and cannot be sold. Anyone may land and walk through. Staying past the third night takes a mooring receipt, unless somebody is after you. Title lapses if no dues are paid for twenty years.
 
 **Stories and forgetting.** They drop things on purpose, by vote, and enter what was dropped in the Lapse Book. "A thing put down isn't lost." It has failed them once. The rule that two people must hold a landing register lapsed one hot afternoon when everyone wanted to go home. The next winter one man sold the register with the river's name in it.
+
+**What they are ashamed of.** In the second winter of the Counties War, twenty-nine people who had walked off bound land in the Lower Counties tied up at Casmer Landing. The nation was neutral, and a patrol was working its way down the bank after them. On the fourth morning the landing asked for a receipt they did not have. The patrol caught them on the bank road by noon, shot nine and took the rest back. The law has had its exception since then. The nine names are read out with it every spring. Sabine Marrow, who was one of the twenty taken back, comes to hear that it is done properly. She does not stay for the soup. Corimel Aster once moved to enter the whole business in the Lapse Book, out of kindness. He lost by one vote.
+
+**Their dead.** Nine of the twenty-two farmers who rode to warn the Hollow of the flood were Orrimay, and none of the twenty-two came back. The suit over the river has killed two more. Lorrin Casmer, who had lost an orchard to the water, shot his sister's husband, Emeric Dorell, on the court steps in Ossimer, and was hanged for it. Both families still send a lawyer. The year after the river went, Rossamer Tew stood on the dry bed and charged the Railway's wagons their dues. He was found drowned, on dry sand, nine miles from the nearest water. The doctor wrote down both facts. A line agent paid for the burial.
 
 **Dealings.** They sue the Railway about once a month and ship freight on it daily. Their weekly, *The Landing*, is sixty years older than *The Long Memory*, which prints FIRST PAPER IN THE VALLEY on its front page. Many of the Unlisted are Orrimay who owe somebody. They find the Drovers loud and buy their beef.
 
@@ -53,9 +58,9 @@ The name means *tied up here*, as a boat is. A Railway clerk heard it as O'Rimme
 
 **Hallamy Tew**, harbour-mistress of the Dry Course. *Bonelight, v1.* At Plume's Moorings, with a stamp.
 - *Wants* dues paid on the dry river every season. If twenty years pass without any, the nation loses the bed, and it is nineteen since the water went.
-- *Hides* that Osric Plume's nickels, which he banks in case the river wants its landing mended, are the only dues anyone has banked. He is the nation's last wharfinger and nobody has told him.
+- *Hides* that Osric Plume's nickels, which he banks in case the river wants its landing mended, are the only dues anyone has banked. He is the nation's last wharfinger and nobody has told him. Rossamer was her brother, and she took the post the week he was buried.
 - *Says* "Vessel's name? The horse, then."
-- *In v1.* She stamps the tenth receipt that makes you a registered boat. In *Low Water* she is at the finish. A new name for the course is a gift to the Railway's lawyers, so she enters yours as a nickname, for one season. The prize stands.
+- *In v1.* She stamps the tenth receipt that makes you a registered boat. Ask about her brother and she says that he drowned, and lets you look at the sand. In *Low Water* she is at the finish. A new name for the course is a gift to the Railway's lawyers, so she enters yours as a nickname, for one season. The prize stands.
 
 **Illiam Soray**, Mudwater correspondent of *The Landing*. *Mudwater Hills, v1.* The funny one. Files from a bench at the station.
 - *Wants* to beat Zenobia to one story.
@@ -70,7 +75,7 @@ The name means *tied up here*, as a boat is. A Railway clerk heard it as O'Rimme
 
 **Sorrimer Esk**, retired landing-keeper. *Candlewick; Acts 2 and 3.* The villain. Rich, charming, eighty.
 - *Wants* to die respected.
-- *Hides* that he sold the river's register to the Railway, and asked what it was for first. He bought his house above the flood line the month before the flood. He later signed for ground at the Far Line that was not his to give.
+- *Hides* that he sold the river's register to the Railway, and asked what it was for first. He bought his house above the flood line the month before the flood. He went to the service for every one of the twenty-two riders, and spoke at nine. He later signed for ground at the Far Line that was not his to give.
 - *Says* "I warned a good many people to buy uphill. Nobody asked how I knew."
 
 ---
@@ -79,11 +84,11 @@ The name means *tied up here*, as a boat is. A Railway clerk heard it as O'Rimme
 
 The name means *on this side of the gate*. A Railway draughtsman took it for a place, and Toll Flats appeared on the company map for nine years as a swamp.
 
-**Where they live.** This Side is the whole basin inside the loop. What players call the Territory is its open strip: the White Token Road, the rougher trails, and the ground a rifle can reach from them. Behind that is the closed country, with the herds and Steddar, whose street lamps show from Smoke All Round. The edge is a plain fence with a gate and a bell. Ring it and somebody comes, asks what you want, and says no.
+**Where they live.** This Side is the whole basin inside the loop. What players call the Territory is its open strip: the White Token Road, the rougher trails, and the ground a rifle can reach from them. Behind that is the closed country, with the herds and Steddar, whose street lamps show from Smoke All Round. The edge is a plain fence with a gate and a bell. Ring it and somebody comes, asks what you want, and says no, unless there is a gun behind you.
 
 **Government.** Seven grazing districts send two members each to the Sitting. They elect a First Clerk to run things, and distrust any grander title. Five road wardens cover the open strip.
 
-**Why the strip has no law.** It does have some. Tolvat law there protects grass, water, livestock, graves and Tolvat citizens, and it is enforced promptly. What visitors do to each other is, by statute, their own affair. The Sitting looked at the first gangs, priced the constables, and voted thirteen to one.
+**Why the strip has no law.** It does have some. Tolvat law there protects grass, water, livestock, graves and Tolvat citizens, and it is enforced promptly. What visitors do to each other is, by statute, their own affair. The Sitting looked at the first gangs, priced the constables, and voted thirteen to one. It does pay for the burying, because the law protects graves, and that has its own line in the budget.
 
 **The argument.** Grass money. The Drovers' Table and the cattle families pay for the Tolvat schools. The Renters want longer leases. The Closers want everybody out and the gates shut.
 
@@ -96,6 +101,10 @@ The name means *on this side of the gate*. A Railway draughtsman took it for a p
 **Harrow stood on Tolvat ground.** The branch had two ends, Mudwater and the gravel pit, so it got its leave. The town was a tenant on a thirty-year lease with nine to run. The Railway bought the name and believed the ground came with it. The lease was never sold, and it is still in force.
 
 **Stories and forgetting.** A story has an owner, like a cow. You may tell it if you say whose it is. A story with no owner is a stray, and is advertised in the Steddar paper for thirty days. It fails when an owner dies with nobody told, and the strays column is getting longer. Kettrin has written READ THIS EVERY MORNING on the Harrow lease. It works until about lunch.
+
+**What they are ashamed of.** The winter after the vote on constables, three people on the strip rang at a gate into the closed country for most of a night, with a gang coming up behind them. They were Obie Colburn, his sister Tilda and their carter, Royce Fetter. A warden came and asked what they wanted. The law gave her one answer, so she rode to Steddar to ask for another. Steddar said yes. It arrived at breakfast. All three were dead on the wrong side of the gate, and Tilda Colburn still had the bell rope. A warden may now open first and ask afterwards. The statute stands. Somebody moves to repeal it every year, and loses.
+
+**Their dead.** Kessit Stenn, a gatekeeper, was killed in the Line War, and the Tolvat hanged a Marsh hand, Webb Carrow, for it. Kessit's son Dravit takes the Marshes' rent now. When the Railway was applying for the second time, Juvet Kossk held a survey party at her gate over one blank line on the form. On the fifth morning the gate was open and she was in the ditch. Kettrin has a page of the company's ledger for that week. It says *clearance, one*, between gravel and rope. The wardens kill as well. Last spring Kostra Venk told a drover, Harlan Boake, to stand still. He reached into his coat, and she shot him dead. He was getting out his leave. It was one of Kolm's. She had done it by the book, and has read the book a good deal since.
 
 **Dealings.** They ship cattle by the Railway and check its sums. They think the Tellers print strays. Civil Ivy pays camp rent in a different false name each month, always on time. They let grass to the Drovers' Table and count the cattle themselves. With the Clementine company they have a lease in Dry Gulch at one free show a year. Steddar reviews it.
 
@@ -110,13 +119,14 @@ The name means *on this side of the gate*. A Railway draughtsman took it for a p
 - *Hides* that somebody still pays Harrow's rent. An envelope comes on the first of each month, in cash, smelling of peppermint.
 - *Says* "Where does it start, where does it stop, and when are you leaving? People find the third one rude."
 - *In v1.* She registers the token Halloran gives you in 1.6. When you come back from the middle she shows you the envelopes. Prosper Keene has been paying the rent on his own town, and does not know that either. In 1.7 she rides to Lastly to say that the landlord has not consented to any sale. Keene shows her a paper saying that the landlord has.
+- She keeps the burial book for the strip as well. "They've all got a last day," she says. "It's the one line I never have to chase."
 - Her grandmother sold lunch to the first outlaws. She owned the ground, and had come to see who they were. It was she who asked two gangs, in the famous quiet, whether anyone else was hungry.
 
 **Radvat Kolm**, member of the Sitting for the open strip. *Territory slice, v1, and Act 3.* The crook. Beautiful gloves.
 - *Wants* to be the man who let the Railway through, at a percentage.
-- *Hides* a retainer from the Railway's land office.
+- *Hides* a retainer from the Railway's land office. He also hides the stub of Harlan Boake's leave, which is still in his receipt book. He sent flowers.
 - *Says* "Everyone who comes to me gets a piece of paper. Some of them even get a good one."
-- *In v1.* He sells leaves at the Paste Kettle for half Kettrin's price. They have a lovely seal and mean nothing. Kettrin swaps yours for a real one, with a sigh. He signed the landlord's consent for Lastly, which one member cannot do alone. Take her his receipt book and he is fined, and pays the same day, in new Railway notes. She writes down the numbers.
+- *In v1.* He sells leaves at the Paste Kettle for half Kettrin's price. They have a lovely seal and mean nothing, and one man has died reaching for his. Kettrin swaps yours for a real one, with a sigh. He signed the landlord's consent for Lastly, which one member cannot do alone. Take her his receipt book and he is fined, and pays the same day, in new Railway notes. She writes down the numbers.
 
 **Ostrik Grell**, shepherd. *Territory slice, v1.* The funny one. At the Forecast Sheep.
 - *Wants* one traveller to believe that the sheep are his.
@@ -132,7 +142,7 @@ The name means *on this side of the gate*. A Railway draughtsman took it for a p
 
 **Sabrit Tove**, road warden on the Big Grass side. *Big Grass, Act 2.* Twenty-three.
 - *Wants* to drive a train. She has written to Lin Baozhen four times and had back four lists of corrections, which she has framed.
-- *Hides* them from her mother, who is a Closer.
+- *Hides* them from her mother, who is a Closer. She has the post because Bristet Vorsk was shot off her horse in it, by a fence rider who said he had taken her for the law. He was right, and it hanged him. Sabrit has not had to shoot anybody yet. She has stopped saying so out loud.
 - *Says* "There's a bell on the wire. In all these years not one of you has rung it. You just stand there being brave."
 
 ---
@@ -153,6 +163,10 @@ The name means *the ones on this slope*. The company writes Hassock, and once se
 
 **Stories and forgetting.** They go round. Every house has its list of huts, graves and old people, and somebody calls at each before the snow and after it. You bring coal. You need not say anything. It fails where the road closes, and nothing on paper says that anyone ever came.
 
+**What they are ashamed of.** Two things, and they will talk about one of them. That is the locked hut, where twenty-two of the tunnel crew froze. One warden did it, and the houses say "we". The other is the creeks. The houses knew about the water for two summers. They sent Assay's superintendent a jar from each creek. They did not send word downstream, because the hospital was not paid for. Six people died of it. Two were the children of Moll Ruddock, who runs the hospital laundry now. She says it is a good hospital. The six names are painted inside the front door, and somebody from the houses goes over them each autumn.
+
+**Their dead.** The Skorrik and Hennik houses killed five people between them over where a cairn stood. It ended in Coldwater, when Hennik Soss got up and explained, fairly and in full, why the Skorriks had been right to shoot his brother. It took him an hour. Nobody asked for a vote. The winter the line was laid, the crews struck for their fares home, and the Railway's line agents shot three of them at a water tank: Kassin Orrek, his cousin Kassin Behr, and a cook, Rhosk Immel. The rest finished the track. At the hiring dinner they drink to the three first and then to the work.
+
 **Dealings.** They built much of the Railway and are proud of the work. Hiring is settled each autumn in Coldwater, over one long dinner. They think the Tellers talk instead of visiting. They like the Unlisted, who never overstay. They find the Tolvat fussy about gates and the Orrimay fussy about everything.
 
 **For artists.** Dense felted coats with two rows of buttons, high collars, hobnailed boots, brass-rimmed snow glasses. Mustard, grey, blue-black. Never red in White Pass, where red is for one scarf. Tall narrow stone houses, steep roofs, a door at ground level and another on the floor above for snow. Music: brass band, deep singing, a musical clock.
@@ -171,11 +185,11 @@ The name means *the ones on this slope*. The company writes Hassock, and once se
 - *Wants* his rent, one pat in twelve, and peace with the bear.
 - *Hides* that he put the lock on the bear's side, and that the bear has worked it out and closes it behind her.
 - *Says* "It's my crack. The bear's a subtenant."
-- *In v1.* He stores half the valley's butter and pays you to deliver it past the bear. In *Forty Pounds of Butter* he is who you are robbing. He assumes it is a delivery and holds the lantern.
+- *In v1.* He stores half the valley's butter and pays you to deliver it past the bear. In *Forty Pounds of Butter* he is who you are robbing. He assumes it is a delivery and holds the lantern. He makes no jokes about the Henniks. His father fired the shot.
 
 **Sennik Halla**, hut warden on the Stage Road. *White Pass, Act 2.* The wrong one.
 - *Wants* never to be thanked.
-- *Hides* that nine winters ago she locked her hut to save coal for people she knew. The tunnel crew reached it at night. Twenty-two of them are in the Number Field.
+- *Hides* that nine winters ago she locked her hut to save coal for people she knew. The tunnel crew reached it at night, and twenty-two of them froze. They are in the Number Field.
 - *Says* "It has no door. Don't build me one."
 - Afterwards she took the walls down so that nobody could lock it again, herself included. That is the Stove With No House. Travellers may put up planks. When there are enough to hang a door on, she takes them down.
 
@@ -185,8 +199,8 @@ The name means *the ones on this slope*. The company writes Hassock, and once se
 - *Says* "It's clean coal. I had it looked at."
 
 **Hasken Ulle**, keeper of the Autumn Ground. *The Far Line, Act 3.* Itha's grandmother, seventy-nine. She sits at the lit one of the Fourteen Chimneys.
-- *Wants* her road back. The tunnel's spoil was tipped on it.
-- *Hides* how many letters she has written. No mail leaves a station with no arrivals. She has them in order.
+- *Wants* her road back. The tunnel's spoil was tipped on it, and on her brother.
+- *Hides* how many letters she has written. No mail leaves a station with no arrivals. She has them in order. The first says that her brother Orsk is under the spoil. The fourth says that her son Dirrik, Itha's uncle, has been shot.
 - *Says* "Everyone who comes through that hole asks if I'm lost. I'm at home. It's four o'clock."
 
 ---
@@ -197,9 +211,13 @@ The name means *the ones on this slope*. The company writes Hassock, and once se
 
 **The Autumn Ground** is the country past the mountain, which the Railway calls the Far Line. It was the shared late pasture, with a fair, until tunnel spoil closed the road over the top nine years ago. About sixty people were left on that side. When the Railway found lost people making tea, several of them were not lost.
 
-**Quarrels.** The Tolvat say Hessik ice riders leave gates open. The Hessik say it was one gate. Both owe the Orrimay for boats. The Orrimay owe both for a bridge. Weddings go on throughout.
+**Its dead.** The last wagon home from the fair was on the road when the spoil came down. Hasken Orsk, Ulle's brother, his wife Shev and two wool carters, the brothers Issik Hald and Issik Roke, are still under it. The line agent, Horace Birtles, heard them, and said to keep tipping. Seven of the people left on the far side have been buried there since, and four have gone to the Hush. In the first winter Skorrik Dahl climbed up to look for a way over the spoil, and Berrit Varn, a Tolvat drover, climbed up to look for him. They were found in June, sitting together. Maurel Lorune died having a daughter. The girl is eight, and is the only citizen the three nations have ever registered on one form. Hasken Dirrik, Ulle's son, pulled up the Railway's stakes on a Monday, with the survey party watching, and Birtles, now the constable at Terminus, shot him. The families have done it on Sundays ever since. The company wrote to regret the day of the week. Six years ago another agent shot Tarvit Keld, a Tolvat farmer, off his own haystack, because the station wanted the rest of the meadow.
 
-**Across the line in La Frontera.** The old river ran through the canyon there, and Orrimay and Tolvat families live on both banks. The Republic wants them to register and the Cimbra rising wants them to march. The Republic's dam drowned three landings along with Las Orillas. The rising says it wants land returned. The Orrimay have asked it, in writing, to whom.
+**Quarrels.** The Tolvat say Hessik ice riders leave gates open. The Hessik say it was one gate. Both owe the Orrimay for boats. The Orrimay owe both for a bridge. Weddings go on throughout. Now and then so does a killing. Whoever did it is tried at home, by their own side, and the other side sends somebody to watch.
+
+**The Counties War** ended twenty-four years ago. The three stayed out of it. Both armies crossed their ground, and neither paid the dues. All three still send the bill each spring. The one to the Lower Counties comes back marked NO SUCH ADDRESS.
+
+**Across the line in La Frontera.** The old river ran through the canyon there, and Orrimay and Tolvat families live on both banks. The Republic wants them to register and the Cimbra rising wants them to march. The Republic's dam drowned three landings along with Las Orillas. The gates were shut at night, nine days early, and ninety-four people drowned. The rising had read the telegram and told nobody. It says it wants land returned. The Orrimay have asked it, in writing, to whom. Each spring the families read the drowned registers aloud over the water. Last year a Republic patrol shot Morrel Tirral for doing it after curfew. Dos Campanas has two curfews, and he was keeping the other one. The rising put him on a poster and spelled him wrong.
 
 **The Hush takes them too.** There are Hushed in all three nations. The Orrimay lost a law on a hot afternoon. The Tolvat have a column of strays. The Hessik have a list of visits and no note of who made them. Ask any of them what the Hush is and they ask what you have heard.
 
@@ -207,13 +225,13 @@ The name means *the ones on this slope*. The company writes Hassock, and once se
 
 # What the plot now rests on
 
-**Whose law the Railway breaks in Act 3.** Tolvat law. With the loop cut, the new line starts at Halfwater Junction, crosses No Name's range to Dead Man's Telegraph, goes down the one street in Truce, through the Shortcut and Harrow's leased ground, and out at San Perdido. The plan carries on past San Perdido as an arrow, marked ONWARD. The company holds a leave signed by Radvat Kolm alone. It has one end, no last day and no vote of the Sitting.
+**Whose law the Railway breaks in Act 3.** Tolvat law. With the loop cut, the new line starts at Halfwater Junction, crosses No Name's range to Dead Man's Telegraph, goes down the one street in Truce, through the Shortcut and Harrow's leased ground, and out at San Perdido. The plan carries on past San Perdido as an arrow, marked ONWARD. The company holds a leave signed by Radvat Kolm alone. It has one end, no last day and no vote of the Sitting. When the stakes go in, a line agent shoots Vikkel Stull, one of the five road wardens, for asking where the road stops. Stull is a Tolvat citizen, so that is not the visitors' own affair.
 
-**Who answers for it.** Kettrin Stavo brings the case in the parley room at Truce, with your evidence and her list of banknote numbers. The Sitting's judges stop the line and break Kolm. That settles the trespass. No court has a law against spending a town's name. So the outlaws hold the other trial, at Buzzard Court. The Sitting rents them their own pit for a dollar and sends someone to watch.
+**Who answers for it.** Kettrin Stavo brings the case in the parley room at Truce, with your evidence and her list of banknote numbers. The Sitting's judges stop the line and break Kolm. She enters the ledger page about Juvet Kossk as well, and nobody is charged, because it is not signed. That settles the trespass. No court has a law against spending a town's name. So the outlaws hold the other trial, at Buzzard Court. The Sitting rents them their own pit for a dollar and sends someone to watch.
 
 **Who gives leave at the Far Line.** The three signatories to the Salt Paper: Hasken Ulle, Kettrin Stavo, who takes the seat Kolm was after, and Ellamar Oriel, who takes Esk's. Leave is for one stretch at a time. It gives two ends, a last day, and the names the ground already has. If all three sign, the season's railroad vote opens to players. If one refuses, there is no vote that season, and both papers print the reason. The first thing they ask for is the old road, dug wide enough for wagons.
 
-**Who pulls up the stakes.** Ulle and the families past the mountain, every Sunday. The Railway's men put them back every Monday. Nobody gave proper leave. The field book has Sorrimer Esk's signature and two lines left blank.
+**Who pulls up the stakes.** Ulle and the families past the mountain, every Sunday, because of what happened on a Monday. The Railway's men put them back the next day. Nobody gave proper leave. The field book has Sorrimer Esk's signature and two lines left blank.
 
 **Whose names the map leaves out.** The names of the Autumn Ground: about four hundred pastures, fords, camps and graves, some with one name and many with three. To the people who use it the White Prairie is grass, and they wonder why visitors walk as if on ice. The public names are in a printed list that Ulle sells for a nickel. Read one in the right place and the ground there stays drawn. Family places have names as well. The game says, "This has a name. You have not been told it," and leaves it there. Players may describe, and may not rename or claim.
 
@@ -227,4 +245,5 @@ The name means *the ones on this slope*. The company writes Hassock, and once se
 - Put them in crowds, shops, queues, card games and posses in every region. A player hears one being petty before hearing one being wise.
 - No feathers, war paint, fringe, beadwork, tipis, totems, masks or flute-and-drum cues. No burial-ground curses, prophecies, animal guides or shamans. If a script needs a ritual, it is a committee meeting.
 - No personal name is a phrase in English. No chiefs, braves or princesses. Offices are Reader, First Clerk, warden, house.
-- Bandits, claim jumpers and enemies in version 1 are never identified by nation. Kolm is a crook with a desk.
+- They kill and are killed like anyone else. Give the dead a name, the killer a reason, and somebody the job of living with it. Never a raid, a heap of nameless bodies, or a death that is there to mean something.
+- Nameless bandits, claim jumpers and other enemies are never identified by nation. When somebody from one of the three pulls a trigger, it is a person the player can go and talk about. Kolm is a crook with a desk, and the desk has killed a man.
