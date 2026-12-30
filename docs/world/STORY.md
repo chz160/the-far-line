@@ -116,7 +116,7 @@ In the morning you take the key to Assay, since its brass matches the weights th
 
 **What you do.** Take the **bounty** on Minnie Haskett, who robbed the last person to carry a copy of that ledger out of town. That was Dulcie, who lost the post bag and the company's horse and walked home. **Track** Minnie to Paymaster's Rock and settle it, by [one of the ways below](#minnie-haskett-counts-to-five). The reward is paid once per character, so nobody can farm her. Then go to the Stuck Dredge at night. A watchman nobody has seen by day runs it, to dig up what the company tips in the river: iron nameplates, all blank.
 
-**Who you meet.** Whitlow, Itha, the watchman and Minnie, who counts out loud and is proud of getting to five.
+**Who you meet.** Whitlow, Itha, the watchman and Minnie, who counts out loud and is proud of getting to five. Dulcie brings the post through the glass in the street, and gets one more sentence into the one about the hat.
 
 **The turn.** Whitlow puts a blank plate on the scale. Then he puts on one from a crate the Railway sent to be weighed. It is identical, but stamped with a town's name, and it is heavier by nine pounds. Itha lifts one in each hand and puts them down quickly. She has never been wrong by nine pounds. "I am paid not to find that interesting," he says.
 

@@ -116,7 +116,7 @@ A tick is 600 ms (D3). Buttons: cover, next target, heal, leave. **Nerve** only 
 | What | Stays |
 |---|---|
 | Bodies, wilderness | 5 minutes; buzzards after 2 |
-| Bodies, towns | 2 minutes, then the cart |
+| Bodies, towns | 2 minutes, then the cart. 5 minutes where the town is Dilapidated, a Ruin or Gone |
 | A player's body | 90 seconds, then the mound (D72). The owner can take the goods at any time, strangers after 5 minutes, the winner's side never (D44) |
 | Named dead | Until the scene ends, then a grave |
 | Animals | Until skinned, or 5 minutes |
