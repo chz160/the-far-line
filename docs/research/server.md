@@ -2,13 +2,13 @@
 
 Researched 30 December 2026. Cloudflare facts come from its documentation search, read that day. Prices are US dollars on the paid plan, for 30 days. "Object" means a Durable Object: one small single-threaded server with its own database.
 
-**Short answer.** Sixty players in a zone and 300 to 1,000 online look workable on Cloudflare. If that many people were online all month, zones and connections would cost about **$30 at 10, $86 at 300 and $163 at 1,000**. Recording every item and coin change costs more than the zones do: with it, the estimate is **$30, $125 to $306, and $402 to $1,007**, depending on how many rows each change writes. A load test on Cloudflare must still prove it.
+**Short answer.** Sixty players in a zone and 300 to 1,000 online look workable on Cloudflare. If that many people were online all month, zones and connections would cost about **$30 at 10, $86 at 300 and $163 at 1,000**. Recording every item and money change costs more than the zones do: with it, the estimate is **$30, $125 to $306, and $402 to $1,007**, depending on how many rows each change writes. A load test on Cloudflare must still prove it.
 
 ## Decisions
 
 1. **Use one Durable Object per zone copy.** It fits the design, needs no machine care, and *empty* zones cost nothing. A zone with one person in it costs the same as a full one. *Confidence: high on fit, medium on 60 players until tested.*
 2. **Run the 600 ms tick from an in-memory timer, not alarms.** Alarms can be up to a minute late and cost slightly more at this speed. Re-arm a short `setTimeout` each tick, and stop when the zone is empty. *High.*
-3. **Keep standoffs inside the zone's object.** A second, 100 ms beat runs for the duelists and watchers only. *Medium-high.*
+3. **Keep standoffs inside the zone's object.** A second timer, in steps of 100 ms, runs for the duelists and watchers only. *Medium-high.*
 4. **Let the zone hold the live character under a lease, and the Bank hold all money and items.** The zone owns position, health and combat. A per-player object holds the permanent character. The [Bank](data.md) is one object, so every trade is one transaction, in any zone. *High.*
 5. **Write packed rows, never one row per player per tick, and keep the Bank to few rows per change.** Row writes are the easiest way to get a huge bill. *High.*
 6. **Send binary changes for nearby things only, with a full snapshot on joining.** *High.*
@@ -144,8 +144,8 @@ The client opens the new socket behind a short travel scene, then closes the old
 
 - On iPhones, a new socket [can hang while connecting after returning from the background](https://bugs.webkit.org/show_bug.cgi?id=308073) (iOS 26.3, filed February 2026, reported still open). Losing Wi-Fi [may not fire a close event](https://bugs.webkit.org/show_bug.cgi?id=247943); that 2022 report is closed as "configuration changed", but Chrome has similar reports. These are bug reports, not documented behaviour. Never trust the socket's own state on any browser.
 - Ticks arrive every 600 ms, so 3 seconds of silence means trouble. Reconnect then, on returning to the page, and on a network change.
-- Allow 5 seconds per attempt. Wait 0.5, 1, 2, 4, then 8 seconds, with randomness so a restarted zone is not swamped.
-- Hold the character for 60 seconds. In the Territory it stays in the world and can be hurt, or pulling the plug becomes an escape. In a standoff the last chosen target stands.
+- Allow 4 seconds per attempt, as in [client.md](client.md). Wait 0.5, 1, 2, 4, then 8 seconds, with randomness so a restarted zone is not swamped.
+- Hold the character for 60 seconds. In the Territory it stays in the world and can be hurt or killed, or pulling the plug becomes an escape. In a standoff the last chosen target stands.
 
 ### Snapshots, changes and prediction
 
@@ -166,7 +166,7 @@ In a standoff, the server sends the draw time and an estimated clock offset. Tar
 | Upkeep | Little | Updates, security, database, monitoring | Same |
 | Networking | We build it | We build it | Rooms, [change syncing](https://docs.colyseus.io/faq) and [reconnects](https://docs.colyseus.io/room/reconnection) included |
 
-One machine would probably be cheaper at 300 and above, mainly because a database there has no charge per row. Rented prices move too: [Hetzner raised new orders sharply from 15 June 2026](https://wz-it.com/en/blog/hetzner-price-increase-june-2026-cpx-ccx-alternatives/), with some plans reported at more than double, after [an earlier rise in April](https://www.hetzner.com/pressroom/statement-price-adjustment/) that also hit existing servers. Its [US plan with 2 dedicated CPUs and 8 GB](https://www.hetzner.com/cloud/general-purpose/) is €43.99 before tax. For one owner, $100 to $150 a month is less than the time spent running machines. If the bill nears $300, first cut rows per change. Next, consider moving only the Bank to a rented database. Reconsider everything if the load test fails.
+One machine would probably be cheaper at 300 and above, mainly because a database there has no charge per row. Rented prices move too: [Hetzner raised new orders sharply from 15 June 2026](https://wz-it.com/en/blog/hetzner-price-increase-june-2026-cpx-ccx-alternatives/), with some plans reported at more than double, after [an earlier rise in April](https://www.hetzner.com/pressroom/statement-price-adjustment/) that also hit existing servers. Its [US plan with 2 dedicated CPUs and 8 GB](https://www.hetzner.com/cloud/general-purpose/) is €43.99 before tax. For one owner, $100 to $150 a month is less than the time spent running machines. The working ceiling is $200 a month ([D56](../DECISIONS.md)). At 10 rows a change, 300 people online all month would pass it. So first cut rows per change. Next, consider moving only the Bank to a rented database. Reconsider everything if the load test fails.
 
 There may be a later way out: on 3 December 2026 Cloudflare announced experimental support for self-hosting objects across several machines with its open-source runtime, `workerd`. Do not plan v1 on it.
 
@@ -186,8 +186,8 @@ There may be a later way out: on 3 December 2026 Cloudflare announced experiment
 - **Restart recovery.** *Test: kill a zone with 60 players; the tick is running again within 5 seconds of the first reconnect. 60 silent players stay connected for 30 minutes.*
 - **Client connection manager.** *Test: on a real iPhone and Android phone, play resumes within 5 seconds of unlocking or switching from Wi-Fi to mobile data.*
 - **Walking prediction.** *Test: at 300 ms round trip, a tap shows a response within 100 ms, and correct walking never snaps back.*
-- **Standoff beat and clock.** *Test: with 50, 300 and 800 ms delays and one dropped player, everyone sees the same result.*
-- **Drain before deploy.** Announce, block new standoffs, save, sleep, then update. *Test: 300 bots return within 60 seconds with no lost items.*
+- **Standoff steps and clock.** *Test: with 50, 300 and 800 ms delays and one dropped player, everyone sees the same result.*
+- **Drain before deploy.** Announce, block new standoffs, wait up to 60 seconds for the running ones, save, sleep, then update. *Test: 300 bots return within 60 seconds with no lost items.*
 - **Load test on Cloudflare.** *Test: 60 players in one zone for 2 hours, then 1,000 across zones; 99% of ticks within 50 ms of schedule, and under 60 MB of memory per isolate.*
 - **Limits on input.** *Test: a client sending more than 10 messages a second is slowed, then dropped.*
 - **Cost panel** showing live zones, messages and rows per player-hour. *Test: forecast within 15% of Cloudflare's usage page; alerts at 50%, 80% and 100% of the owner's figure.*

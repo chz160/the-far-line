@@ -47,7 +47,7 @@ Researched 30 December 2026. "DO" means Cloudflare Durable Object. Figures marke
 4. writes ledger lines that sum to zero for each kind of asset;
 5. saves the result.
 
-Creating money is a transfer from a named "world source" account; destroying it is a transfer to a "world sink". Money is whole units, never decimals.
+Creating money is a transfer from a named "world source" account; destroying it is a transfer to a "world sink". Money is counted in whole cents, never decimals.
 
 **Across the boundary.** Operation IDs describe the event, not the attempt: `quest:{character}:{quest}`, `death:{id}`, `loot:{spawn}:{character}`. The sender records the event and outbox row together, then sends until the Bank answers. If it does not know what happened, it sends the same ID again. Keep one-time IDs (quests, deaths) for ever and other IDs longer than the 35-day outbox. Count this in the Bank's storage.
 
@@ -149,7 +149,7 @@ Limits here are *design* starting values.
 - **Trade and market escrow.** Test: cancel, buy and expire a listing at the same moment, 10,000 times; exactly one succeeds. Changing an offer clears both confirmations.
 - **Load test.** Test: 200 operations a second for one hour, 95% finished within 100 ms at the Bank. If it fails, reduce operations before considering shards.
 - **Ledger archive.** Files go to R2 every minute, numbered and hashed. Test: rebuild all balances from a checkpoint plus files. A missing file raises an alarm, and no row is trimmed before its file is verified. Uploading a file twice is harmless.
-- **Reconciliation.** Fast checks every five minutes, a full check nightly. Test: a planted extra coin is found, alerted, and pauses transfers automatically.
+- **Reconciliation.** Fast checks every five minutes, a full check nightly. Test: a planted extra cent is found, alerted, and pauses transfers automatically.
 - **Emergency stop.** Separate switches for trade, market, shops, new money, and all writes. Test: once the switch is confirmed, no later transfer commits; players see a plain notice; walking and talking still work.
 - **Repair tool.** Trace an item or operation, preview a correction, then apply it with a reason. Test: a planted duplicate passed through five players is traced and removed by new ledger lines, with no history edited.
 
@@ -162,7 +162,7 @@ Limits here are *design* starting values.
 
 **Accounts**
 
-- **Guest play.** Test: a new visitor is in the game with no form and returns after 30 days with the same character, in Safari and Chrome. Guest cookies last up to 400 days, renewed on each visit.
+- **Guest play.** Test: a new visitor is in the game after the age question, with no other form, and returns after 30 days with the same character, in Safari and Chrome. Guest cookies last up to 400 days, renewed on each visit.
 - **Guest transfer.** A short-lived, one-use code moves the guest to another browser or the Home Screen app. Test: Safari to Home Screen on a real iPhone keeps the character.
 - **Upgrade.** Test: attaching an email or passkey keeps the same character ID and all property. If that email already has an account, the player chooses; characters are never merged silently.
 - **Email codes.** Ten-minute life, five guesses, one use, tied to the requesting browser. Also at most 20 wrong guesses per account a day: ten codes an hour with five guesses each would otherwise allow 1,200 tries, a 0.12% chance daily. Test: a sixth guess fails, the daily cap holds across new codes, and known and unknown addresses get the same reply.

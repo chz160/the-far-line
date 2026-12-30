@@ -4,7 +4,7 @@ Checked 30 December 2026. Most pages could not be opened, so linked facts come f
 
 ## Decisions
 
-1. **Put themes and standoffs on one grid: 100 BPM, 4/4, D minor, one shared chord loop.** A beat is 0.6 s, the same as the proposed server beat. Region scores need not follow it, or the whole game will sound alike. They fade to a drone when a theme passes. *Sure of the sums; the composer must agree the key and tempo.*
+1. **Put themes and standoffs on one grid: 100 BPM, 4/4, D minor, one shared chord loop.** A beat is 0.6 s, the same length as the server's tick. Region scores need not follow it, or the whole game will sound alike. They fade to a drone when a theme passes. *Sure of the sums; the composer must agree the key and tempo.*
 2. **A human composer writes the 48 motifs. Agents build the player, tools and tests, not the tunes.** Tunes written by an AI tool, including note data from a coding agent, may have no owner. *Very sure for the US.*
 3. **Mix recordings with note data.** Record lead phrases (whistle, trumpet) with real players. Play backing from note data through small sampled instruments we own. *Fairly sure; test by ear.*
 4. **Ship each sound twice: stereo or mono Opus in WebM, and AAC in MP4.** Pick by decoding a tiny test file, not by asking the browser. Never put Opus in MP4. *Sure.*
@@ -113,12 +113,12 @@ Give each seat a fixed register (low, middle, high), so two trumpets never fight
 - Proposed sequence:
   1. The phone estimates server time from several small messages, trusting the fastest replies.
   2. The server sends start time and themes at least 3 s ahead.
-  3. The server picks one of three song lengths and reveals it two bars (4.8 s) before the draw. The music queue works one bar ahead, so one bar's notice would arrive too late.
+  3. The server picks one of three song lengths and reveals it 4.9 s before the draw, just over two bars, and never earlier. The music queue works one bar ahead, so one bar's notice would arrive too late. The music and the camera must cope if it arrives as late as 3.3 s before.
   4. The visual cue follows server time. Sound is shifted to match it.
   5. The phone sends each target change. The server uses arrival time and confirms each one on screen.
   6. At the draw, the last target received stands. The result is shown at once.
 - Someone on a slow connection loses the last fraction of a second for changing target. Show a "locked in" mark only when the server has confirmed it.
-- A cheat can learn the ending two bars early. The gain is small, since the closing bars tell everyone that the draw is near.
+- A cheat can learn the ending about two bars early. The gain is small, since the closing bars tell everyone that the draw is near.
 - On deployed Cloudflare Workers, `Date.now()` [moves only after input or output](https://developers.cloudflare.com/workers/runtime-apis/performance/). Test timing on a deployed copy.
 
 ### The visual cue
@@ -128,11 +128,11 @@ Proposal: a ring closes round the hand on the gun, one notch per beat. Three mar
 ### Sampled or synthesised
 
 - Synthesis is tiny. Plucked strings suit it, using [Karplus-Strong](https://theory.stanford.edu/~blynn/sound/karplusstrong.html) in an [AudioWorklet](https://developer.mozilla.org/docs/Web/API/Web_Audio_API/Using_AudioWorklet), away from the main thread. We found no phone speed figures.
-- Use synthesis for wind, drones and perhaps plucked backing. Record whistle and trumpet, and wordless voice if the owner agrees it fits the "no recorded speech" rule.
+- Use synthesis for wind, drones and perhaps plucked backing. Record whistle and trumpet, and wordless voice, sung by real people with signed rights (D49).
 
 ### Sound effects and ambience
 
-The scope needs far more than music: 12 weapons, 10 enemy types, 8 animals, hooves, doors, weather, trains, crafting, menus and quiet background sound for each place.
+The scope needs far more than music: 12 weapons, 10 enemy types, 8 animals, hooves, doors, weather, trains, crafting, menus and quiet background sound for each place. People and animals die here, so it also needs near misses, hits, wounds, falls and the noises of the dying, all wordless. A finishing scene needs the opposite: everything drops away, then one shot. See [death.md](death.md).
 
 - Sonniss's free bundles may be [used in commercial games without credit](https://sonniss.com/gdc-bundle-license/). They may not be passed on as sound effects or used to train AI. The [2026 bundle is about 7.5 GB](https://bedroomproducersblog.com/2026/03/16/sonniss-gdc-2026-bundle/). Read the licence text before use and keep a dated copy.
 - Give danger sounds priority over music, and limit how many play at once. In a crowd of 60, play only the nearest footsteps and hooves.
@@ -152,7 +152,7 @@ A finished mix is usually allowed. Separate layers and playable instruments ofte
 - **Registration:** applicants must [disclose AI material that is more than minimal](https://www.federalregister.gov/documents/2023/03/16/2023-05321/copyright-registration-guidance-works-containing-material-generated-by-artificial-intelligence).
 - **Tool terms:** Suno's help page calls paying users [the owner](https://help.suno.com/en/articles/2416769), but says ownership is [not the same as copyright](https://help.suno.com/en/articles/2746945). [New terms took effect in September 2026](https://suno.com/blog/suno-updates-tos) and tie commercial use to paid downloads. Changing terms are a weak base for a game's identity.
 - **Lawsuits:** a Munich court ruled largely [against Suno on 31 July 2026](https://inquisitiveminds.bristows.com/post/102ngsl/gema-v-suno-munich-court-finds-ai-music-training-and-outputs-infringe-copyright), covering training and outputs. It can be appealed. Warner settled in November 2025. Universal and Sony [are still suing, and reportedly filed a second case in September 2026](https://www.razklinghoffer.com/suno-udio-lawsuits-explained/). No US court has ruled on fair use in these cases.
-- **EU disclosure:** the rules [have applied since 2 August 2026](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act). Older tools had [until 2 December 2026](https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/) to mark their output. The Commission's guidelines of 20 July 2026 use [AI music resembling an existing artist's style](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005) as an example when discussing deepfakes in creative works. Generated music "in the style of Morricone" could therefore need a disclosure. Music written by a person does not.
+- **EU disclosure:** the rules [have applied since 2 August 2026](https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act). Older tools had [until 2 December 2026](https://labs.cloudsecurityalliance.org/research/csa-research-note-eu-ai-act-article50-watermarking-deadline/) to mark their output. The Commission's guidelines, [published on 12 November 2026](legal.md#eu-ai-act), use [AI music resembling an existing artist's style](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AC_202606005) as an example when discussing deepfakes in creative works. Generated music "in the style of Morricone" could therefore need a disclosure. Music written by a person does not.
 
 ### Working with a composer
 

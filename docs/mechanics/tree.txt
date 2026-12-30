@@ -42,8 +42,8 @@
 - Personal loot, need-or-greed rolls, or the leader decides
 - Bosses pay out once per week @wowlock
 
-# Combat | The most repeated action in most games, so its feel shapes everything else. | Fights that last too long, one best strategy, or lag deciding who wins.
-## Timing | F | A slow beat suits a duel, and forgives a weak phone connection.
+# Combat | The most repeated action in most games, so its feel shapes everything else. | Fights that drag, one best strategy, or lag deciding who wins.
+## Timing | F | A slow tick suits a gunfight, and forgives a weak phone connection. A long fight can still end in one shot.
 ### Server tick
 - The world updates every 0.6 seconds @osrstick
 - Under heavy load the real tick stretches slightly @osrstick
@@ -60,7 +60,7 @@
 ### Support roles
 - Wounds that only heal in hospitals or ranger camps @swg2
 - Buffs, crowd control and revives
-## Enemy behaviour | F | Outlaws should judge you by reputation, not level.
+## Enemy behaviour | F | Outlaws judge you by reputation, not level. They are shot, they bleed and they die, and the next one is somebody else.
 ### Noticing you
 - Enemies ignore players above twice their level @osrsaggro
 - Hunt range and attack range are separate @osrsaggro
@@ -68,7 +68,7 @@
 ### Giving up and returning
 - How far it chases before turning back
 - Whether it heals fully when it does
-- Respawn delay
+- Delay before the next one, who is another person with another name
 ## Duels and standoffs | F | This is ours to invent. Few MMOs have done it well.
 ### Agreeing to fight
 - Both sides accept the terms and the stakes
@@ -80,7 +80,7 @@
 - What each fighter can see of the other
 
 # Danger, death and conflict | Risk makes the safe parts feel safe and the rewards feel earned. | A few hunters drive out everyone else. Ultima Online learned this the hard way.
-## Where fighting is allowed | F | The Territory is lawless. Everywhere else is not.
+## Where fighting is allowed | F | Players can kill each other freely only in the Territory. It has no law for visitors.
 ### Zones
 - Safe, limited and lawless areas with rising rewards
 - Clear warning at the border
@@ -89,7 +89,7 @@
 - Attacking without consent and permanent death are separate choices @bartlebook
 - Personal PvP switch, declared wars, or duels
 - Protection for new characters
-## Marking the aggressor | F | Wanted posters. This is the system players will try hardest to cheat.
+## Marking the aggressor | F | Wanted posters, and a hunter may bring you in dead. This is the system players will try hardest to cheat.
 ### Attack flags
 - Attacking first marks you for 30 minutes; fighting back doesn't @osrsskull
 - Marked players lose everything instead of keeping three items @osrsskull
@@ -101,13 +101,13 @@
 - A new count resets the timer @uomurder
 ### Bounties
 - Farmed by friends with fake killers and staged deaths
-- Pay from the killer's losses, never as new money
+- Pay only from money already posted, at most a share of what the killer loses, never as new money
 - Cap, cooldown and repeat-kill rules
-## The cost of dying | F | Lose what you carry in the Territory. Elsewhere, lose time.
+## The cost of dying | F | A body, blood, and your name in the paper. You can lose what you carried in the Territory, and only time elsewhere.
 ### What you lose
 - Three items kept normally, none if marked @osrsskull
 - Experience loss, repair bills or a walk back
-- Permanent death as an optional mode
+- Permanent death as an optional mode, not in our first version
 ### Getting it back
 - Items wait in a grave and cost coins to reclaim @osrsdeath
 - Lost items used to lie on the ground for 60 minutes @osrsdeath
@@ -190,7 +190,7 @@
 ### Decay
 - Items lose durability with use or on death
 - Repair for less each time, or replace
-## Animals | L | Horses and cattle deserve more than a mount button.
+## Animals | L | Horses and cattle deserve more than a mount button. They can be shot from under you, hunted, skinned and eaten.
 ### Taming
 - Start within three tiles, stay within ten @uotame
 - Being hurt or losing sight stops the attempt @uotame
@@ -256,7 +256,7 @@
 - Rewards useful in that region @osrsdiary
 ### Daily and weekly tasks
 - Pull people back, but quickly feel like a job
-## Choice and consequence | L | Who you side with in a range war.
+## Choice and consequence | L | Who you side with in a range war, and who dies of it. Nobody says you were right.
 ### Branching
 - Exclusive outcomes, faction shifts, characters who remember
 - One-time events should leave a replayable version
@@ -270,7 +270,7 @@
 ### Trade-offs
 - Helping one side costs you with another
 - Standing fades with neglect
-## Law and crime | L | Sheriff, outlaw, and everything between.
+## Law and crime | L | Sheriff, outlaw, and everything between, bought sheriffs included.
 ### Law score
 - Runs from -10 to +10 @evesec
 - No effect until -2.0, and outlaw at -5.0 @evesec

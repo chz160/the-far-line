@@ -7,7 +7,7 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 | # | Decision | Why | How sure |
 |---|---|---|---|
 | 1 | Split the project in two now: a public code repository, and a private one for unreleased story, secrets, filter lists and cheat-detection limits | A public push cannot be reliably taken back | High |
-| 2 | Treat every deploy, and any unplanned drop, as a short reconnect: save, warn, close, rejoin in the same place | A zone with a constant beat never sleeps, so Cloudflare will reset it, sometimes without warning | High |
+| 2 | Treat every deploy, and any unplanned drop, as a short reconnect: save, warn, close, rejoin in the same place | A zone with a constant tick never sleeps, so Cloudflare will reset it, sometimes without warning | High |
 | 3 | Three environments: a preview per pull request, one lasting staging copy, and production. Put staging and load tests in a separate Cloudflare account | A Workers spending limit reached by a test stops every Worker in the same account. Give each preview its own databases and buckets too | High |
 | 4 | Build art as kits: Blender run by script for shared parts, code for simple props, a small fixed palette | Easy for agents to repeat and check | Medium |
 | 5 | Ship glTF with Meshopt. Use vertex colours or one palette texture. Use KTX2 only for larger textures | Quick to unpack, covers animation, and three.js supports it; flat colour needs few textures | Medium-high |
@@ -69,7 +69,7 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 - **Errors.** [Workers Issues](https://developers.cloudflare.com/workers/observability/issues/) groups server errors and can call webhooks or coding agents, once switched on. It does not appear to cover browsers, so clients must send errors to our own endpoint.
 - **Measures.** Analytics Engine keeps [3 months](https://developers.cloudflare.com/analytics/analytics-engine/limits/) and [samples its data](https://developers.cloudflare.com/analytics/analytics-engine/sampling/) when busy. Never count items with it.
 - **Private analytics.** Cloudflare Web Analytics is free and uses [no cookies, local storage or fingerprinting](https://developers.cloudflare.com/web-analytics/about/). Inside the game, count events such as "finished the tutorial" by day, without chat, names or full addresses.
-- **Zone cost.** Cloudflare's example of [100 always-running objects costs $412.50 a month in running time](https://developers.cloudflare.com/durable-objects/platform/pricing/), about $4.15 each before rounding. Requests and the $5 plan bring that example to $419.30. Stop the beat in empty zones.
+- **Zone cost.** Cloudflare's example of [100 always-running objects costs $412.50 a month in running time](https://developers.cloudflare.com/durable-objects/platform/pricing/), about $4.15 each before rounding. Requests and the $5 plan bring that example to $419.30. Stop the tick in empty zones. That is Cloudflare's example, not our bill: ours is estimated in [server.md](server.md), at about $30 a month for 10 online, $125 to $306 for 300 and $402 to $1,007 for 1,000. Logs, email and tax are not in those figures.
 - **Spending.** Since 13 November 2026 there are alerts and hard limits, [set separately for Workers and Durable Objects](https://developers.cloudflare.com/workers/platform/spend-management/). Neither is exact, and neither covers stored data. The Workers limit blocks every Worker in the account. The Durable Objects limit refuses new connections and all reads and writes to storage, but open connections keep running and keep costing. **So players could play on with nothing being saved.** Use alerts and our own player cap on production. A zone that cannot save must stop trades and close.
 - **Reaching the owner.** Cloudflare can send alerts by [webhook on every plan](https://developers.cloudflare.com/notifications/get-started/configure-webhooks/); PagerDuty needs a Business plan. Webhook to a phone app. Also use a checker outside Cloudflare, because Cloudflare's own alerts may fail with it.
 
@@ -83,7 +83,7 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 ### Moderation
 
 - **Do not use Google's Perspective.** It [closes on 31 December 2026](https://perspectiveapi.com/), tomorrow.
-- **Llama Guard 3** runs on Cloudflare at [$0.484 per million input tokens](https://developers.cloudflare.com/workers-ai/models/llama-guard-3-8b/), plus $0.030 per million out, with no data kept. Meta's own test shows a [4% false positive rate](https://huggingface.co/mav23/Llama-Guard-3-8B-GGUF). At that rate it would wrongly flag 400 of 10,000 harmless lines, before anyone says "I'll shoot that outlaw". The test used AI conversations, not game chat.
+- **Llama Guard 3** runs on Cloudflare at [$0.484 per million input tokens](https://developers.cloudflare.com/workers-ai/models/llama-guard-3-8b/), plus $0.030 per million out, with no data kept. Meta's own test shows a [4% false positive rate](https://huggingface.co/mav23/Llama-Guard-3-8B-GGUF). At that rate it would wrongly flag 400 of 10,000 harmless lines, before anyone says "I'll shoot that outlaw". The test used AI conversations, not game chat. People here talk about killing all day, because that is the game. Only a threat to a real person is an offence, so test for that difference.
 - **Clef-flash**, from October 2026, costs [$0.038 per million input tokens](https://developers.cloudflare.com/changelog/post/2026-10-09-clef-omni-workers-ai/) and returns a [probability per answer](https://developers.cloudflare.com/workers-ai/concepts/decision-models/), so we choose the cut-off. 100,000 checks a day at 200 tokens is about $0.76 a day, against $9.68 for Llama Guard. I found no accuracy figures for chat.
 - **Clef 2**, released 11 December 2026, is described as the most accurate of that family. It costs [$0.24 per million input tokens](https://developers.cloudflare.com/workers-ai/platform/pricing/), so $4.80 a day for the same load. Test both on our own lines.
 - **Call limits.** Cloudflare allows [500 calls a minute for Clef and 300 for Llama Guard](https://developers.cloudflare.com/workers-ai/platform/limits/). 100,000 a day averages only 69 a minute, but 1,000 players each sending one line every two minutes is already 500. Queue, skip repeated lines, and ask for a higher limit before launch. If the classifier fails, keep the word list and allow set phrases only.
@@ -96,7 +96,7 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 ### Public repository and licence
 
 - After a push is erased, commits can [still be reached through forks, cached pages and pull requests](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository), and GitHub Support does not remove non-sensitive data. It cannot clean other people's forks. Spoilers are unlikely to count as sensitive.
-- `docs/world/SPINE.md` and `docs/WORLD_BIBLE.md` already hold late-story facts. If this repository is or was public, treat them as seen.
+- `docs/world/SPINE.md` and `docs/WORLD_BIBLE.md` already hold late-story facts. This repository is public (D34), so treat them as seen. Published story stays public, and new unreleased story goes in the private one (D57).
 - With no licence, others may [view and fork on GitHub but not reuse](https://choosealicense.com/no-permission/). AGPL makes people who run a [changed copy as a service](https://choosealicense.com/licenses/agpl-3.0/) offer its users the code; an unchanged copy brings no such duty. State clearly which files the licence covers, and give art and story their own notice. PlaneShift, an older online game, has [open code and closed art](https://planeshift.it/License).
 
 ## What v1 needs built
@@ -105,11 +105,12 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 - An asset build command. *Test: two runs give identical files; it fails on an off-palette colour, a triangle count over budget, or a missing credit.*
 - A credits file listing source, licence and AI use for each asset. *Test: an unlisted asset fails CI.*
 - A modular character kit. *Test: a script renders at least 500 combinations; 30 random ones pass review for holes and clipping.*
+- A death kit: fallen poses for every person and animal, wound marks, blood stains, a burial mound and buzzards. *Test: "less blood" removes spray, pools and open wounds, and never hides a body.* See [death.md](death.md).
 - Zone schema, validator and two-output build. *Test: it rejects unreachable stops, dangling ids and blocked spawns; a planted secret never appears in the client file.*
 - An in-browser zone editor. *Test: moving one building changes only that building in the file.*
 
 **Testing and release**
-- Headless players that travel, fight, trade, chat and reconnect. *Test: 1,000 for 60 minutes on staging; the agreed beat time holds, and item totals equal items made minus items destroyed.*
+- Headless players that travel, fight, trade, chat and reconnect. *Test: 1,000 for 60 minutes on staging; the 600 ms tick holds, and item totals equal items made minus items destroyed.*
 - An economy run. *Test: 30 simulated days finish overnight and report money made, money removed and the best farming route.*
 - CI on every pull request, with actions pinned by commit. *Test: a fork's pull request passes with no secrets present.*
 - Dependency control: a locked package list, install scripts off by default, and a wait before taking new releases, because agents add packages readily. *Test: CI fails on an unlocked package or one newer than the waiting time.*
@@ -122,7 +123,7 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 - A zone that cannot save must stop itself. *Test: with storage refused, trades stop at once and players are disconnected with a clear message, not left playing unsaved.*
 - Account safety: hardware keys on Cloudflare, GitHub and the domain registrar, and a weekly encrypted copy outside Cloudflare (see `data.md`). *Test: the game is rebuilt in an empty account from that copy.*
 - A restore drill. *Test: one damaged player is repaired within 60 minutes; nobody else changes.*
-- Alerts for spending, error rate, slow beat, failed saves and login failures. Include a check from outside Cloudflare. *Test: a forced fault, and a full stop of the game, each reach the owner's phone within 5 minutes.*
+- Alerts for spending, error rate, slow ticks, failed saves and login failures. Include a check from outside Cloudflare. *Test: a forced fault, and a full stop of the game, each reach the owner's phone within 5 minutes.*
 - A browser error endpoint with a size limit and rate limit. *Test: an error shows build and zone, with no chat text or token.*
 - A status page hosted outside the game's Cloudflare account. *Test: it loads while the game is stopped.*
 
@@ -139,12 +140,12 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 - A private content repository joined at deploy, and marker strings in it. *Test: CI fails if a marker appears in public code, the client, source maps, logs or a preview.*
 
 **Opening in steps** (all numbers here are suggestions)
-1. *Private standoff test, 10 to 30 people.* Pass: duels finish on real phones, and people ask to play again.
+1. *Private standoff test, 10 to 30 adults the owner invites.* Pass: duels finish on real phones, and people ask to play again.
 2. *Invited closed test, 50 to 100.* Pass: 14 days with no lost or copied items, and reports answered within 24 hours.
-3. *Open beta, limit 300, with a waiting line.* Pass: the 1,000-bot test, a restore drill and two deploys during play.
-4. *Launch.* Pass: 30 days inside the cost ceiling, with no open safety bug, and the legal documents in `legal.md` in place for each country opened. Any step that lets in the public, including step 3, needs those documents first.
+3. *Open beta, with a waiting line.* It opens at 50 online, then 150, then 300 at most. Pass: the 1,000-bot test, a restore drill and two deploys during play.
+4. *Launch.* Pass: 30 days inside the cost ceiling ($200 a month until the owner sets it, D56), with no open safety bug, and the legal documents in `legal.md` in place for each country opened. Any step that lets in the public, including step 3, needs those documents first.
 
-Say before each step whether progress will be wiped.
+Progress is wiped after steps 1 and 2, with 14 days' notice, and never from the open beta on (D52). Say so before each step.
 
 ## Risks and traps
 
@@ -162,7 +163,6 @@ Say before each step whether progress will be wiped.
 - Meshopt against Draco at 3.7 ms and 169 ms for a million triangles. The cited page could not be checked, so the figures were removed.
 - The 6.2 million bot bans (one news site, no publisher statement).
 - That the AGPL never covers art. The only source was a comment in another project, so it was removed.
-- Whether this repository is public now, or has been.
 - Flagship's price and final release date. Cloudflare says [prices come later](https://blog.cloudflare.com/flagship/).
 - Any classifier's error rate on game chat, and whether Cloudflare would raise its call limits for us. We must measure it.
 - How many simulated players fit on one free runner.

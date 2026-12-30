@@ -96,29 +96,29 @@ const T=[
 {"n":"Drop rates","d":[["A 1 in 4,095 drop takes 2,838 kills for a coin-flip chance","osrsdrop"],["Past bad luck doesn't improve the next roll","osrsdrop"],["Pity rules guarantee a drop after enough failures"]]},
 {"n":"Item binding","d":[["Best boss and quest items lock to whoever picks them up","wowbop"],["A warning appears before you take one","wowbop"],["Binding protects the item's value but removes it from trade"]]},
 {"n":"Loot sharing","d":[["Personal loot, need-or-greed rolls, or the leader decides"],["Bosses pay out once per week","wowlock"]]}]}]},
-{"n":"Combat","why":"The most repeated action in most games, so its feel shapes everything else.","risk":"Fights that last too long, one best strategy, or lag deciding who wins.","s":[
-{"n":"Timing","f":"F","w":"A slow beat suits a duel, and forgives a weak phone connection.","m":[
+{"n":"Combat","why":"The most repeated action in most games, so its feel shapes everything else.","risk":"Fights that drag, one best strategy, or lag deciding who wins.","s":[
+{"n":"Timing","f":"F","w":"A slow tick suits a gunfight, and forgives a weak phone connection. A long fight can still end in one shot.","m":[
 {"n":"Server tick","d":[["The world updates every 0.6 seconds","osrstick"],["Under heavy load the real tick stretches slightly","osrstick"],["An action starts 0 to 0.6 seconds after the click","osrstick"]]},
 {"n":"Cooldowns and recovery","d":[["Special attack energy returns 10% every 50 ticks","osrstick"],["Shared cooldown after each ability"],["Casting or aiming can be interrupted"]]}]},
 {"n":"Roles and threat","f":"L","w":"Posses can have jobs without copying tank, healer and damage.","m":[
 {"n":"Who the enemy attacks","d":[["A new target needs 10% more threat up close, or 30% more at range","wowthreat"],["Taunts force an enemy to switch","wowthreat"],["Some abilities drop your threat","wowthreat"]]},
 {"n":"Support roles","d":[["Wounds that only heal in hospitals or ranger camps","swg2"],["Buffs, crowd control and revives"]]}]},
-{"n":"Enemy behaviour","f":"F","w":"Outlaws should judge you by reputation, not level.","m":[
+{"n":"Enemy behaviour","f":"F","w":"Outlaws judge you by reputation, not level. They are shot, they bleed and they die, and the next one is somebody else.","m":[
 {"n":"Noticing you","d":[["Enemies ignore players above twice their level","osrsaggro"],["Hunt range and attack range are separate","osrsaggro"],["Range is measured from where the enemy first appeared","osrsaggro"]]},
-{"n":"Giving up and returning","d":[["How far it chases before turning back"],["Whether it heals fully when it does"],["Respawn delay"]]}]},
+{"n":"Giving up and returning","d":[["How far it chases before turning back"],["Whether it heals fully when it does"],["Delay before the next one, who is another person with another name"]]}]},
 {"n":"Duels and standoffs","f":"F","w":"This is ours to invent. Few MMOs have done it well.","m":[
 {"n":"Agreeing to fight","d":[["Both sides accept the terms and the stakes"],["Leaving the area counts as a loss"],["Spectators can watch but not interfere"]]},
 {"n":"The draw","d":[["Length of the wait and how much it varies"],["Penalty for drawing early"],["What each fighter can see of the other"]]}]}]},
 {"n":"Danger, death and conflict","why":"Risk makes the safe parts feel safe and the rewards feel earned.","risk":"A few hunters drive out everyone else. Ultima Online learned this the hard way.","s":[
-{"n":"Where fighting is allowed","f":"F","w":"The Territory is lawless. Everywhere else is not.","m":[
+{"n":"Where fighting is allowed","f":"F","w":"Players can kill each other freely only in the Territory. It has no law for visitors.","m":[
 {"n":"Zones","d":[["Safe, limited and lawless areas with rising rewards"],["Clear warning at the border"],["Known murderers can live only in the lawless world","uomurder"]]},
 {"n":"Consent","d":[["Attacking without consent and permanent death are separate choices","bartlebook"],["Personal PvP switch, declared wars, or duels"],["Protection for new characters"]]}]},
-{"n":"Marking the aggressor","f":"F","w":"Wanted posters. This is the system players will try hardest to cheat.","m":[
+{"n":"Marking the aggressor","f":"F","w":"Wanted posters, and a hunter may bring you in dead. This is the system players will try hardest to cheat.","m":[
 {"n":"Attack flags","d":[["Attacking first marks you for 30 minutes; fighting back doesn't","osrsskull"],["Marked players lose everything instead of keeping three items","osrsskull"],["Players bait others into attacking first","osrsskull"],["An optional setting blocks attacks that would mark you","osrsskull"]]},
 {"n":"Murder counts","d":[["Five counts turn your name red for everyone","uomurder"],["Each lasting count takes 40 played hours to clear","uomurder"],["A new count resets the timer","uomurder"]]},
-{"n":"Bounties","d":[["Farmed by friends with fake killers and staged deaths"],["Pay from the killer's losses, never as new money"],["Cap, cooldown and repeat-kill rules"]]}]},
-{"n":"The cost of dying","f":"F","w":"Lose what you carry in the Territory. Elsewhere, lose time.","m":[
-{"n":"What you lose","d":[["Three items kept normally, none if marked","osrsskull"],["Experience loss, repair bills or a walk back"],["Permanent death as an optional mode"]]},
+{"n":"Bounties","d":[["Farmed by friends with fake killers and staged deaths"],["Pay only from money already posted, at most a share of what the killer loses, never as new money"],["Cap, cooldown and repeat-kill rules"]]}]},
+{"n":"The cost of dying","f":"F","w":"A body, blood, and your name in the paper. You can lose what you carried in the Territory, and only time elsewhere.","m":[
+{"n":"What you lose","d":[["Three items kept normally, none if marked","osrsskull"],["Experience loss, repair bills or a walk back"],["Permanent death as an optional mode, not in our first version"]]},
 {"n":"Getting it back","d":[["Items wait in a grave and cost coins to reclaim","osrsdeath"],["Lost items used to lie on the ground for 60 minutes","osrsdeath"],["In PvP, the killer can take from the grave for free","osrsdeath"]]},
 {"n":"Insurance","d":[["40% of a ship's value back by default, more if you pay ahead","eveins"],["Cover lasts 12 weeks","eveins"],["The formula is secret, to limit fraud","eveins"]]}]},
 {"n":"Group conflict","f":"L","w":"Range wars and railroad fights, once there are enough players.","m":[
@@ -148,7 +148,7 @@ const T=[
 {"n":"Quality","d":[["Better materials make better goods"],["Maker's mark, critical success and experimentation"]]}]},
 {"n":"Wear and replacement","f":"L","w":"Keeps gunsmiths in business, but don't make it a chore.","m":[
 {"n":"Decay","d":[["Items lose durability with use or on death"],["Repair for less each time, or replace"]]}]},
-{"n":"Animals","f":"L","w":"Horses and cattle deserve more than a mount button.","m":[
+{"n":"Animals","f":"L","w":"Horses and cattle deserve more than a mount button. They can be shot from under you, hunted, skinned and eaten.","m":[
 {"n":"Taming","d":[["Start within three tiles, stay within ten","uotame"],["Being hurt or losing sight stops the attempt","uotame"],["Pets bond with owners and can be revived","uotame"]]},
 {"n":"Herding and breeding","d":[["Herd size, hunger, spooking and theft"]]}]}]},
 {"n":"World and exploration","why":"Where everything happens. Its size and shape decide who meets whom.","risk":"A big empty map, or fast travel that turns the world into a menu.","s":[
@@ -173,13 +173,13 @@ const T=[
 {"n":"Assigned targets","d":[["Ten masters give tasks to match your strength","osrsslay"],["Points for streaks of finished tasks","osrsslay"],["Swapping for an easier task resets the streak","osrsslay"]]},
 {"n":"Regional checklists","d":[["492 tasks over 12 regions in four difficulties","osrsdiary"],["Rewards useful in that region","osrsdiary"]]},
 {"n":"Daily and weekly tasks","d":[["Pull people back, but quickly feel like a job"]]}]},
-{"n":"Choice and consequence","f":"L","w":"Who you side with in a range war.","m":[
+{"n":"Choice and consequence","f":"L","w":"Who you side with in a range war, and who dies of it. Nobody says you were right.","m":[
 {"n":"Branching","d":[["Exclusive outcomes, faction shifts, characters who remember"],["One-time events should leave a replayable version"]]}]}]},
 {"n":"Reputation and identity","why":"Being known is the reward no other genre can give.","risk":"Reputation becomes a bar to fill, or a score that criminals game.","s":[
 {"n":"Standing with groups","f":"L","w":"Towns, gangs, railroad and nations.","m":[
 {"n":"Reputation ladder","d":[["Eight steps, from Hated to Exalted","wowrep"],["Hostile groups attack on sight","wowrep"],["Top standing unlocks rare goods and 20% off","wowrep"]]},
 {"n":"Trade-offs","d":[["Helping one side costs you with another"],["Standing fades with neglect"]]}]},
-{"n":"Law and crime","f":"L","w":"Sheriff, outlaw, and everything between.","m":[
+{"n":"Law and crime","f":"L","w":"Sheriff, outlaw, and everything between, bought sheriffs included.","m":[
 {"n":"Law score","d":[["Runs from -10 to +10","evesec"],["No effect until -2.0, and outlaw at -5.0","evesec"],["Police chase you in safe areas once you drop too low","evesec"]]},
 {"n":"Theft","d":[["Thieves must join a guild and can only rob in the lawless world","uosteal"],["Weight limit is skill divided by ten","uosteal"],["More witnesses mean more chance of being caught","uosteal"]]},
 {"n":"Virtue","d":[["Eight virtues, each giving powers for good deeds","uovirtue"]]}]},

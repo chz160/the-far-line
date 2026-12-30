@@ -45,7 +45,7 @@ Download, compressed:
 | Characters, clothes and animation | 1 MB |
 | First music and sound | 1.5 MB |
 | Fonts, icons, text | 250 KB |
-| **Total to walk in the first town** | **5.7 MB, rounded to 6 MB; CI fails at 8 MB** (scope allows 10 MB) |
+| **Total to walk in the first town** | **5.7 MB, rounded to 6 MB; CI fails at 8 MB** |
 | Each later zone | 2.5 MB |
 
 ## Findings
@@ -76,7 +76,8 @@ Download, compressed:
 - **(proposal)** Give the crowd one vertex buffer with 60 fixed slots. When someone arrives, copy their body, hat, coat, trousers, boots and gun into a slot. A small data texture holds position, heading, clip, time and colours. All parts share one skeleton.
 - This works without multi-draw. Its price is custom shader code for both the colour and shadow passes, and blending between only two clips.
 - At 1,200 triangles, 60 characters are 72,000 triangles, or 144,000 with shadows. That is over half the normal budget, so distant characters need the 500-triangle version.
-- For the standoff, swap three characters to ordinary skinned meshes for close-ups.
+- For the standoff and finishing scenes, swap the two or three people in shot to ordinary skinned meshes for close-ups.
+- **(proposal)** The dead need slots too: at most 12 bodies, lying still, and 30 flat blood stains. [death.md](death.md) says how long they stay.
 
 ### Memory
 - We found no published iOS page limit. An Apple engineer's forum answer says it is not a set number and depends on device memory and load. Pages with heavy WebGL use [are killed and reloaded](https://bugs.webkit.org/show_bug.cgi?id=300782).
@@ -123,7 +124,7 @@ Support from [MDN data](https://github.com/mdn/browser-compat-data):
 
 ### Touch and pathfinding
 - Bundled and compressed, `navcat` 0.5.0 (path, nearest point and slide functions) is 12 KB. `recast-navigation` 0.44.0 is 177 KB. Both were measured twice.
-- **(proposal)** Tap to walk; tap a thing for its main action; hold 400 ms for a menu; one-finger drag to turn; pinch to zoom. A tap is under 10 px of movement and 300 ms. Show a marker within 50 ms, before the server replies, because the server beat may be 600 ms.
+- **(proposal)** Tap to walk; tap a thing for its main action; hold 400 ms for a menu; one-finger drag to turn; pinch to zoom. A tap is under 10 px of movement and 300 ms. Show a marker within 50 ms, before the server replies, because the server's tick is 600 ms.
 - **(proposal)** When targets overlap within 24 px, show a short list instead of guessing.
 
 ### Keyboard and chat
@@ -144,7 +145,7 @@ Support from [MDN data](https://github.com/mdn/browser-compat-data):
 
 ## What v1 needs built
 
-- **Benchmark scene, before any content.** One town, 60 moving characters in different clothes, shadows on. *Passes when both owned phones hold the "Normal" budget for 2 minutes and stay within the "Low tier" budget over 20 minutes.*
+- **Benchmark scene, before any content.** One town, 60 moving characters in different clothes, 12 bodies and 30 blood stains on the ground, shadows on. *Passes when both owned phones hold the "Normal" budget for 2 minutes and stay within the "Low tier" budget over 20 minutes.*
 - **Crowd renderer.** *60 characters with 60 different outfits add at most 2 draw calls; an arrival costs under 4 ms.*
 - **World chunk pipeline.** Source models to merged, vertex-coloured, compressed chunks. *CI rejects a zone over 2.5 MB or its triangle limit.*
 - **Shadow system.** *Edges stay still while the player walks; the low tier halves the update rate.*
@@ -160,14 +161,14 @@ Support from [MDN data](https://github.com/mdn/browser-compat-data):
 - **Path preview and server path.** *Tests on 1,000 random pairs per zone: the server never accepts an unwalkable route, and preview and result end at the same place.*
 - **Chat box.** A real HTML input at 16 px or more. *The input and last 3 messages stay visible above the keyboard on iOS 18, 26 and 27.3 and on Android; closing the keyboard leaves no gap; Enter while composing text in another script does not send.*
 - **Both orientations.** *Every screen passes screenshots at 360×640, 390×844, 844×390 and 1440×900, including safe areas; rotating mid-standoff loses no input.*
-- **Install.** Manifest, icons, a small Android prompt, and iPhone instructions shown only after the first session. *The game is complete without installing. A guest is asked to save their character first, and an installed game opens to the same character after sign-in.*
+- **Install.** Manifest, icons, a small Android prompt, and iPhone instructions shown only after the first session. *The game is complete without installing. A guest is asked to save their character first, and an installed game opens to the same character after sign-in.* This is only a Home Screen icon for the web page. The game is a browser game (D61), not one people install.
 - **Wake lock.** Hold it in play; release it when hidden or after 5 idle minutes.
 - **Loading and caching.** Hashed file names cached for a year, compressed models, and a handler for Vite's `vite:preloadError`. *An old tab open across a deploy recovers with one reload.*
 - **Performance readout and reports.** Frame time, draw calls, triangles and memory count, sampled anonymously by device class. *Appears in preview builds; CI checks draw calls and triangles.*
 
 ## Risks and traps
 
-- **Disconnecting to escape a fight.** Backgrounding looks identical to pulling the plug. The server must decide what happens to an absent character in the Territory, and a phone call must not feel like theft.
+- **Disconnecting to escape a fight.** Backgrounding looks identical to pulling the plug. The server decides: the character stays for 60 seconds, and in the Territory it can be shot in that time ([server.md](server.md)). A phone call must not feel like theft, so say so at the gate.
 - **Building content before the benchmark passes.** Character shape, bone count and chunk size are costly to change later.
 - **Transparent layers.** Dust, smoke and cut-out foliage can cost more than all the geometry. Cap full-screen transparent layers at two.
 - **Trusting `readyState`.** A dead socket can still [look open](https://developer.apple.com/forums/thread/719938). Use heartbeats.

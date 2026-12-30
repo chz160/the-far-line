@@ -39,6 +39,7 @@ Closest to home, Wild West Online reached Steam in May 2018, and players [compla
 3. **Open regions as the population grows.** Too much space makes a world feel empty.
 4. **Track every item from day one.** Growtopia, made by two people, was [hit by duplication within hours](https://www.codedojo.com/?p=1620) of a bad patch.
 5. **Stay cheap, and ignore launch-day numbers.** Project Gorgon's tiny team [did better than expected](https://massivelyop.com/2026/12/21/mmo-year-in-review-january-2026/)‡. The average number playing Brighter Shores on Steam [fell 97%](https://steamcharts.com/app/2791440) from its launch month to the next autumn, most of it by the second month.
+6. **A violent world can have a light penalty.** What failed above was being killed anywhere, by anyone. Mild penalties† and fighting by zone lasted. So people die here all the time, with blood and bodies, but a killed player loses only time, and in the Territory can lose the goods they carried. [What death means](research/death.md) compares four ways to do it.
 
 ## Popular claims to distrust
 

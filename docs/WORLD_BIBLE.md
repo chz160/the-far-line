@@ -2,7 +2,8 @@
 
 First draft. Every name and detail here is a proposal and can change. This page is the index.
 
-- [SPINE.md](world/SPINE.md): the canon. It wins any argument
+- [SPINE.md](world/SPINE.md): the canon. It wins any argument about facts
+- [TONE.md](TONE.md): violence, death, humour and homage. It wins any argument about tone
 - [NATIONS.md](world/NATIONS.md): the Orrimay, the Tolvat and the Hessik, who own most of the ground. Canon, second only to the spine
 - [STORY.md](world/STORY.md): the main story, its cast, guns and outlaw bosses
 - Regions: [Mudwater Hills](world/mudwater-hills.md), [Big Grass](world/big-grass.md), [The Bonelight](world/the-bonelight.md), [La Frontera](world/la-frontera.md), [White Pass](world/white-pass.md), [Dry Gulch](world/dry-gulch.md), [The Hollow](world/the-hollow.md), [The Far Line](world/the-far-line.md), [The Territory](world/the-territory.md)
@@ -14,14 +15,20 @@ The region pages are written by `python3 tools/world.py render` from `world/data
 Things last only as long as people tell stories about them.
 
 - **Towns** fade when nobody visits, and return when somebody cares.
-- **Fame** is power. A legend is hard to kill.
+- **Fame** is power. A legend is hard to forget, and as easy to kill as anyone.
 - **Graves** matter, because an epitaph keeps someone from vanishing.
 - **Themes** grow as a character's story spreads.
 - **The Far Line** is where forgotten things go.
 
+## Killing and dying
+
+This is a violent world, and people die in it all the time: outlaws, marshals, bystanders and horses. They stay dead. Somebody digs the hole, tells the widow and pays for the stone. The law can be bought, and the Railway's line agents shoot people who are in the way of the track. The Counties War ended twenty-four years ago, and every region still has its graves.
+
+Being dead is not the same as being forgotten. A dead man who is talked about is still somebody. The player is the one exception to staying dead, and nobody can explain it. [TONE.md](TONE.md) has the rules, and [research/death.md](research/death.md) says how it plays.
+
 ## The shape of the world
 
-The Territory sits in the middle. The railroad loops safely around it, so every shortcut is a gamble. The Far Line is the one track that runs on past the edge of the map. Mesas and mountains should be visible hours before you reach them.
+The Territory sits in the middle. The railroad loops around it, and other players can't shoot you on the loop without your consent. So every shortcut is a gamble. The Far Line is the one track that runs on past the edge of the map. Mesas and mountains should be visible hours before you reach them.
 
 Working size is about 3,000 by 2,000 tiles: 15 minutes to run across at RuneScape's speed.
 
@@ -81,12 +88,12 @@ They come without warning and are never needed.
 
 Full text: [mudwater-hills.md](world/mudwater-hills.md)
 
-A mining boom run by crooks. Everyone starts here, and everyone owes somebody.
+A mining boom run by crooks. Everyone starts here, everyone owes somebody, and some of them are killed for it.
 
 - **Look:** Wet timber, lamplight, ochre mud
 - **Sound:** Saloon piano, hammers, a slack banjo
 - **Work:** Panning, mining, gunsmithing, cards
-- **Danger:** Claim jumpers, cave-ins, bad debts
+- **Danger:** Claim jumpers, cave-ins, bad debts, and the man who collects them
 - **The forgetting:** New arrivals can't remember which town they left.
 
 | Town | What it is | Keepers |
@@ -108,12 +115,12 @@ A mining boom run by crooks. Everyone starts here, and everyone owes somebody.
 
 Full text: [big-grass.md](world/big-grass.md)
 
-Open range, long days and old grudges over water.
+Open range, long days, and old grudges over water with graves on both sides. The Line War killed thirty-four people in nineteen days.
 
 - **Look:** Yellow-green grass under an enormous sky
 - **Sound:** Harmonica, hooves, slow strings
 - **Work:** Cattle drives, ranching, horse breeding
-- **Danger:** Stampedes, range wars, grass fires
+- **Danger:** Stampedes, hired guns, grass fires, a rope from the Drovers' Table
 - **The forgetting:** Herds follow trails to towns that are no longer there.
 
 | Town | What it is | Keepers |
@@ -135,12 +142,12 @@ Open range, long days and old grudges over water.
 
 Full text: [the-bonelight.md](world/the-bonelight.md)
 
-Heat, silence and close-ups. Three people want the same grave.
+Heat, silence and close-ups. Three people want the same grave, and there is room in it.
 
 - **Look:** Bone white, burnt orange, hard blue shadow
 - **Sound:** Whistle, bell, twanging guitar, wordless voice
 - **Work:** Bounties, treasure hunting, duelling
-- **Danger:** Thirst, dust storms, better shots than you
+- **Danger:** Thirst, dust storms, better shots than you, a hanging at noon
 - **The forgetting:** Epitaphs here wear away overnight if nobody reads them.
 
 | Town | What it is | Keepers |
@@ -162,12 +169,12 @@ Heat, silence and close-ups. Three people want the same grave.
 
 Full text: [la-frontera.md](world/la-frontera.md)
 
-Revolution, music, and trains that two armies stop to count.
+Revolution, music, and trains that two armies stop to count. One side shoots people for order. The other buries them for land.
 
 - **Look:** Rose, turquoise, whitewash and gun smoke
 - **Sound:** Trumpet, nylon guitar, marching drums
 - **Work:** Train work, smuggling, festivals, politics
-- **Danger:** Soldiers, rebels, and choosing between them
+- **Danger:** Soldiers, rebels, the wrong colour on the wrong day, and a wall
 - **The forgetting:** A revolution is lost when people forget why it began.
 
 | Town | What it is | Keepers |
@@ -189,7 +196,7 @@ Revolution, music, and trains that two armies stop to count.
 
 Full text: [white-pass.md](world/white-pass.md)
 
-Snowbound and mean. Warmth is worth more than gold.
+Snowbound and mean. Warmth is worth more than gold, and people have been killed for a coat.
 
 - **Look:** White, blue-black, one red scarf
 - **Sound:** Low strings, wind, a music box
@@ -216,12 +223,12 @@ Snowbound and mean. Warmth is worth more than gold.
 
 Full text: [dry-gulch.md](world/dry-gulch.md)
 
-The comic country. Animals talk, bandits are useless, and somebody is stealing the punchlines.
+The comic country. Animals talk, bandits keep appointments, and somebody is stealing the punchlines. A man was shot dead here in the middle of a sketch, and the house laughed.
 
 - **Look:** Sun-bleached toy colours
 - **Sound:** Kazoo, jug band, slide whistle
 - **Work:** Odd jobs, show business, terrible heists
-- **Danger:** Embarrassment, mostly. Then, once, something real
+- **Danger:** Embarrassment. Then the bullets, which the crowd takes for part of the act
 - **The forgetting:** It is funny until you notice who has stopped appearing in the jokes.
 
 | Town | What it is | Keepers |
@@ -243,12 +250,12 @@ The comic country. Animals talk, bandits are useless, and somebody is stealing t
 
 Full text: [the-hollow.md](world/the-hollow.md)
 
-Swamp and pinewood where the dead keep their appointments.
+Swamp and pinewood where the dead keep their appointments. Most of them died badly, of water, fever or a rope.
 
 - **Look:** Bruise purple, moss green, lantern yellow
 - **Sound:** Fiddle, bowed saw, distant choir
 - **Work:** Hexes, healing, ghost hunting, ferrying
-- **Danger:** Revenants, bargains, the thing under the water
+- **Danger:** Revenants that strangle and drown, bargains, ambushes at the fords, the thing under the water
 - **The forgetting:** The dead here are not at rest. They are being held on to.
 
 | Town | What it is | Keepers |
@@ -270,12 +277,12 @@ Swamp and pinewood where the dead keep their appointments.
 
 Full text: [the-far-line.md](world/the-far-line.md)
 
-The railroad runs on past the map, to where forgotten things go.
+The railroad runs on past the map, to where forgotten things go. Three nations were already using the ground, and some of them were killed for it.
 
 - **Look:** Faded ink, blank paper, one red signal
 - **Sound:** Every other region's theme, missing notes
 - **Work:** Salvaging the forgotten, writing things back
-- **Danger:** Losing your name, your theme and your past
+- **Danger:** Losing your name and your theme, the white wind, a locomotive nobody hears, and a Railway constable who has killed eight
 - **The forgetting:** This is where the forgetting comes from.
 
 | Town | What it is | Keepers |
@@ -297,12 +304,12 @@ The railroad runs on past the map, to where forgotten things go.
 
 Full text: [the-territory.md](world/the-territory.md)
 
-No law for visitors, the best loot, and the short way to everywhere.
+No law for visitors, the best loot, and the short way to everywhere. There is usually a body in the first mile.
 
 - **Look:** Black, blood red, white dust
 - **Sound:** Silence, then somebody's theme
 - **Work:** Robbery, smuggling, guarding, running
-- **Danger:** Other players
+- **Danger:** Other players, who can kill you for what you carry. Toll gangs, who do it for a living
 - **The forgetting:** Nobody keeps records here, so it changes the fastest.
 
 | Town | What it is | Keepers |
@@ -328,4 +335,7 @@ No law for visitors, the best loot, and the short way to everywhere.
 - **The landlords** are everywhere. Mudwater rents its street from the Orrimay, Assay digs on a Hessik lease, and the Territory, Harrow's lot included, is Tolvat.
 - **The two stages**, the Prop Yard and the Sunken Stage, are the same theatre.
 - **The Lost Tunnel** enters at White Pass and comes out at Terminus. Of its crew of forty-two, twenty-two were found dead on the road, nineteen reached Terminus, and the foreman feeds the stove in Coldwater.
-- **The payroll** went from Paymaster's Rock to the Counting House, and then to a flour barrel in No Name.
+- **The payroll** went from Paymaster's Rock to the Counting House, and then to a flour barrel in No Name. The outlaws hanged the night guard for it, and he had not taken it.
+- **The Counties War** left something everywhere: numbered boards at Camp Sorrel in Big Grass, trenches in the Territory, brown coats in back rooms, and people who were bound to land and walked off it.
+- **The brown gold**, the losing side's last payroll, is somewhere in the Territory. Everybody has a map.
+- **The line agents** kill for the Railway, and the company books it as clearance. They have worked in most regions.

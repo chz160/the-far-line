@@ -7,7 +7,7 @@ Most pages could not be opened, so findings come from search extracts of the lin
 ## Decisions
 
 1. **Set the minimum age at 16, not 13.** It clears the US under-13 rules and the highest EU consent age. It does not by itself escape UK or EU plans, because a typed birthday does not count there as an effective age check. It costs some players. *Fairly sure.* **[LAWYER]** to confirm.
-2. **Treat 16 and 17-year-olds as minors.** Private messages and chat with strangers off by default, private by default, no gambling, and no data use beyond what the game needs. New York already limits data on known under-18s, whatever the firm's size as far as we found. *Sure.*
+2. **Treat 16 and 17-year-olds as minors.** Free text only with mutual friends (D24), private by default, no gambling, and no data use beyond what the game needs. The violence and the story are the same for them as for everybody (D63). What changes is who can reach them, and that the card tables are shut. New York already limits data on known under-18s, whatever the firm's size as far as we found. *Sure.*
 3. **Ask birth month and year neutrally, before collecting anything else.** *Sure.*
 4. **Open in the United States first, without New York, then country by country.** New York's Safe by Design Act does not accept a typed birthday, for adults either. Keep that state closed until a lawyer says what would satisfy it. Then the EU and UK each bring paperwork and paid representatives. Brazil also needs a local representative. Australia's gambling rule catches even minor card tables. Build the switch to work by US state too. *Fairly sure; the owner decides, because the goal is a global game.*
 5. **Text only: no player images, links, uploads or voice in v1.** This removes the worst abuse route. *Sure.*
@@ -125,9 +125,10 @@ Two duties have no size test that we found:
 ### Card games and ratings
 
 - US courts found purchasable chips with no cash value to be ["a thing of value"](https://law.justia.com/cases/federal/appellate-courts/ca9/16-35010/16-35010-2018-03-28.html), making a casino app illegal gambling in Washington State. The court [left the free-chips argument undecided](https://www.beneschlaw.com/insight/no-win-situation-the-ninth-circuit-finds-mobile-casino-applications-can-be-gambling-despite-no-cash-out-mechanism/). Free chips look much safer, but no ruling on them was found. In February 2026 the state [sued two makers over 16 casino apps](https://www.atg.wa.gov/news/news-releases/ag-s-office-sues-illegal-gambling-apps-have-taken-more-225-million), so it is actively enforcing.
-- Later payments change this. If any money ever buys something convertible to game coins, cards must be reviewed again. **[LAWYER]**
+- Later payments change this. If any money ever buys something convertible to game money, cards must be reviewed again. **[LAWYER]**
 - Australia requires [R 18+ for simulated gambling](https://www.classification.gov.au/about-us/media-and-news/news/new-mandatory-minimum-classifications-gambling-games-content) in games classified since 22 September 2024. Its guidance says this [covers a small gambling feature inside a role-playing game, whatever the currency](https://www.classification.gov.au/sites/default/files/documents/game-guidelines-for-gambling-like-content-faq.pdf).
 - PEGI has rated games that teach or glamorise gambling 18, though a poker-themed game was [cut from 18 to 12 on review](https://gameranx.com/updates/id/529938/article/pegi-changes-balatro-rating-from-18-to-12-as-they-revise-their-rules-around-depictions-of-gambling/). Since June 2026, chat [without blocking or reporting also means PEGI 18](https://www.lewissilkin.com/insights/2026/03/18/pegi-announces-major-update-to-age-rating-criteria-what-games-businesses-need-to-102mn9y).
+- **Violence.** The world is very violent on purpose ([TONE](../TONE.md)). PEGI rated both *Red Dead Redemption* games 18, partly for [violence against defenceless characters](https://pegi.info/search-pegi?q=Red+Dead+Redemption) (opened for [death.md](death.md)). On our reading, a rated version of this game could get the same, which would sit badly with 16+. The web version carries its own plain content note and no rating (D58), so this matters for a store version, or for any country that requires a rating. **[LAWYER]**
 - US ratings are [voluntary, though stores often require one](https://www.esrb.org/faqs/).
 
 ### Names
@@ -140,7 +141,7 @@ Two duties have no size test that we found:
   - Not searched: consoles, the Epic store, web addresses and registers outside the US.
 - **"Dollars Desert".** "Dollars" is the common name of [Sergio Leone's film trilogy](https://www.wikipedia.org/wiki/Dollar_trilogy). A single film title [cannot normally be registered](https://www.uspto.gov/trademarks/laws/title-single-work-refusal-and-how-overcome-refusal) in the US; a series title can. "A Fistful of Dollars" was [registered for clothing, toys and video game machines](https://tsdr.uspto.gov/statusview/sn79144794), but that was cancelled in 2022. MGM's [registration for slot machines](https://tsdr.uspto.gov/statusview/sn78099600) was cancelled in November 2025 **[opened]**. "The Man With No Name" is [still live for clothing](https://tsdr.uspto.gov/statusview/sn79144793), so keep it off merchandise.
 - One word is weak ground for a claim, but "Dollars" beside a three-way graveyard standoff and Morricone-style music invites a story of copying. The film's producers do sue: they fought over a look-alike character in *Rango* and [lost at every level](https://www.advant-nctm.com/en/news/when-a-fictional-character-becomes-identified-with-the-actor-the-italian-supreme-court-on-the-limits-of-copyright-protection-for-the-man-with-no-name), ending in Italy's Supreme Court on 1 May 2026. That helps general western types. It does not clear copying a scene, music or a title.
-- Keep "Sad Hill", "Dark Tower" and film or composer names out of the game and its adverts. **[LAWYER]** should see the standoff arena beside the film scene.
+- Homage is welcome and copying is not: [TONE](../TONE.md#homage) has the test. Ponchos, cigars, black towers and nooses are common to the genre, and ours to use in our own way. Keep "Sad Hill", "Dark Tower" and film, character or composer names out of the game and its adverts. **[LAWYER]** should see the standoff arena beside the film scene, and any figure in a poncho with a cigar.
 
 ### Business form and insurance
 
@@ -156,7 +157,10 @@ Two duties have no size test that we found:
 5. Is country blocking by IP address effective enough to keep UK and EU duties away?
 6. Are the terms enforceable by a tap, including against 16 and 17-year-olds, and do arbitration and liability limits hold?
 7. Are the NCMEC steps safe?
-8. Is the title clear, and is the standoff arena far enough from the film?
+8. Is the title clear, and are the standoff arena and any poncho-and-cigar figure far enough from the films?
+9. Is a very violent game, with blood and hangings, sound at 16+ with only our own content note? That includes a player leaving another on a rope, which needs a yes beforehand (D69).
+10. Do wanted posters that name real players, or show an alias (D68), raise a privacy or defamation problem?
+11. Does [the patent named in death.md](death.md#risks) touch outlaws who rise by killing players?
 
 **Ask the insurer about:** defamation by players, copyright, breaches, regulator fines, minors, AI-made content and foreign claims.
 
@@ -164,7 +168,8 @@ Two duties have no size test that we found:
 
 - **Age gate.** Typed month and year, nothing pre-filled, no hint of the required age. *Test: every field starts empty; an under-16 answer creates no account or server record; going back or reloading in the same browser does not allow a second try.*
 - **Minimal age storage.** Keep only the month a player turns 18, then delete it. *Test: no full birth date in database or logs.*
-- **Teen defaults.** For 16 and 17: stranger chat and private messages off, profile private, card tables closed, optional analytics off. *Test: server refuses each, even from a changed client; an unconnected adult cannot message, open the profile, or answer something the minor wrote; minors are never suggested to adults; no optional analytics event is sent for a minor.*
+- **Teen defaults.** For 16 and 17: free text and private messages only with mutual friends, profile private, card tables closed, wanted posters under an alias, optional analytics off. Adults are offered the same alias setting, so an alias tells nobody an age. *Test: server refuses each, even from a changed client; an unconnected adult cannot message, open the profile, or answer something the minor wrote; minors are never suggested to adults; no optional analytics event is sent for a minor.*
+- **Content note.** Strong violence, blood, death, hanging, alcohol, tobacco, gambling with game money, and chat with others. The wording is in [death.md](death.md). *Test: everybody sees it on the title page before play; it names no age, because the age question comes later; it says that it is our own advice and not an official rating.*
 - **Accessible chat.** Screen reader labels, keyboard use, scalable text, enough contrast. *Test: a player can read, send, report and block using only a phone's screen reader.*
 - **Underage reports.** *Test: "under 16" is a report reason; a confirmed case locks the account and deletes its data under a written schedule.*
 - **Place switch.** Allow-list by country and by US state, using [Cloudflare's location headers](https://developers.cloudflare.com/rules/transform/managed-transforms/reference/). Location by IP address is [an estimate](https://developers.cloudflare.com/network/ip-geolocation/). *Test: a closed place sees a polite page and no account is made; unknown (`XX`) and Tor (`T1`) visitors follow a set rule; list changes need no deploy.*
@@ -172,13 +177,13 @@ Two duties have no size test that we found:
 - **Block and mute.** *Test: takes effect at once across chat, mail, trade and posse invites.*
 - **Pre-publication filter and rate limits.** *Test: slurs, links, phone numbers and emails are caught in all text types; new accounts get tighter limits.*
 - **Moderator queue.** Child safety and threats first. *Test: a top-priority report alerts the owner's phone within one minute; every action is logged.*
-- **Remove everywhere.** *Test: a removed epitaph vanishes from the world, caches, search and The Long Memory within five minutes, with a restricted evidence copy.*
+- **Remove everywhere.** *Test: a removed epitaph vanishes from the world, caches, search and The Long Memory within one minute, with a restricted evidence copy.*
 - **Reasons and appeals.** *Test: each removal or ban sends the rule, the text, whether automation was used, and an appeal link.*
 - **Child safety steps.** One-page guide, CyberTipline registration, the UK agency route before the UK opens, locked evidence store. *Test: a rehearsal with harmless dummy text goes from report to ready-to-file; evidence is unreadable by normal staff roles and AI agents; it deletes after one year unless held.*
 - **Public forms and copyright strikes.** Copyright, intimate images, illegal content, privacy complaint. *Test: all work signed out, send a receipt and start a deadline; image requests are closed within 48 hours; the published number of upheld copyright notices closes the account.*
 - **Download and delete my data.** *Test: self-service; deletion replaces names in graves, songs and logs; trade records keep only an anonymous reference.*
 - **Retention jobs.** Suggested: chat 30 days unless reported, IP addresses 30 days, moderation records one year. *Test: automated checks find nothing older.*
-- **Closed coin loop.** *Test: no path in or out for money, codes or gifts; terms ban real-money trading.*
+- **Closed money loop.** *Test: no path in or out for money, codes or gifts; terms ban real-money trading.*
 - **Documents.** Terms, privacy notice, community rules, copyright policy, retention policy, cookie list, risk assessments. *Test: linked from sign-in and settings; versioned; changes ask for a fresh yes.* **[LAWYER]** reviews the first two.
 - **Chat kill switch.** *Test: the owner can stop all free text in under a minute from a phone; the game stays playable with set phrases.*
 

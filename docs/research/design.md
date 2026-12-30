@@ -1,17 +1,17 @@
 # Design evidence for the riskiest systems
 
-Researched and independently rechecked 30 December 2026. Most sites blocked page fetches. **[read]** means the paper was opened; **[calc]** means our own calculation. Everything else rests on search summaries of the linked page: check before quoting. Numbers under "Decisions" and "What v1 needs built" without a source are proposed starting values, to be tuned in play.
+Researched and independently rechecked 30 December 2026. Most sites blocked page fetches. **[read]** means the paper was opened; **[calc]** means our own calculation. Everything else rests on search summaries of the linked page: check before quoting. Numbers under "Decisions" and "What v1 needs built" without a source are proposed starting values, to be tuned in play. What happens when a player or anyone else dies is in [death.md](death.md).
 
 ## Decisions
 
 1. **Resolve standoff shots one after another in a hidden random order. The fallen do not fire.** If all shots land together, sensible play often leaves nobody standing. In an order, somebody always survives. *Very sure of the maths; fairly sure it feels better.*
-2. **In the ranked standoff, every gun has the same hit chance (start at 70%).** Even a one-point gap makes "both shoot the best shot" the only stable answer. *Very sure of the maths.* **But equal guns alone make the choice of target pointless** (see Findings). Add a reward for dropping the player who was aiming at you, so that reading hints matters. *Sure a reward is needed; its size needs playtests.*
+2. **In the ranked standoff, every gun has the same hit chance (start at 70%).** Even a one-point gap makes "both shoot the best shot" the only stable answer. *Very sure of the maths.* **But equal guns alone make the choice of target pointless** (see Findings). Add a reward for dropping the player who was aiming at you, so that reading hints matters. The working default is 25% less for a survivor who did not (D16). *Sure a reward is needed; its size needs playtests.*
 3. **Two draws at most, about 45 seconds in all, and no prize if all three are still standing after the second.** If everybody misses the first draw, draw again. This ends stalemates and removes the reward for passing. *Fairly sure; length needs playtests.*
-4. **Friends may share a standoff, but never a ranked or staked one.** Two colluders beat the third about nine times in ten. *Very sure.* With ten people online, three willing strangers will be rare, so open ranked play at announced hours, not all day. *Fairly sure.*
+4. **Friends may share a standoff, but never a ranked one.** Nothing is staked in version 1. Two colluders beat the third about nine times in ten. *Very sure.* With ten people online, three willing strangers will be rare, so open ranked play at announced hours, not all day. *Fairly sure.*
 5. **Label computer drifters clearly, and use them everywhere.** They fill seats, never pose as people. *Sure on honesty; moderately sure on the effect.*
-6. **Combat runs on a 0.6-second beat, but the client answers every tap at once.** *Fairly sure.*
-7. **Only goods carried in the Territory can be lost.** Worn gear, named guns and banked goods are safe. The first trip uses a lent kit. *Fairly sure.*
-8. **A bounty pays at most 20% of what the target truly loses, from money already posted.** Never new money. Value losses by a fixed cost table, never by market price, which players can fake. *Very sure on both principles; 20% is borrowed from EVE.*
+6. **Combat runs on a 0.6-second tick, but the client answers every tap at once.** A tick is 600 ms, everywhere. A step is 100 ms, in standoffs only. A beat is a beat of the music, also 600 ms at 100 BPM. *Fairly sure.*
+7. **Death is common and shown. What it costs a player is small: time, and goods carried in the Territory.** Skills, story, worn gear, named guns and banked goods are safe. A horse ridden into the Territory can be killed. The first trip uses a lent kit. *Fairly sure; the owner confirms (D19).*
+8. **A bounty pays at most 20% of what the target truly loses, from money already posted.** Never new money. A player may post $1 to $50 on one target. Value losses by a fixed cost table, never by market price, which players can fake. *Very sure on both principles; 20% is borrowed from EVE.*
 9. **A 2% market fee, destroyed on sale, and a weekly health sheet for the economy.** *Fairly sure.*
 10. **Epitaphs are built from templates. Newspapers are free text, held for review before publishing.** *Fairly sure.*
 11. **Dialogue: at most 140 characters a card, two to four replies, always skippable.** *Moderately sure.*
@@ -42,7 +42,7 @@ Rows may not add to 100% because of rounding. What this shows:
 - The same happens with guns as close as 71/70/69%, though the pull weakens as the gap shrinks.
 - **With equal guns, whom you aim at makes no difference to your own expected prize.** If each rival aims at a different person, you expect 32.4% of the pot whichever you shoot. If both aim at you, 6.8% either way. If neither does, 58.0% either way. All eight ways of not passing are "stable" only because nobody can gain by changing. An earlier draft read this as "the game becomes reading people". It does not: perfect hints would be worth nothing.
 - Hitting before the other player still matters, but that is luck. Letting a player who scored a hit shoot first in the second draw does not fix it.
-- **One fix that works on paper:** a survivor who did not drop their own attacker gets 25% less. Correctly guessing which of two rivals is aiming at you is then worth about four points (28.4% against 24.3% of the pot). A larger reward makes reading matter more. It also makes two players aiming at each other the stable pattern, which suits a western.
+- **One fix that works on paper:** a survivor who did not drop their own attacker gets 25% less. Correctly guessing which of two rivals is aiming at you is then worth 4.7 points (32.8% against 28.1% of the pot). That counts the second draw between two survivors, and attackers from either draw. With one draw only it would be 28.4% against 24.3%. The scripts are on the `handoff-scripts` branch. A larger reward makes reading matter more. It also makes two players aiming at each other the stable pattern, which suits a western.
 - Passing always lowered your own expected prize in the equal-gun game, by 7 to 13 points.
 - Collusion cuts the stranger's chance of winning outright from about 31% to 6%.
 
@@ -52,13 +52,13 @@ Rows may not add to 100% because of rounding. What this shows:
 - Designer David Sirlin argues such games need [unequal and unclear payoffs](https://sirlingames.squarespace.com/articles/rock-paper-scissors-in-strategy-games.html). Ours can come from grudges, prices on heads and suspect guns.
 - Marvel Snap has both sides choose at once and stops at six rounds, giving [about three to four minutes a match](https://www.gamedeveloper.com/game-platforms/designers-don-t-sleep-on-marvel-snap-s-simultaneous-turns). Its director says [three on average, five at most](https://gamesbeat.com/ben-brode-bets-super-speed-will-make-marvel-snap-stand-out/). Each player may [double the stake once](https://gamesradar.com/marvel-snap-is-turning-the-entire-multiverse-into-a-chaotic-card-game-where-bluffing-is-half-the-battle). We should test one public "raise".
 
-### Combat on a beat
+### Combat on a tick
 
 - Old School RuneScape's server acts every [0.6 seconds](https://oldschool.runescape.wiki/w/Game_tick), so a tap waits anywhere from 0 to 0.6 seconds.
 - One study put the limit for the shooter Quake 3 at roughly [150 to 180 ms](https://web.cs.wpi.edu/~claypool/papers/csgo-net-local-21/paper.pdf), while EverQuest 2 players reportedly tolerated hundreds of milliseconds. Our fights must feel like choosing, not aiming.
 - In one Counter-Strike study, delay on the player's own device hurt [about twice as much](https://web.cs.wpi.edu/~claypool/papers/csgo-net-local-21/paper.pdf) as network delay.
 - A study of action games points to [brief freezes on impact, matching sound and camera control](https://arxiv.org/abs/2208.06155) as the main makers of impact.
-- "Grit" has precedent. Staff on Uncharted said its red screen shows [luck running out, not wounds](https://gamespot.com/articles/heres-a-surprising-cool-uncharted-fact-you-probabl/1100-6460243/). Few players knew, so ours must be explained.
+- "Grit" has precedent. Staff on Uncharted said its red screen shows [luck running out, not wounds](https://gamespot.com/articles/heres-a-surprising-cool-uncharted-fact-you-probabl/1100-6460243/). Few players knew, so ours must be explained. Grit is one part of a fight, beside wounds, cover and counted bullets (D70). When it is gone, the next hit kills or wounds.
 
 ### Loss on death
 
@@ -66,6 +66,7 @@ Rows may not add to 100% because of rounding. What this shows:
 - EVE's boss called the first ship loss the moment when a newcomer [commits or quits](https://pcgamer.com/eve-online-to-implement-grief-counselling-when-new-players-lose-their-first-ship). Claims that early death *causes* people to stay are secondhand.
 - Albion Online uses steps: [safe, then knocked down, then full loss](https://guildorder.com/fr/games/albion/guides/open-world-survival-and-flagging).
 - Old School RuneScape gives [15 minutes](https://oldschool.runescape.wiki/w/Gravestone) to reach your grave. The clock stops when you log out or idle for more than 10 seconds, which suits phones.
+- What version 1 does with all this is in [death.md](death.md): a violent world, with a light penalty.
 
 ### Bounties and reputation
 
@@ -104,7 +105,7 @@ Rows may not add to 100% because of rounding. What this shows:
 
 ### First session
 
-- Poki, a large web-game portal, advises [5 MB at first and 8 MB in total](https://developers.poki.com/guide/web-game-engines). A separate [requirements page](https://sdk.poki.com/new-requirements) asks for under 8 MB at first. Its data ties each extra 10 MB to conversion of [about 0.8 in the USA and 0.6 in Brazil](https://www.w3.org/2018/12/games-workshop/slides/12-size-matters.pdf) (2018; apparently a multiplier). Our 10 MB limit is loose by comparison; `client.md` plans 6 MB and fails the build at 8 MB, which we support.
+- Poki, a large web-game portal, advises [5 MB at first and 8 MB in total](https://developers.poki.com/guide/web-game-engines). A separate [requirements page](https://sdk.poki.com/new-requirements) asks for under 8 MB at first. Its data ties each extra 10 MB to conversion of [about 0.8 in the USA and 0.6 in Brazil](https://www.w3.org/2018/12/games-workshop/slides/12-size-matters.pdf) (2018; apparently a multiplier). We plan 6 MB to walk in the first town, and the build fails at 8 MB.
 - One game cut from 40 MB to 6 MB went from [29.5 to 3.7 seconds](https://poki.com/blog/what-makes-high-quality-browser-game) median load, and visitors who started playing rose from 50% to 72%. The game was also rebuilt, so size may not explain all of it.
 - Across three games and over 45,000 players, tutorials raised play time by [up to 29% in the most complex game](https://grail.cs.washington.edu/projects/game-abtesting/chi2012/) and made no significant difference in the simpler two. Teach only what cannot be discovered.
 
@@ -115,15 +116,15 @@ Rows may not add to 100% because of rounding. What this shows:
 - **Honest but imperfect hints.** *Test:* hints point to the real target about 65 to 75% of the time, measured from logs; the figure is one setting. With two possible targets a coin toss is right 50% of the time, so the 55% first proposed would be close to noise.
 - **Emptied gun.** It must leave a clue and be checkable before the match. *Test:* checking always finds it; ranked play forbids it.
 - **Standoff pacing and balance.** *Test:* the median match is under 45 seconds. A weekly report warns if the most famous player, or any one seat, draws over 60% of aim, or if passing exceeds 15%. A missing player's seat is taken by a drifter within 10 seconds. A dropped player keeps their last choice.
-- **Ranked entry.** *Test:* friends, posse members and accounts paired more than three times in a day cannot meet for stakes. A match with a drifter carries no rank or stake. Ranked play opens at announced hours, and the unranked standoff is always available.
-- **Combat response.** *Test:* a tap shows a visible and audible reaction within 100 ms with 300 ms of simulated network delay. The result arrives on the next server beat. One queued action can be replaced until that beat.
-- **Grit display.** *Test:* four of five new players can explain after one fight that grit is luck, not blood.
+- **Ranked entry.** *Test:* friends, posse members and accounts paired more than three times in a day cannot meet in ranked play. A match with a drifter carries no rank. Ranked play opens at announced hours, and the unranked standoff is always available.
+- **Combat response.** *Test:* a tap shows a visible and audible reaction within 100 ms with 300 ms of simulated network delay. The result arrives on the next server tick. One queued action can be replaced until that tick.
+- **Grit display.** *Test:* four of five new players can explain after one fight that grit is luck, and that the bullet after it is real.
 - **Territory gate.** *Test:* entry names exactly what can be lost, needs a deliberate confirmation, and offers a lent kit. No item outside that list ever changes hands on death.
-- **Grave recovery.** *Test:* 15 minutes that pause when offline. The same killer taking the same victim again within 24 hours gets nothing, and the goods stay in the grave. The rule is per pair, so a friend cannot kill you first to make you immune to others.
+- **Grave recovery.** *Test:* 15 minutes that pause when offline. A robber gets at most half; the rest waits for its owner (D44). The same killer taking the same victim again within 24 hours gets nothing, and the goods stay in the grave. The rule is per pair, so a friend cannot kill you first to make you immune to others.
 - **Bounty ledger.** *Test:* a simulated pair trading kills for 1,000 rounds always ends poorer. The payout never exceeds either the posted money or 20% of value destroyed. Looted goods do not count as destroyed. Losses are valued by a fixed cost table; a test that inflates a market price a hundredfold leaves the payout unchanged.
 - **Separate records** for killing, theft, debt and kindness. *Test:* no single combined score exists. Posters show crimes and a way to settle them, never a ranking by price.
 - **Computer lawmen and an off switch.** *Test:* a wanted player is pursued with nobody else online; bounties can be disabled without a deploy, returning posted money.
-- **Market fee and health sheet.** *Test:* every coin has a recorded source and exit, and they reconcile daily to zero difference. The sheet shows coins per active player, median newcomer balance after five hours, and a price index of 30 common goods.
+- **Market fee and health sheet.** *Test:* every cent has a recorded source and exit, and they reconcile daily to zero difference. The sheet shows money per active player, median newcomer balance after five hours, and a price index of 30 common goods.
 - **Town buyers with price floors and ceilings.** *Test:* a lone player can sell basic goods and buy bullets, food and repairs at any hour.
 - **Drifters.** *Test:* each has a visible mark and an honest profile. They never enter player rankings, and they give up seats to people.
 - **Traces.** *Test:* a new player alone in the world meets at least three signs of real players in ten minutes: a grave, a repaired building or a song.
@@ -141,7 +142,7 @@ Rows may not add to 100% because of rounding. What this shows:
 - **The order of fire looks unfair.** "I was shot before I fired" will annoy people. Show the order clearly and playtest it against simultaneous fire.
 - **Fame paints a target.** Even with equal guns, players may gang up on the famous. Watch their win rate.
 - **Second accounts defeat every pair rule.** Value-destroying payouts are the real defence; detection only helps.
-- **Outlaws will carry nothing,** making bounties worthless. Add a fine or jail term at capture; destroy the fine, and count it as value destroyed.
+- **Outlaws will carry nothing,** making bounties worthless. So capture or death at a hunter's hands also brings jail and a fine: $20 or 10% of the outlaw's money, whichever is less, and never goods (D45). Destroy the fine, and count it as value destroyed.
 - **Thin markets lie.** With ten sellers, one person can set a price. Use seven-day medians.
 - **Newspapers can defame real people.** Review before publishing needs a named person and time every week. Otherwise ship templates only.
 
