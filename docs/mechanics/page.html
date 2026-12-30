@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MMO mechanics map</title>
+<meta name="claude:search" content="A four-tier map of MMO game mechanics, from big concepts such as economy and combat down to exact rules like tax rates and timers. Readers choose how deep to look, search, and filter by sourced facts or by what to build first for a stylized western MMO. Bold red poster look with a three-way standoff. Also called a taxonomy or feature breakdown.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a100d);--ink:light-dark(#1c1210,#f8ece4);--soft:light-dark(#66534c,#c3aca1);--line:light-dark(#dccfc8,#47312a);--red:light-dark(#c42d12,#ff7a55);--field:light-dark(#ffd23f,#5b1a0c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1180px;margin:auto;padding:0 20px}
+h1,h2{font-family:"Alfa Slab One",Rockwell,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+header{background:#d63a1a;color:#fff;position:relative}
+header .in{padding-top:36px}
+h1{font-size:clamp(34px,6vw,52px)}
+header p{max-width:60ch;margin:12px 0 0;font-size:17px}
+header svg{display:block;width:100%;height:auto;margin-top:8px}
+.path{background:#1c1210;color:#fff}
+.path ol{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.path b{display:block;font-size:19px;line-height:1.2}.path span{font-size:14px;color:#ffd23f}
+.path small{display:block;font-size:14px;color:#e4d3cb;margin-top:4px}
+.tools{padding:26px 0 8px;display:grid;gap:14px}
+input{font:inherit;width:100%;height:48px;padding:0 14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>span{font-weight:700;margin-right:4px}
+button{font:600 15px Archivo,system-ui,sans-serif;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#n{color:var(--soft);margin:0;font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;padding:8px 0 20px}nav a{padding:9px 0;color:var(--ink);font-weight:600}
+section.t1{border-top:4px solid var(--ink);padding:26px 0 30px}
+section.t1 h2{font-size:clamp(25px,3.6vw,34px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px 32px;margin:10px 0 16px}.two p{margin:0;max-width:62ch}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:12px 0 12px 26px;position:relative;list-style:none;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";position:absolute;left:2px;font-weight:700;color:var(--red);font-size:20px;line-height:1.2}
+details[open]>summary::before{content:"–"}
+.t2>summary{font-weight:700;font-size:19px}
+.fit{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:3px;margin-left:8px;border:1.5px solid var(--ink);vertical-align:2px;white-space:nowrap}
+.F{background:var(--field)}
+.west{margin:0 0 10px 26px;color:var(--soft);max-width:68ch}
+.ms{margin:0 0 14px 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 28px;align-items:start}
+.t3>summary{font-weight:600}
+.t3 ul{margin:0 0 14px;padding:0 0 0 26px;list-style:none}
+.t3 li{padding:5px 0;line-height:1.4}.t3 li a{color:var(--red);font-size:14px;display:inline-block}
+mark{background:#ffd23f;color:#1c1210}
+.end{background:var(--field);padding:36px 0 44px}
+.end h2{font-size:28px;margin-bottom:14px}.end .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.end h3{margin:0 0 4px;font-size:18px}.end p{margin:0;max-width:66ch}.end a{color:inherit}
+@media(max-width:760px){.path ol{grid-template-columns:1fr 1fr}.two,.end .g{grid-template-columns:1fr}.ms{margin-left:14px}}
+</style></head><body>
+<header><div class="in"><h1>MMO mechanics map</h1>
+<p>%0% big concepts, %1% systems, %2% mechanics and %3% fine details. Each system is marked for how it could fit a stylized western.</p></div>
+<svg viewBox="0 0 1200 250" role="img" aria-label="Three gunfighters face each other in a round graveyard at sunset">
+<circle cx="600" cy="185" r="150" fill="#ffd23f"/>
+<path d="M0 176 120 150 190 96 330 92 372 150 520 172 700 172 850 140 890 76 1010 70 1050 138 1200 168V250H0Z" fill="#a32410"/>
+<ellipse cx="600" cy="238" rx="700" ry="46" fill="#1c1210"/>
+<g fill="#1c1210" id="gr"></g>
+<path d="M596 200V122L570 94L552 88M570 94L566 72M596 138L628 100L648 94M628 100L630 78M596 122L590 72" stroke="#1c1210" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g fill="#1c1210"><g id="man"><path d="M-34 32q34-13 68 0-8 7-20 7h-28q-12 0-20-7Z"/><path d="M-15 30q2-22 15-18 13-4 15 18Z"/><path d="M-10 36h20v15q-10 10-20 0Z"/><path d="M-25 62q25-15 50 0l13 58-9 3-10-30 15 72h-26l-8-46-8 46h-26l15-72-10 30-9-3Z"/></g>
+<use href="#man" x="0" y="0"/></g></svg></header>
+<div class="path"><div class="in"><ol>
+<li><span>Tier 1, concept</span><b>Economy</b><small>Why it exists</small></li>
+<li><span>Tier 2, system</span><b>Player market</b><small>What you build</small></li>
+<li><span>Tier 3, mechanic</span><b>Fees</b><small>How it behaves</small></li>
+<li><span>Tier 4, detail</span><b>5% to list, 10% on sale</b><small>The number you tune</small></li></ol></div></div>
+<main class="in"><div class="tools">
+<input id="q" type="search" placeholder="Search, for example: bounty, decay, tax" aria-label="Search mechanics">
+<div class="row" id="dep"><span>Show down to</span><button data-v="1">Concepts</button><button data-v="2">Systems</button><button data-v="3">Mechanics</button><button data-v="4">Details</button></div>
+<div class="row" id="fil"><span>Only</span><button data-v="all">Everything</button><button data-v="src">Sourced details</button><button data-v="F">Build first</button><button data-v="L">Later</button><button data-v="A">Avoid for now</button></div>
+<p id="n" aria-live="polite"></p></div>
+<nav id="nav" aria-label="Concepts"></nav><div id="tree"></div></main>
+<div class="end"><div class="in"><h2>Three ways experts sort players and worlds</h2><div class="g">
+<div><h3>By player type</h3><p>Richard Bartle: achievers, explorers, socialisers and killers. A useful checklist drawn from observation, not a tested theory. <a href="https://mud.co.uk/richard/hcds.htm">Read it</a></p></div>
+<div><h3>By motivation</h3><p>Nick Yee's 2005 survey of 3,200 players found three groups: achievement, social and immersion. One person can want all three. <a href="https://nickyee.com/daedalus/archives/print/001298.php">Read it</a></p></div>
+<div><h3>By how much the world remembers</h3><p>Raph Koster and Rich Vogel, as told by Bartle: how far players can change a world, and how much of that lasts. Our fading towns sit near the top. <a href="https://mud.co.uk/richard/DesigningVirtualWorlds.pdf">Read it</a></p></div></div>
+<p style="margin-top:26px"><b>About the evidence.</b> %4% of the %3% details link to a page that was read for this map, mostly community wikis, and values change with patches. Details with no link are general design knowledge. The grouping into tiers, the purpose and risk notes, and the western labels are judgement. Final Fantasy XIV, EverQuest and Albion Online are barely covered.</p></div></div>
+<script>
+{
+/*DATA*/
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const FIT={F:'Build first',L:'Later',A:'Avoid for now'},slug=s=>s.toLowerCase().replace(/[^a-z]+/g,'-');
+let st={q:'',d:2,f:'all'};
+$('gr').innerHTML=Array.from({length:46},(_,i)=>{const x=12+i*26,h=10+(i*7%9);return Math.abs(x-600)<60?'':`<path d="M${x} ${212-(i%3)*5}v-${h+12}h4v${h+12}zM${x-5} ${212-(i%3)*5-h-4}h14v4h-14z"/>`}).join('');
+const man=$('man');man.setAttribute('transform','translate(600 0)');man.parentNode.innerHTML=[[250,62,1.05],[950,62,1.05],[690,98,.72]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})">${man.innerHTML}</g>`).join('');
+$('nav').innerHTML=T.map(t=>`<a href="#${slug(t.n)}">${esc(t.n)}</a>`).join('');
+const hl=s=>{const q=st.q.trim();if(!q)return esc(s);const i=s.toLowerCase().indexOf(q.toLowerCase());return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length))};
+function draw(){
+ const q=st.q.trim().toLowerCase(),has=s=>s.toLowerCase().includes(q);let c=0;const depth=q?4:st.d;
+ $('tree').innerHTML=T.map(t=>{
+  const ss=t.s.map(s=>{
+   if('FLA'.includes(st.f)&&s.f!==st.f)return'';
+   const up=!q||has(t.n)||has(s.n)||has(s.w);
+   const ms=s.m.map(m=>{
+    const d=m.d.filter(x=>(st.f!=='src'||x[1])&&(up||has(m.n)||has(x[0])||(x[1]&&has(S[x[1]][0]))));
+    if(!d.length)return'';c+=d.length;
+    return`<details class="t3"${depth>3?' open':''}><summary>${hl(m.n)}</summary><ul>${d.map(x=>`<li>${hl(x[0])}${x[1]?` <a href="${esc(S[x[1]][1])}">${hl(S[x[1]][0])}</a>`:''}</li>`).join('')}</ul></details>`}).join('');
+   return ms?`<details class="t2"${depth>2?' open':''}><summary>${hl(s.n)}<span class="fit ${s.f}">${FIT[s.f]}</span></summary><p class="west">${hl(s.w)}</p><div class="ms">${ms}</div></details>`:''}).join('');
+  return ss?`<section class="t1" id="${slug(t.n)}"><h2>${hl(t.n)}</h2><div class="two"><p><b>Why it matters.</b> ${esc(t.why)}</p><p><b>What goes wrong.</b> ${esc(t.risk)}</p></div>${depth>1?ss:''}</section>`:''}).join('')||'<p>Nothing matches. Try a shorter word, or choose Everything.</p>';
+ $('n').textContent=c+' details match';
+ for(const[id,k]of[['dep','d'],['fil','f']])for(const b of $(id).querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.v==st[k]);
+ if($('q').value!==st.q)$('q').value=st.q}
+$('q').addEventListener('input',e=>{st.q=e.target.value;draw()});
+$('dep').addEventListener('click',e=>{const v=e.target.dataset.v;if(v){st.d=+v;draw()}});
+$('fil').addEventListener('click',e=>{const v=e.target.dataset.v;if(v){st.f=v;draw()}});
+const start=d=>{if(d&&typeof d==='object')st={...st,...d};draw();const h=location.hash.slice(1);if(h&&$(h))$(h).scrollIntoView()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>st);
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>

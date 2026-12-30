@@ -1,0 +1,447 @@
+# Progression | Gives people a reason to return, and a visible record of time spent. | Grinding for its own sake, and veterans so far ahead that newcomers can't play with them.
+## Skills and levels | L | Get better at what you do: tracking, prospecting, safecracking. No classes.
+### Experience curve
+- Each level costs about 10% more than the last @osrsxp
+- Level 92 of 99 is only half the total experience @osrsxp
+- Virtual levels track progress past the cap @osrsxp
+### Skill caps
+- 58 skills, 100 points each, 720 points in total to share out @uoskill
+- Lower one skill to make room for another
+- Special scrolls raise a single skill's cap @uoskill
+### Training while away
+- Skills train in real time from a queue @eveskill
+- Learning every skill would take over 24 years @eveskill
+- Free accounts' training queue stops at 5 million skill points @eveskill
+## Catch-up and scaling | L | Matters once there are veterans to catch up with.
+### Rested bonus
+- Double experience from kills while rested @wowrest
+- 10% of a level per 16 hours in an inn, or per 64 hours elsewhere @wowrest
+- Stops building at 150% of a level @wowrest
+### Level scaling
+- Strong characters are lowered to the area's top level plus one @gw2lvl
+- They still earn rewards suited to their real level @gw2lvl
+- Better gear and more abilities still leave veterans stronger @gw2lvl
+## Sideways growth | L | New abilities instead of bigger numbers suits a world where a revolver is a revolver.
+### New abilities, not bigger numbers
+- Over 30 professions with 18 skills each @swg1
+- Any skill can be dropped and another learned @swg1
+- Hybrid characters were the ideal @swg1
+### Prestige goals
+- Capes for reaching the top level in a skill
+- Titles, trophies and account-wide achievements
+## Loot and rarity | L | Named guns from named outlaws, with a history attached.
+### Drop rates
+- A 1 in 4,095 drop takes 2,838 kills for a coin-flip chance @osrsdrop
+- Past bad luck doesn't improve the next roll @osrsdrop
+- Pity rules guarantee a drop after enough failures
+### Item binding
+- Best boss and quest items lock to whoever picks them up @wowbop
+- A warning appears before you take one @wowbop
+- Binding protects the item's value but removes it from trade
+### Loot sharing
+- Personal loot, need-or-greed rolls, or the leader decides
+- Bosses pay out once per week @wowlock
+
+# Combat | The most repeated action in most games, so its feel shapes everything else. | Fights that last too long, one best strategy, or lag deciding who wins.
+## Timing | F | A slow beat suits a duel, and forgives a weak phone connection.
+### Server tick
+- The world updates every 0.6 seconds @osrstick
+- Under heavy load the real tick stretches slightly @osrstick
+- An action starts 0 to 0.6 seconds after the click @osrstick
+### Cooldowns and recovery
+- Special attack energy returns 10% every 50 ticks @osrstick
+- Shared cooldown after each ability
+- Casting or aiming can be interrupted
+## Roles and threat | L | Posses can have jobs without copying tank, healer and damage.
+### Who the enemy attacks
+- A new target needs 10% more threat up close, or 30% more at range @wowthreat
+- Taunts force an enemy to switch @wowthreat
+- Some abilities drop your threat @wowthreat
+### Support roles
+- Wounds that only heal in hospitals or ranger camps @swg2
+- Buffs, crowd control and revives
+## Enemy behaviour | F | Outlaws should judge you by reputation, not level.
+### Noticing you
+- Enemies ignore players above twice their level @osrsaggro
+- Hunt range and attack range are separate @osrsaggro
+- Range is measured from where the enemy first appeared @osrsaggro
+### Giving up and returning
+- How far it chases before turning back
+- Whether it heals fully when it does
+- Respawn delay
+## Duels and standoffs | F | This is ours to invent. Few MMOs have done it well.
+### Agreeing to fight
+- Both sides accept the terms and the stakes
+- Leaving the area counts as a loss
+- Spectators can watch but not interfere
+### The draw
+- Length of the wait and how much it varies
+- Penalty for drawing early
+- What each fighter can see of the other
+
+# Danger, death and conflict | Risk makes the safe parts feel safe and the rewards feel earned. | A few hunters drive out everyone else. Ultima Online learned this the hard way.
+## Where fighting is allowed | F | The Territory is lawless. Everywhere else is not.
+### Zones
+- Safe, limited and lawless areas with rising rewards
+- Clear warning at the border
+- Known murderers can live only in the lawless world @uomurder
+### Consent
+- Attacking without consent and permanent death are separate choices @bartlebook
+- Personal PvP switch, declared wars, or duels
+- Protection for new characters
+## Marking the aggressor | F | Wanted posters. This is the system players will try hardest to cheat.
+### Attack flags
+- Attacking first marks you for 30 minutes; fighting back doesn't @osrsskull
+- Marked players lose everything instead of keeping three items @osrsskull
+- Players bait others into attacking first @osrsskull
+- An optional setting blocks attacks that would mark you @osrsskull
+### Murder counts
+- Five counts turn your name red for everyone @uomurder
+- Each lasting count takes 40 played hours to clear @uomurder
+- A new count resets the timer @uomurder
+### Bounties
+- Farmed by friends with fake killers and staged deaths
+- Pay from the killer's losses, never as new money
+- Cap, cooldown and repeat-kill rules
+## The cost of dying | F | Lose what you carry in the Territory. Elsewhere, lose time.
+### What you lose
+- Three items kept normally, none if marked @osrsskull
+- Experience loss, repair bills or a walk back
+- Permanent death as an optional mode
+### Getting it back
+- Items wait in a grave and cost coins to reclaim @osrsdeath
+- Lost items used to lie on the ground for 60 minutes @osrsdeath
+- In PvP, the killer can take from the grave for free @osrsdeath
+### Insurance
+- 40% of a ship's value back by default, more if you pay ahead @eveins
+- Cover lasts 12 weeks @eveins
+- The formula is secret, to limit fraud @eveins
+## Group conflict | L | Range wars and railroad fights, once there are enough players.
+### Territory control
+- Claim, upkeep, siege window and capture rules
+- Limits on how much one group can hold
+### War rules
+- Declaration, notice period, end conditions
+- Balancing uneven sides
+
+# Economy | Makes players need each other, and gives crafted and found things meaning. | Inflation, hoarding, and duplicated money. One bug can wreck it in hours.
+## Money in and money out | F | Design this before the first shop.
+### Sources
+- Loot, quest pay, selling to shopkeepers
+- One game's closed loop failed within a year, broken by overproduction and hoarding @bartlebook
+### Sinks
+- Taxes, repairs, travel, upkeep and fees
+- A 2% sales tax, capped at 5 million coins per item @osrsge
+- Part of the tax buys up items and deletes them @osrsge
+## Player market | L | The railhead exchange.
+### Order matching
+- Buyers and sellers needn't be online together @osrsge
+- The older offer sets the price @osrsge
+- Eight offer slots for paying players, three for free @osrsge
+- Buy limits per item every four hours @osrsge
+### Fees
+- 5% to list and 10% on sale @gw2tp
+- 5% on sale, and the deposit is lost if it doesn't sell @wowah
+- 7.5% base sales tax, cut to about 3.4% with skill @evetrade
+### Local or global
+- One market everywhere, or prices that differ by town
+- Travel time makes trading a profession
+## Direct trade | F | Small, but it has to be right on day one.
+### Trade window
+- Two screens: make the offer, then review it locked @osrstrade
+- A flashing mark warns when an item is removed @osrstrade
+- Finished trades can't be undone @osrstrade
+### Contracts
+- Couriers put up collateral, paid out if they fail @evecon
+- Terms can't change once posted @evecon
+- Time limit and expiry date @evecon
+## Player shops | L | Storefronts give towns a reason to be visited.
+### Hired sellers
+- 10 to 42 vendors per house, or 72 in a castle @uovendor
+- Daily fee plus a share, or a flat 5.25% commission @uovendor
+- Shop space can be rented to another player @uovendor
+
+# Gathering and crafting | Gives non-fighters a full life, and supplies everyone else. | Everyone makes the same thing, floods the market, and nobody needs it.
+## Gathering | L | Panning, prospecting, trapping, logging.
+### Resource spots
+- Shared, first come first served, or separate for each player
+- Each player gets their own use of most spots @gw2gather
+- Rich spots return after about 23 hours @gw2gather
+- Spots move when the map resets @gw2gather
+### Tools
+- Standard tools wear out after 100 uses @gw2gather
+- A poor tool ruins the material @gw2gather
+### Shifting supply
+- Veins run dry and new ones appear elsewhere
+- Quality varies by place and season
+## Crafting | L | Gunsmiths whose name is stamped on the gun.
+### Learning
+- Two main professions per character, and dropping one erases it @wowprof
+- Recipes from trainers, discovery or loot
+- Earning experience when others used your goods was cut: too much for the database @swg1
+### Blueprints
+- Originals can be used forever; copies run out @evebp
+- Research makes an original cheaper and faster to use @evebp
+- Originals can be sold or copied for others @evebp
+### Quality
+- Better materials make better goods
+- Maker's mark, critical success and experimentation
+## Wear and replacement | L | Keeps gunsmiths in business, but don't make it a chore.
+### Decay
+- Items lose durability with use or on death
+- Repair for less each time, or replace
+## Animals | L | Horses and cattle deserve more than a mount button.
+### Taming
+- Start within three tiles, stay within ten @uotame
+- Being hurt or losing sight stops the attempt @uotame
+- Pets bond with owners and can be revived @uotame
+### Herding and breeding
+- Herd size, hunger, spooking and theft
+
+# World and exploration | Where everything happens. Its size and shape decide who meets whom. | A big empty map, or fast travel that turns the world into a menu.
+## Travel | F | Slow enough to matter, with a safe road and a risky one.
+### On foot
+- Running moves two tiles per tick, walking one @osrsrun
+- Energy lasts 102 seconds for a beginner, 150 for an expert @osrsrun
+- Heavier loads drain it faster @osrsrun
+### Fast travel
+- 10 to 20 travel points per map, cut to under 10 after players said it was too many @gw2way
+- Must be found on foot first @gw2way
+- Closed while enemies hold the area, and never in combat @gw2way
+- Cost rises with distance and level @gw2way
+### Mounts and vehicles
+- Speed, stamina, storage and where they are kept
+- Trains and coaches on a timetable
+## A world that changes | L | Fading towns, moving gangs, and a railroad that grows.
+### Events
+- Events run whether or not anyone joins in @gw2event
+- Success or failure leads to a different next event @gw2event
+- Most scale to 10 players, and the largest to 100 @gw2event
+### Private versions of places
+- Areas look different depending on your story @wowphase
+- Players at different stages can't see each other @wowphase
+### Lasting change
+- A scale from saving only characters to saving the whole world @bartlebook
+- Buildings, terrain and ownership survive a restart
+## Discovery | L | Epitaphs as clues and unmarked graves.
+### Treasure hunting
+- Clue trails in six difficulties, solved in steps @osrsclue
+- Buried chests: decode, dig, pick the lock, disarm the trap, fight the guardian @uomap
+- Failed lockpicks can lose an item to a thief creature @uomap
+### Secrets
+- Hidden paths, rare visitors and unmarked places
+- Journal or map that fills in as you go
+## Time and weather | L | Dust storms and snow that change the rules.
+### Cycles
+- Length of day, night and season
+- What only happens at certain times
+- Effect on sight, travel and gathering
+
+# Quests and stories | Direction for people who want it, and the reason a place is remembered. | Chores dressed up as stories, or chapters that vanish forever.
+## Quest structure | F | Fewer, better, each one a tall tale.
+### Handmade quests
+- 192 quests, from a few minutes to several days @osrsquest
+- 357 quest points to earn across all of them @osrsquest
+- Whole regions open only through a quest series @osrsquest
+### Requirements
+- Skill, item, reputation or earlier quests
+- Shown in advance or found out
+## Repeatable work | F | The bounty board.
+### Assigned targets
+- Ten masters give tasks to match your strength @osrsslay
+- Points for streaks of finished tasks @osrsslay
+- Swapping for an easier task resets the streak @osrsslay
+### Regional checklists
+- 492 tasks over 12 regions in four difficulties @osrsdiary
+- Rewards useful in that region @osrsdiary
+### Daily and weekly tasks
+- Pull people back, but quickly feel like a job
+## Choice and consequence | L | Who you side with in a range war.
+### Branching
+- Exclusive outcomes, faction shifts, characters who remember
+- One-time events should leave a replayable version
+
+# Reputation and identity | Being known is the reward no other genre can give. | Reputation becomes a bar to fill, or a score that criminals game.
+## Standing with groups | L | Towns, gangs, railroad and nations.
+### Reputation ladder
+- Eight steps, from Hated to Exalted @wowrep
+- Hostile groups attack on sight @wowrep
+- Top standing unlocks rare goods and 20% off @wowrep
+### Trade-offs
+- Helping one side costs you with another
+- Standing fades with neglect
+## Law and crime | L | Sheriff, outlaw, and everything between.
+### Law score
+- Runs from -10 to +10 @evesec
+- No effect until -2.0, and outlaw at -5.0 @evesec
+- Police chase you in safe areas once you drop too low @evesec
+### Theft
+- Thieves must join a guild and can only rob in the lawless world @uosteal
+- Weight limit is skill divided by ten @uosteal
+- More witnesses mean more chance of being caught @uosteal
+### Virtue
+- Eight virtues, each giving powers for good deeds @uovirtue
+## Appearance | F | Hat, coat, walk and theme tune.
+### Looks
+- Sliders for face and body, so people recognise you @swg2
+- Outfits separate from stats
+- Dyes, emotes and poses
+### Signature
+- Title, epitaph, horse, brand and personal melody
+
+# Social life | Friends are the main reason people stay for years. | Forced grouping, lonely newcomers, and cliques that shut others out.
+## Finding people | L | Taverns, campfires and trains should do this naturally.
+### Group finder
+- Builds five-player groups across servers @wowlfg
+- Leaving early means a 30-minute wait @wowlfg
+- Bonus for playing the role in short supply @wowlfg
+### Shared places
+- Reasons to stand still near others
+- Everyone who helps gets credit, with no claiming kills @gw2event
+## Lasting groups | L | Posses.
+### Clans
+- Up to 500 members, with ranks, a hall and a shared bank @osrsclan
+- Guests can visit without joining @osrsclan
+- Permissions and a log for the shared bank
+### Small sworn groups
+- Two to five players who can trade only with each other @osrsgim
+- Shared storage grows from 80 to 200 slots by finishing tasks @osrsgim
+## Performers | L | The strongest precedent for the Storyteller.
+### Needed by fighters
+- Only dancers and musicians cured battle fatigue @swg2
+- Performances tied to places, to create a local bar @swg2
+- A band leader directs both musicians and dancers @swg2
+### Storytelling
+- Newspapers, songs, epitaphs and rumours
+- Moderation for anything players write
+## Talking | F | Quick phrases first on a phone.
+### Channels
+- Local, group, clan, trade and private
+- Speech range and bubbles over heads
+- Mute, block, report and filters
+
+# Homes and towns | A stake in the world, and a place friends can find you. | Land runs out, and abandoned houses fill the map.
+## Player homes | L | A homestead that grows into a ranch.
+### Where homes sit
+- In the open world: scarce, visible and worth fighting over
+- In private copies: unlimited, but nobody walks past
+- In between: neighbourhoods of about 50 plots @wowhood
+### Building
+- Marked spots for furniture, in a separate build mode @osrshouse
+- Placement budget grows with house level @wowhouse
+- First house costs 1,000 coins @osrshouse
+### Permissions
+- Owner, friend, visitor and banned
+- Ten accounts needed to found a private neighbourhood @wowhouse
+## Upkeep and decay | L | The heart of our fading towns.
+### Decay stages
+- Six stages, and condemned houses fall after five days @uodecay
+- Final collapse comes at a random time, 5 to 15 hours later @uodecay
+- Contents fall to the ground for anyone to take @uodecay
+- Shopkeepers inside get nine more days to clear out @uodecay
+### Upkeep
+- Paid in coin, materials or visits
+- Warnings and a grace period for illness or holidays
+## Player towns | L | Sheriffs, elections and rebuilding.
+### Founding and growth
+- Minimum residents, spacing and town ranks
+- Buildings that unlock with population
+### Government
+- Mayor, elections, taxes and local laws
+
+# Group challenges | Shared effort gives friends something to plan for. | The hardest content is seen by few and costs the most to make.
+## Dungeons and raids | L | Hideouts, trains and the Far Line.
+### Private copies
+- Your group gets its own version
+- Size, time limit and difficulty settings
+### Lockouts
+- Raids reset weekly and hard dungeons daily @wowlock
+- Bosses stay dead until the reset @wowlock
+## Open-world bosses | L | The armoured train that crosses the map.
+### Joining
+- Schedule, warning and travel time
+- Minimum effort needed for a reward
+- Strength scales with the crowd @gw2event
+## Heists | L | Uses every kind of player, not just fighters.
+### Roles
+- Lookout, safecracker, driver and talker
+- Planning, alarm level and escape
+### Splitting the take
+- Equal, agreed or stolen on the way out
+
+# Rules for special ways to play | Cheap to make, and they give veterans a fresh start. | Each separate mode splits the population.
+## Self-reliant characters | L | The Drifter.
+### Limits
+- No trading, market or player loot @osrsiron
+- No loot if anyone else hurt the target @osrsiron
+- Badge and separate ranking show the choice @osrsiron
+## Seasonal worlds | A | Tempting later, but fatal while the population is small.
+### Fresh starts
+- Length, special rules and what carries over
+
+# Keeping it running | An MMO is a service. Money, updates and trust decide how long it lives. | Selling power, chasing launch-day numbers, or changing the game under loyal players.
+## Paying for it | L | Cosmetic sales and a fair membership. Never power.
+### Membership
+- Free players get 25 quests, members 167 more @osrsmem
+- Free players see only part of the map @osrsmem
+### Game time for game money
+- Bought with cash, sold to players for gold, redeemed for 30 days @wowtoken
+- Gives an official alternative to illegal gold sellers
+- Reselling a used one costs 10% of its value @osrsbond
+### Cash shop
+- Looks and convenience sold for a store currency
+- Power for sale destroys trust
+## Player say | L | Fits a small team well.
+### Voting
+- 70% must agree before a change is made @osrspoll
+- Voters need 25 hours played and 300 total levels @osrspoll
+- A published charter says what must be voted on @osrspoll
+## Population | F | Decide this early. It is hard to add later.
+### Sharing out players
+- One world, many servers or copies made on demand
+- Merging copies as numbers fall
+- Open new regions only when the old ones feel busy
+
+# Fair play and safety | Invisible when it works. Everything else collapses without it. | Always found out too late, by the players looking for money.
+## Protecting the economy | F | Build before anything can be traded.
+### Duplication
+- Every item has an identity and a history
+- Every trade is recorded and either completes or doesn't
+- An emergency stop for all trading
+### Scams
+- Second confirmation screen with exact amounts @osrstrade
+- Escrow for deliveries @evecon
+## Bots and gold selling | L | They arrive as soon as gold is worth anything.
+### Detection
+- Surprise visitors every one to two hours began as a bot check @osrsrandom
+- Pattern checks on movement, trade and playtime
+### Limits
+- Trade limits for new accounts
+- Heavy limits also hurt honest friends
+## Leaving a fight | F | On phones, dropped calls and cheating look the same.
+### Logging off
+- Ship stays 5 minutes after fighting computer enemies, and 15 after players @evetimer
+- The player timer renews each time you're shot @evetimer
+- Grace period for a lost connection
+## Behaviour | F | Needed on day one because players can write.
+### Tools
+- Report, mute, block and appeal
+- Name and text filters
+- Jail or a visible mark as in-world punishment
+
+# Getting started | Most people who quit do so in the first hours. | Long tutorials, or none at all.
+## First hour | F | A stranger, a town and a choice, all inside five minutes.
+### Teaching
+- Learn by doing, one idea at a time
+- Skippable for returning players
+- An early win and an early meeting with another player
+## Comfort | F | On a phone this decides everything.
+### Controls
+- Large touch targets, one-thumb play and left-handed layout
+- Tap to move, and hold for options
+### Access
+- Every sound cue also shown on screen
+- Text size, colour-blind safe marks and reduced motion
+### Short sessions
+- Something useful done in five minutes
+- Safe stopping point always near

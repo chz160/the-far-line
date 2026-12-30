@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MMO mechanics map</title>
+<meta name="claude:search" content="A four-tier map of MMO game mechanics, from big concepts such as economy and combat down to exact rules like tax rates and timers. Readers choose how deep to look, search, and filter by sourced facts or by what to build first for a stylized western MMO. Bold red poster look with a three-way standoff. Also called a taxonomy or feature breakdown.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Archivo:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a100d);--ink:light-dark(#1c1210,#f8ece4);--soft:light-dark(#66534c,#c3aca1);--line:light-dark(#dccfc8,#47312a);--red:light-dark(#c42d12,#ff7a55);--field:light-dark(#ffd23f,#5b1a0c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1180px;margin:auto;padding:0 20px}
+h1,h2{font-family:"Alfa Slab One",Rockwell,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+header{background:#d63a1a;color:#fff;position:relative}
+header .in{padding-top:36px}
+h1{font-size:clamp(34px,6vw,52px)}
+header p{max-width:60ch;margin:12px 0 0;font-size:17px}
+header svg{display:block;width:100%;height:auto;margin-top:8px}
+.path{background:#1c1210;color:#fff}
+.path ol{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.path b{display:block;font-size:19px;line-height:1.2}.path span{font-size:14px;color:#ffd23f}
+.path small{display:block;font-size:14px;color:#e4d3cb;margin-top:4px}
+.tools{padding:26px 0 8px;display:grid;gap:14px}
+input{font:inherit;width:100%;height:48px;padding:0 14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row>span{font-weight:700;margin-right:4px}
+button{font:600 15px Archivo,system-ui,sans-serif;min-height:44px;padding:0 14px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#n{color:var(--soft);margin:0;font-size:15px}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;padding:8px 0 20px}nav a{padding:9px 0;color:var(--ink);font-weight:600}
+section.t1{border-top:4px solid var(--ink);padding:26px 0 30px}
+section.t1 h2{font-size:clamp(25px,3.6vw,34px)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px 32px;margin:10px 0 16px}.two p{margin:0;max-width:62ch}
+details{border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:12px 0 12px 26px;position:relative;list-style:none;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";position:absolute;left:2px;font-weight:700;color:var(--red);font-size:20px;line-height:1.2}
+details[open]>summary::before{content:"–"}
+.t2>summary{font-weight:700;font-size:19px}
+.fit{display:inline-block;font-size:13px;font-weight:700;padding:1px 8px;border-radius:3px;margin-left:8px;border:1.5px solid var(--ink);vertical-align:2px;white-space:nowrap}
+.F{background:var(--field)}
+.west{margin:0 0 10px 26px;color:var(--soft);max-width:68ch}
+.ms{margin:0 0 14px 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 28px;align-items:start}
+.t3>summary{font-weight:600}
+.t3 ul{margin:0 0 14px;padding:0 0 0 26px;list-style:none}
+.t3 li{padding:5px 0;line-height:1.4}.t3 li a{color:var(--red);font-size:14px;display:inline-block}
+mark{background:#ffd23f;color:#1c1210}
+.end{background:var(--field);padding:36px 0 44px}
+.end h2{font-size:28px;margin-bottom:14px}.end .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.end h3{margin:0 0 4px;font-size:18px}.end p{margin:0;max-width:66ch}.end a{color:inherit}
+@media(max-width:760px){.path ol{grid-template-columns:1fr 1fr}.two,.end .g{grid-template-columns:1fr}.ms{margin-left:14px}}
+</style></head><body>
+<header><div class="in"><h1>MMO mechanics map</h1>
+<p>15 big concepts, 51 systems, 103 mechanics and 264 fine details. Each system is marked for how it could fit a stylized western.</p></div>
+<svg viewBox="0 0 1200 250" role="img" aria-label="Three gunfighters face each other in a round graveyard at sunset">
+<circle cx="600" cy="185" r="150" fill="#ffd23f"/>
+<path d="M0 176 120 150 190 96 330 92 372 150 520 172 700 172 850 140 890 76 1010 70 1050 138 1200 168V250H0Z" fill="#a32410"/>
+<ellipse cx="600" cy="238" rx="700" ry="46" fill="#1c1210"/>
+<g fill="#1c1210" id="gr"></g>
+<path d="M596 200V122L570 94L552 88M570 94L566 72M596 138L628 100L648 94M628 100L630 78M596 122L590 72" stroke="#1c1210" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g fill="#1c1210"><g id="man"><path d="M-34 32q34-13 68 0-8 7-20 7h-28q-12 0-20-7Z"/><path d="M-15 30q2-22 15-18 13-4 15 18Z"/><path d="M-10 36h20v15q-10 10-20 0Z"/><path d="M-25 62q25-15 50 0l13 58-9 3-10-30 15 72h-26l-8-46-8 46h-26l15-72-10 30-9-3Z"/></g>
+<use href="#man" x="0" y="0"/></g></svg></header>
+<div class="path"><div class="in"><ol>
+<li><span>Tier 1, concept</span><b>Economy</b><small>Why it exists</small></li>
+<li><span>Tier 2, system</span><b>Player market</b><small>What you build</small></li>
+<li><span>Tier 3, mechanic</span><b>Fees</b><small>How it behaves</small></li>
+<li><span>Tier 4, detail</span><b>5% to list, 10% on sale</b><small>The number you tune</small></li></ol></div></div>
+<main class="in"><div class="tools">
+<input id="q" type="search" placeholder="Search, for example: bounty, decay, tax" aria-label="Search mechanics">
+<div class="row" id="dep"><span>Show down to</span><button data-v="1">Concepts</button><button data-v="2">Systems</button><button data-v="3">Mechanics</button><button data-v="4">Details</button></div>
+<div class="row" id="fil"><span>Only</span><button data-v="all">Everything</button><button data-v="src">Sourced details</button><button data-v="F">Build first</button><button data-v="L">Later</button><button data-v="A">Avoid for now</button></div>
+<p id="n" aria-live="polite"></p></div>
+<nav id="nav" aria-label="Concepts"></nav><div id="tree"></div></main>
+<div class="end"><div class="in"><h2>Three ways experts sort players and worlds</h2><div class="g">
+<div><h3>By player type</h3><p>Richard Bartle: achievers, explorers, socialisers and killers. A useful checklist drawn from observation, not a tested theory. <a href="https://mud.co.uk/richard/hcds.htm">Read it</a></p></div>
+<div><h3>By motivation</h3><p>Nick Yee's 2005 survey of 3,200 players found three groups: achievement, social and immersion. One person can want all three. <a href="https://nickyee.com/daedalus/archives/print/001298.php">Read it</a></p></div>
+<div><h3>By how much the world remembers</h3><p>Raph Koster and Rich Vogel, as told by Bartle: how far players can change a world, and how much of that lasts. Our fading towns sit near the top. <a href="https://mud.co.uk/richard/DesigningVirtualWorlds.pdf">Read it</a></p></div></div>
+<p style="margin-top:26px"><b>About the evidence.</b> 154 of the 264 details link to a page that was read for this map, mostly community wikis, and values change with patches. Details with no link are general design knowledge. The grouping into tiers, the purpose and risk notes, and the western labels are judgement. Final Fantasy XIV, EverQuest and Albion Online are barely covered.</p></div></div>
+<script>
+{
+const S={"osrsxp": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Experience"], "uoskill": ["Ultima Online", "https://www.uoguide.com/Skills"], "eveskill": ["EVE Online", "https://wiki.eveuniversity.org/Skills"], "wowrest": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Rested"], "gw2lvl": ["Guild Wars 2", "https://wiki.guildwars2.com/wiki/Dynamic_level_adjustment"], "swg1": ["Star Wars Galaxies", "https://www.raphkoster.com/2015/04/21/designing-a-living-society-in-swg-part-one/"], "swg2": ["Star Wars Galaxies", "https://www.raphkoster.com/2015/04/22/designing-a-living-society-in-swg-part-two/"], "osrsdrop": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Drop_rate"], "wowbop": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Bind_on_Pickup"], "wowlock": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Raid_lockout"], "osrstick": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Game_tick"], "wowthreat": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Threat"], "osrsaggro": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Aggressiveness"], "uomurder": ["Ultima Online", "https://www.uoguide.com/Murderer"], "bartlebook": ["Richard Bartle", "https://mud.co.uk/richard/DesigningVirtualWorlds.pdf"], "osrsskull": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Skull_(status)"], "osrsdeath": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Death"], "eveins": ["EVE Online", "https://wiki.eveuniversity.org/Insurance"], "osrsge": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Grand_Exchange"], "gw2tp": ["Guild Wars 2", "https://wiki.guildwars2.com/wiki/Trading_Post"], "wowah": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Auction_House"], "evetrade": ["EVE Online", "https://wiki.eveuniversity.org/Trading"], "osrstrade": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Trading"], "evecon": ["EVE Online", "https://wiki.eveuniversity.org/Contracts"], "uovendor": ["Ultima Online", "https://www.uoguide.com/Vendor"], "gw2gather": ["Guild Wars 2", "https://wiki.guildwars2.com/wiki/Gathering"], "wowprof": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Profession"], "evebp": ["EVE Online", "https://wiki.eveuniversity.org/Blueprints"], "uotame": ["Ultima Online", "https://www.uoguide.com/Taming"], "osrsrun": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Run_energy"], "gw2way": ["Guild Wars 2", "https://wiki.guildwars2.com/wiki/Waypoint"], "gw2event": ["Guild Wars 2", "https://wiki.guildwars2.com/wiki/Dynamic_event"], "wowphase": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Phasing"], "osrsclue": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Treasure_Trails"], "uomap": ["Ultima Online", "https://www.uoguide.com/Treasure_Maps"], "osrsquest": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Quests"], "osrsslay": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Slayer"], "osrsdiary": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Achievement_Diary"], "wowrep": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Reputation"], "evesec": ["EVE Online", "https://wiki.eveuniversity.org/Security_status"], "uosteal": ["Ultima Online", "https://www.uoguide.com/Stealing"], "uovirtue": ["Ultima Online", "https://www.uoguide.com/Virtues"], "wowlfg": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Dungeon_Finder"], "osrsclan": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Clan"], "osrsgim": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Group_Ironman_Mode"], "wowhood": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Neighborhood"], "wowhouse": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/Housing"], "osrshouse": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Construction"], "uodecay": ["Ultima Online", "https://www.uoguide.com/House_Decay"], "osrsiron": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Ironman_Mode"], "osrsmem": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Membership"], "wowtoken": ["World of Warcraft", "https://warcraft.wiki.gg/wiki/WoW_Token"], "osrsbond": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Old_school_bond"], "osrspoll": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Polls"], "osrsrandom": ["Old School RuneScape", "https://oldschool.runescape.wiki/w/Random_events"], "evetimer": ["EVE Online", "https://wiki.eveuniversity.org/Timers"]};
+const T=[
+{"n":"Progression","why":"Gives people a reason to return, and a visible record of time spent.","risk":"Grinding for its own sake, and veterans so far ahead that newcomers can't play with them.","s":[
+{"n":"Skills and levels","f":"L","w":"Get better at what you do: tracking, prospecting, safecracking. No classes.","m":[
+{"n":"Experience curve","d":[["Each level costs about 10% more than the last","osrsxp"],["Level 92 of 99 is only half the total experience","osrsxp"],["Virtual levels track progress past the cap","osrsxp"]]},
+{"n":"Skill caps","d":[["58 skills, 100 points each, 720 points in total to share out","uoskill"],["Lower one skill to make room for another"],["Special scrolls raise a single skill's cap","uoskill"]]},
+{"n":"Training while away","d":[["Skills train in real time from a queue","eveskill"],["Learning every skill would take over 24 years","eveskill"],["Free accounts' training queue stops at 5 million skill points","eveskill"]]}]},
+{"n":"Catch-up and scaling","f":"L","w":"Matters once there are veterans to catch up with.","m":[
+{"n":"Rested bonus","d":[["Double experience from kills while rested","wowrest"],["10% of a level per 16 hours in an inn, or per 64 hours elsewhere","wowrest"],["Stops building at 150% of a level","wowrest"]]},
+{"n":"Level scaling","d":[["Strong characters are lowered to the area's top level plus one","gw2lvl"],["They still earn rewards suited to their real level","gw2lvl"],["Better gear and more abilities still leave veterans stronger","gw2lvl"]]}]},
+{"n":"Sideways growth","f":"L","w":"New abilities instead of bigger numbers suits a world where a revolver is a revolver.","m":[
+{"n":"New abilities, not bigger numbers","d":[["Over 30 professions with 18 skills each","swg1"],["Any skill can be dropped and another learned","swg1"],["Hybrid characters were the ideal","swg1"]]},
+{"n":"Prestige goals","d":[["Capes for reaching the top level in a skill"],["Titles, trophies and account-wide achievements"]]}]},
+{"n":"Loot and rarity","f":"L","w":"Named guns from named outlaws, with a history attached.","m":[
+{"n":"Drop rates","d":[["A 1 in 4,095 drop takes 2,838 kills for a coin-flip chance","osrsdrop"],["Past bad luck doesn't improve the next roll","osrsdrop"],["Pity rules guarantee a drop after enough failures"]]},
+{"n":"Item binding","d":[["Best boss and quest items lock to whoever picks them up","wowbop"],["A warning appears before you take one","wowbop"],["Binding protects the item's value but removes it from trade"]]},
+{"n":"Loot sharing","d":[["Personal loot, need-or-greed rolls, or the leader decides"],["Bosses pay out once per week","wowlock"]]}]}]},
+{"n":"Combat","why":"The most repeated action in most games, so its feel shapes everything else.","risk":"Fights that last too long, one best strategy, or lag deciding who wins.","s":[
+{"n":"Timing","f":"F","w":"A slow beat suits a duel, and forgives a weak phone connection.","m":[
+{"n":"Server tick","d":[["The world updates every 0.6 seconds","osrstick"],["Under heavy load the real tick stretches slightly","osrstick"],["An action starts 0 to 0.6 seconds after the click","osrstick"]]},
+{"n":"Cooldowns and recovery","d":[["Special attack energy returns 10% every 50 ticks","osrstick"],["Shared cooldown after each ability"],["Casting or aiming can be interrupted"]]}]},
+{"n":"Roles and threat","f":"L","w":"Posses can have jobs without copying tank, healer and damage.","m":[
+{"n":"Who the enemy attacks","d":[["A new target needs 10% more threat up close, or 30% more at range","wowthreat"],["Taunts force an enemy to switch","wowthreat"],["Some abilities drop your threat","wowthreat"]]},
+{"n":"Support roles","d":[["Wounds that only heal in hospitals or ranger camps","swg2"],["Buffs, crowd control and revives"]]}]},
+{"n":"Enemy behaviour","f":"F","w":"Outlaws should judge you by reputation, not level.","m":[
+{"n":"Noticing you","d":[["Enemies ignore players above twice their level","osrsaggro"],["Hunt range and attack range are separate","osrsaggro"],["Range is measured from where the enemy first appeared","osrsaggro"]]},
+{"n":"Giving up and returning","d":[["How far it chases before turning back"],["Whether it heals fully when it does"],["Respawn delay"]]}]},
+{"n":"Duels and standoffs","f":"F","w":"This is ours to invent. Few MMOs have done it well.","m":[
+{"n":"Agreeing to fight","d":[["Both sides accept the terms and the stakes"],["Leaving the area counts as a loss"],["Spectators can watch but not interfere"]]},
+{"n":"The draw","d":[["Length of the wait and how much it varies"],["Penalty for drawing early"],["What each fighter can see of the other"]]}]}]},
+{"n":"Danger, death and conflict","why":"Risk makes the safe parts feel safe and the rewards feel earned.","risk":"A few hunters drive out everyone else. Ultima Online learned this the hard way.","s":[
+{"n":"Where fighting is allowed","f":"F","w":"The Territory is lawless. Everywhere else is not.","m":[
+{"n":"Zones","d":[["Safe, limited and lawless areas with rising rewards"],["Clear warning at the border"],["Known murderers can live only in the lawless world","uomurder"]]},
+{"n":"Consent","d":[["Attacking without consent and permanent death are separate choices","bartlebook"],["Personal PvP switch, declared wars, or duels"],["Protection for new characters"]]}]},
+{"n":"Marking the aggressor","f":"F","w":"Wanted posters. This is the system players will try hardest to cheat.","m":[
+{"n":"Attack flags","d":[["Attacking first marks you for 30 minutes; fighting back doesn't","osrsskull"],["Marked players lose everything instead of keeping three items","osrsskull"],["Players bait others into attacking first","osrsskull"],["An optional setting blocks attacks that would mark you","osrsskull"]]},
+{"n":"Murder counts","d":[["Five counts turn your name red for everyone","uomurder"],["Each lasting count takes 40 played hours to clear","uomurder"],["A new count resets the timer","uomurder"]]},
+{"n":"Bounties","d":[["Farmed by friends with fake killers and staged deaths"],["Pay from the killer's losses, never as new money"],["Cap, cooldown and repeat-kill rules"]]}]},
+{"n":"The cost of dying","f":"F","w":"Lose what you carry in the Territory. Elsewhere, lose time.","m":[
+{"n":"What you lose","d":[["Three items kept normally, none if marked","osrsskull"],["Experience loss, repair bills or a walk back"],["Permanent death as an optional mode"]]},
+{"n":"Getting it back","d":[["Items wait in a grave and cost coins to reclaim","osrsdeath"],["Lost items used to lie on the ground for 60 minutes","osrsdeath"],["In PvP, the killer can take from the grave for free","osrsdeath"]]},
+{"n":"Insurance","d":[["40% of a ship's value back by default, more if you pay ahead","eveins"],["Cover lasts 12 weeks","eveins"],["The formula is secret, to limit fraud","eveins"]]}]},
+{"n":"Group conflict","f":"L","w":"Range wars and railroad fights, once there are enough players.","m":[
+{"n":"Territory control","d":[["Claim, upkeep, siege window and capture rules"],["Limits on how much one group can hold"]]},
+{"n":"War rules","d":[["Declaration, notice period, end conditions"],["Balancing uneven sides"]]}]}]},
+{"n":"Economy","why":"Makes players need each other, and gives crafted and found things meaning.","risk":"Inflation, hoarding, and duplicated money. One bug can wreck it in hours.","s":[
+{"n":"Money in and money out","f":"F","w":"Design this before the first shop.","m":[
+{"n":"Sources","d":[["Loot, quest pay, selling to shopkeepers"],["One game's closed loop failed within a year, broken by overproduction and hoarding","bartlebook"]]},
+{"n":"Sinks","d":[["Taxes, repairs, travel, upkeep and fees"],["A 2% sales tax, capped at 5 million coins per item","osrsge"],["Part of the tax buys up items and deletes them","osrsge"]]}]},
+{"n":"Player market","f":"L","w":"The railhead exchange.","m":[
+{"n":"Order matching","d":[["Buyers and sellers needn't be online together","osrsge"],["The older offer sets the price","osrsge"],["Eight offer slots for paying players, three for free","osrsge"],["Buy limits per item every four hours","osrsge"]]},
+{"n":"Fees","d":[["5% to list and 10% on sale","gw2tp"],["5% on sale, and the deposit is lost if it doesn't sell","wowah"],["7.5% base sales tax, cut to about 3.4% with skill","evetrade"]]},
+{"n":"Local or global","d":[["One market everywhere, or prices that differ by town"],["Travel time makes trading a profession"]]}]},
+{"n":"Direct trade","f":"F","w":"Small, but it has to be right on day one.","m":[
+{"n":"Trade window","d":[["Two screens: make the offer, then review it locked","osrstrade"],["A flashing mark warns when an item is removed","osrstrade"],["Finished trades can't be undone","osrstrade"]]},
+{"n":"Contracts","d":[["Couriers put up collateral, paid out if they fail","evecon"],["Terms can't change once posted","evecon"],["Time limit and expiry date","evecon"]]}]},
+{"n":"Player shops","f":"L","w":"Storefronts give towns a reason to be visited.","m":[
+{"n":"Hired sellers","d":[["10 to 42 vendors per house, or 72 in a castle","uovendor"],["Daily fee plus a share, or a flat 5.25% commission","uovendor"],["Shop space can be rented to another player","uovendor"]]}]}]},
+{"n":"Gathering and crafting","why":"Gives non-fighters a full life, and supplies everyone else.","risk":"Everyone makes the same thing, floods the market, and nobody needs it.","s":[
+{"n":"Gathering","f":"L","w":"Panning, prospecting, trapping, logging.","m":[
+{"n":"Resource spots","d":[["Shared, first come first served, or separate for each player"],["Each player gets their own use of most spots","gw2gather"],["Rich spots return after about 23 hours","gw2gather"],["Spots move when the map resets","gw2gather"]]},
+{"n":"Tools","d":[["Standard tools wear out after 100 uses","gw2gather"],["A poor tool ruins the material","gw2gather"]]},
+{"n":"Shifting supply","d":[["Veins run dry and new ones appear elsewhere"],["Quality varies by place and season"]]}]},
+{"n":"Crafting","f":"L","w":"Gunsmiths whose name is stamped on the gun.","m":[
+{"n":"Learning","d":[["Two main professions per character, and dropping one erases it","wowprof"],["Recipes from trainers, discovery or loot"],["Earning experience when others used your goods was cut: too much for the database","swg1"]]},
+{"n":"Blueprints","d":[["Originals can be used forever; copies run out","evebp"],["Research makes an original cheaper and faster to use","evebp"],["Originals can be sold or copied for others","evebp"]]},
+{"n":"Quality","d":[["Better materials make better goods"],["Maker's mark, critical success and experimentation"]]}]},
+{"n":"Wear and replacement","f":"L","w":"Keeps gunsmiths in business, but don't make it a chore.","m":[
+{"n":"Decay","d":[["Items lose durability with use or on death"],["Repair for less each time, or replace"]]}]},
+{"n":"Animals","f":"L","w":"Horses and cattle deserve more than a mount button.","m":[
+{"n":"Taming","d":[["Start within three tiles, stay within ten","uotame"],["Being hurt or losing sight stops the attempt","uotame"],["Pets bond with owners and can be revived","uotame"]]},
+{"n":"Herding and breeding","d":[["Herd size, hunger, spooking and theft"]]}]}]},
+{"n":"World and exploration","why":"Where everything happens. Its size and shape decide who meets whom.","risk":"A big empty map, or fast travel that turns the world into a menu.","s":[
+{"n":"Travel","f":"F","w":"Slow enough to matter, with a safe road and a risky one.","m":[
+{"n":"On foot","d":[["Running moves two tiles per tick, walking one","osrsrun"],["Energy lasts 102 seconds for a beginner, 150 for an expert","osrsrun"],["Heavier loads drain it faster","osrsrun"]]},
+{"n":"Fast travel","d":[["10 to 20 travel points per map, cut to under 10 after players said it was too many","gw2way"],["Must be found on foot first","gw2way"],["Closed while enemies hold the area, and never in combat","gw2way"],["Cost rises with distance and level","gw2way"]]},
+{"n":"Mounts and vehicles","d":[["Speed, stamina, storage and where they are kept"],["Trains and coaches on a timetable"]]}]},
+{"n":"A world that changes","f":"L","w":"Fading towns, moving gangs, and a railroad that grows.","m":[
+{"n":"Events","d":[["Events run whether or not anyone joins in","gw2event"],["Success or failure leads to a different next event","gw2event"],["Most scale to 10 players, and the largest to 100","gw2event"]]},
+{"n":"Private versions of places","d":[["Areas look different depending on your story","wowphase"],["Players at different stages can't see each other","wowphase"]]},
+{"n":"Lasting change","d":[["A scale from saving only characters to saving the whole world","bartlebook"],["Buildings, terrain and ownership survive a restart"]]}]},
+{"n":"Discovery","f":"L","w":"Epitaphs as clues and unmarked graves.","m":[
+{"n":"Treasure hunting","d":[["Clue trails in six difficulties, solved in steps","osrsclue"],["Buried chests: decode, dig, pick the lock, disarm the trap, fight the guardian","uomap"],["Failed lockpicks can lose an item to a thief creature","uomap"]]},
+{"n":"Secrets","d":[["Hidden paths, rare visitors and unmarked places"],["Journal or map that fills in as you go"]]}]},
+{"n":"Time and weather","f":"L","w":"Dust storms and snow that change the rules.","m":[
+{"n":"Cycles","d":[["Length of day, night and season"],["What only happens at certain times"],["Effect on sight, travel and gathering"]]}]}]},
+{"n":"Quests and stories","why":"Direction for people who want it, and the reason a place is remembered.","risk":"Chores dressed up as stories, or chapters that vanish forever.","s":[
+{"n":"Quest structure","f":"F","w":"Fewer, better, each one a tall tale.","m":[
+{"n":"Handmade quests","d":[["192 quests, from a few minutes to several days","osrsquest"],["357 quest points to earn across all of them","osrsquest"],["Whole regions open only through a quest series","osrsquest"]]},
+{"n":"Requirements","d":[["Skill, item, reputation or earlier quests"],["Shown in advance or found out"]]}]},
+{"n":"Repeatable work","f":"F","w":"The bounty board.","m":[
+{"n":"Assigned targets","d":[["Ten masters give tasks to match your strength","osrsslay"],["Points for streaks of finished tasks","osrsslay"],["Swapping for an easier task resets the streak","osrsslay"]]},
+{"n":"Regional checklists","d":[["492 tasks over 12 regions in four difficulties","osrsdiary"],["Rewards useful in that region","osrsdiary"]]},
+{"n":"Daily and weekly tasks","d":[["Pull people back, but quickly feel like a job"]]}]},
+{"n":"Choice and consequence","f":"L","w":"Who you side with in a range war.","m":[
+{"n":"Branching","d":[["Exclusive outcomes, faction shifts, characters who remember"],["One-time events should leave a replayable version"]]}]}]},
+{"n":"Reputation and identity","why":"Being known is the reward no other genre can give.","risk":"Reputation becomes a bar to fill, or a score that criminals game.","s":[
+{"n":"Standing with groups","f":"L","w":"Towns, gangs, railroad and nations.","m":[
+{"n":"Reputation ladder","d":[["Eight steps, from Hated to Exalted","wowrep"],["Hostile groups attack on sight","wowrep"],["Top standing unlocks rare goods and 20% off","wowrep"]]},
+{"n":"Trade-offs","d":[["Helping one side costs you with another"],["Standing fades with neglect"]]}]},
+{"n":"Law and crime","f":"L","w":"Sheriff, outlaw, and everything between.","m":[
+{"n":"Law score","d":[["Runs from -10 to +10","evesec"],["No effect until -2.0, and outlaw at -5.0","evesec"],["Police chase you in safe areas once you drop too low","evesec"]]},
+{"n":"Theft","d":[["Thieves must join a guild and can only rob in the lawless world","uosteal"],["Weight limit is skill divided by ten","uosteal"],["More witnesses mean more chance of being caught","uosteal"]]},
+{"n":"Virtue","d":[["Eight virtues, each giving powers for good deeds","uovirtue"]]}]},
+{"n":"Appearance","f":"F","w":"Hat, coat, walk and theme tune.","m":[
+{"n":"Looks","d":[["Sliders for face and body, so people recognise you","swg2"],["Outfits separate from stats"],["Dyes, emotes and poses"]]},
+{"n":"Signature","d":[["Title, epitaph, horse, brand and personal melody"]]}]}]},
+{"n":"Social life","why":"Friends are the main reason people stay for years.","risk":"Forced grouping, lonely newcomers, and cliques that shut others out.","s":[
+{"n":"Finding people","f":"L","w":"Taverns, campfires and trains should do this naturally.","m":[
+{"n":"Group finder","d":[["Builds five-player groups across servers","wowlfg"],["Leaving early means a 30-minute wait","wowlfg"],["Bonus for playing the role in short supply","wowlfg"]]},
+{"n":"Shared places","d":[["Reasons to stand still near others"],["Everyone who helps gets credit, with no claiming kills","gw2event"]]}]},
+{"n":"Lasting groups","f":"L","w":"Posses.","m":[
+{"n":"Clans","d":[["Up to 500 members, with ranks, a hall and a shared bank","osrsclan"],["Guests can visit without joining","osrsclan"],["Permissions and a log for the shared bank"]]},
+{"n":"Small sworn groups","d":[["Two to five players who can trade only with each other","osrsgim"],["Shared storage grows from 80 to 200 slots by finishing tasks","osrsgim"]]}]},
+{"n":"Performers","f":"L","w":"The strongest precedent for the Storyteller.","m":[
+{"n":"Needed by fighters","d":[["Only dancers and musicians cured battle fatigue","swg2"],["Performances tied to places, to create a local bar","swg2"],["A band leader directs both musicians and dancers","swg2"]]},
+{"n":"Storytelling","d":[["Newspapers, songs, epitaphs and rumours"],["Moderation for anything players write"]]}]},
+{"n":"Talking","f":"F","w":"Quick phrases first on a phone.","m":[
+{"n":"Channels","d":[["Local, group, clan, trade and private"],["Speech range and bubbles over heads"],["Mute, block, report and filters"]]}]}]},
+{"n":"Homes and towns","why":"A stake in the world, and a place friends can find you.","risk":"Land runs out, and abandoned houses fill the map.","s":[
+{"n":"Player homes","f":"L","w":"A homestead that grows into a ranch.","m":[
+{"n":"Where homes sit","d":[["In the open world: scarce, visible and worth fighting over"],["In private copies: unlimited, but nobody walks past"],["In between: neighbourhoods of about 50 plots","wowhood"]]},
+{"n":"Building","d":[["Marked spots for furniture, in a separate build mode","osrshouse"],["Placement budget grows with house level","wowhouse"],["First house costs 1,000 coins","osrshouse"]]},
+{"n":"Permissions","d":[["Owner, friend, visitor and banned"],["Ten accounts needed to found a private neighbourhood","wowhouse"]]}]},
+{"n":"Upkeep and decay","f":"L","w":"The heart of our fading towns.","m":[
+{"n":"Decay stages","d":[["Six stages, and condemned houses fall after five days","uodecay"],["Final collapse comes at a random time, 5 to 15 hours later","uodecay"],["Contents fall to the ground for anyone to take","uodecay"],["Shopkeepers inside get nine more days to clear out","uodecay"]]},
+{"n":"Upkeep","d":[["Paid in coin, materials or visits"],["Warnings and a grace period for illness or holidays"]]}]},
+{"n":"Player towns","f":"L","w":"Sheriffs, elections and rebuilding.","m":[
+{"n":"Founding and growth","d":[["Minimum residents, spacing and town ranks"],["Buildings that unlock with population"]]},
+{"n":"Government","d":[["Mayor, elections, taxes and local laws"]]}]}]},
+{"n":"Group challenges","why":"Shared effort gives friends something to plan for.","risk":"The hardest content is seen by few and costs the most to make.","s":[
+{"n":"Dungeons and raids","f":"L","w":"Hideouts, trains and the Far Line.","m":[
+{"n":"Private copies","d":[["Your group gets its own version"],["Size, time limit and difficulty settings"]]},
+{"n":"Lockouts","d":[["Raids reset weekly and hard dungeons daily","wowlock"],["Bosses stay dead until the reset","wowlock"]]}]},
+{"n":"Open-world bosses","f":"L","w":"The armoured train that crosses the map.","m":[
+{"n":"Joining","d":[["Schedule, warning and travel time"],["Minimum effort needed for a reward"],["Strength scales with the crowd","gw2event"]]}]},
+{"n":"Heists","f":"L","w":"Uses every kind of player, not just fighters.","m":[
+{"n":"Roles","d":[["Lookout, safecracker, driver and talker"],["Planning, alarm level and escape"]]},
+{"n":"Splitting the take","d":[["Equal, agreed or stolen on the way out"]]}]}]},
+{"n":"Rules for special ways to play","why":"Cheap to make, and they give veterans a fresh start.","risk":"Each separate mode splits the population.","s":[
+{"n":"Self-reliant characters","f":"L","w":"The Drifter.","m":[
+{"n":"Limits","d":[["No trading, market or player loot","osrsiron"],["No loot if anyone else hurt the target","osrsiron"],["Badge and separate ranking show the choice","osrsiron"]]}]},
+{"n":"Seasonal worlds","f":"A","w":"Tempting later, but fatal while the population is small.","m":[
+{"n":"Fresh starts","d":[["Length, special rules and what carries over"]]}]}]},
+{"n":"Keeping it running","why":"An MMO is a service. Money, updates and trust decide how long it lives.","risk":"Selling power, chasing launch-day numbers, or changing the game under loyal players.","s":[
+{"n":"Paying for it","f":"L","w":"Cosmetic sales and a fair membership. Never power.","m":[
+{"n":"Membership","d":[["Free players get 25 quests, members 167 more","osrsmem"],["Free players see only part of the map","osrsmem"]]},
+{"n":"Game time for game money","d":[["Bought with cash, sold to players for gold, redeemed for 30 days","wowtoken"],["Gives an official alternative to illegal gold sellers"],["Reselling a used one costs 10% of its value","osrsbond"]]},
+{"n":"Cash shop","d":[["Looks and convenience sold for a store currency"],["Power for sale destroys trust"]]}]},
+{"n":"Player say","f":"L","w":"Fits a small team well.","m":[
+{"n":"Voting","d":[["70% must agree before a change is made","osrspoll"],["Voters need 25 hours played and 300 total levels","osrspoll"],["A published charter says what must be voted on","osrspoll"]]}]},
+{"n":"Population","f":"F","w":"Decide this early. It is hard to add later.","m":[
+{"n":"Sharing out players","d":[["One world, many servers or copies made on demand"],["Merging copies as numbers fall"],["Open new regions only when the old ones feel busy"]]}]}]},
+{"n":"Fair play and safety","why":"Invisible when it works. Everything else collapses without it.","risk":"Always found out too late, by the players looking for money.","s":[
+{"n":"Protecting the economy","f":"F","w":"Build before anything can be traded.","m":[
+{"n":"Duplication","d":[["Every item has an identity and a history"],["Every trade is recorded and either completes or doesn't"],["An emergency stop for all trading"]]},
+{"n":"Scams","d":[["Second confirmation screen with exact amounts","osrstrade"],["Escrow for deliveries","evecon"]]}]},
+{"n":"Bots and gold selling","f":"L","w":"They arrive as soon as gold is worth anything.","m":[
+{"n":"Detection","d":[["Surprise visitors every one to two hours began as a bot check","osrsrandom"],["Pattern checks on movement, trade and playtime"]]},
+{"n":"Limits","d":[["Trade limits for new accounts"],["Heavy limits also hurt honest friends"]]}]},
+{"n":"Leaving a fight","f":"F","w":"On phones, dropped calls and cheating look the same.","m":[
+{"n":"Logging off","d":[["Ship stays 5 minutes after fighting computer enemies, and 15 after players","evetimer"],["The player timer renews each time you're shot","evetimer"],["Grace period for a lost connection"]]}]},
+{"n":"Behaviour","f":"F","w":"Needed on day one because players can write.","m":[
+{"n":"Tools","d":[["Report, mute, block and appeal"],["Name and text filters"],["Jail or a visible mark as in-world punishment"]]}]}]},
+{"n":"Getting started","why":"Most people who quit do so in the first hours.","risk":"Long tutorials, or none at all.","s":[
+{"n":"First hour","f":"F","w":"A stranger, a town and a choice, all inside five minutes.","m":[
+{"n":"Teaching","d":[["Learn by doing, one idea at a time"],["Skippable for returning players"],["An early win and an early meeting with another player"]]}]},
+{"n":"Comfort","f":"F","w":"On a phone this decides everything.","m":[
+{"n":"Controls","d":[["Large touch targets, one-thumb play and left-handed layout"],["Tap to move, and hold for options"]]},
+{"n":"Access","d":[["Every sound cue also shown on screen"],["Text size, colour-blind safe marks and reduced motion"]]},
+{"n":"Short sessions","d":[["Something useful done in five minutes"],["Safe stopping point always near"]]}]}]}];
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const FIT={F:'Build first',L:'Later',A:'Avoid for now'},slug=s=>s.toLowerCase().replace(/[^a-z]+/g,'-');
+let st={q:'',d:2,f:'all'};
+$('gr').innerHTML=Array.from({length:46},(_,i)=>{const x=12+i*26,h=10+(i*7%9);return Math.abs(x-600)<60?'':`<path d="M${x} ${212-(i%3)*5}v-${h+12}h4v${h+12}zM${x-5} ${212-(i%3)*5-h-4}h14v4h-14z"/>`}).join('');
+const man=$('man');man.setAttribute('transform','translate(600 0)');man.parentNode.innerHTML=[[250,62,1.05],[950,62,1.05],[690,98,.72]].map(([x,y,s])=>`<g transform="translate(${x} ${y}) scale(${s})">${man.innerHTML}</g>`).join('');
+$('nav').innerHTML=T.map(t=>`<a href="#${slug(t.n)}">${esc(t.n)}</a>`).join('');
+const hl=s=>{const q=st.q.trim();if(!q)return esc(s);const i=s.toLowerCase().indexOf(q.toLowerCase());return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+q.length))+'</mark>'+esc(s.slice(i+q.length))};
+function draw(){
+ const q=st.q.trim().toLowerCase(),has=s=>s.toLowerCase().includes(q);let c=0;const depth=q?4:st.d;
+ $('tree').innerHTML=T.map(t=>{
+  const ss=t.s.map(s=>{
+   if('FLA'.includes(st.f)&&s.f!==st.f)return'';
+   const up=!q||has(t.n)||has(s.n)||has(s.w);
+   const ms=s.m.map(m=>{
+    const d=m.d.filter(x=>(st.f!=='src'||x[1])&&(up||has(m.n)||has(x[0])||(x[1]&&has(S[x[1]][0]))));
+    if(!d.length)return'';c+=d.length;
+    return`<details class="t3"${depth>3?' open':''}><summary>${hl(m.n)}</summary><ul>${d.map(x=>`<li>${hl(x[0])}${x[1]?` <a href="${esc(S[x[1]][1])}">${hl(S[x[1]][0])}</a>`:''}</li>`).join('')}</ul></details>`}).join('');
+   return ms?`<details class="t2"${depth>2?' open':''}><summary>${hl(s.n)}<span class="fit ${s.f}">${FIT[s.f]}</span></summary><p class="west">${hl(s.w)}</p><div class="ms">${ms}</div></details>`:''}).join('');
+  return ss?`<section class="t1" id="${slug(t.n)}"><h2>${hl(t.n)}</h2><div class="two"><p><b>Why it matters.</b> ${esc(t.why)}</p><p><b>What goes wrong.</b> ${esc(t.risk)}</p></div>${depth>1?ss:''}</section>`:''}).join('')||'<p>Nothing matches. Try a shorter word, or choose Everything.</p>';
+ $('n').textContent=c+' details match';
+ for(const[id,k]of[['dep','d'],['fil','f']])for(const b of $(id).querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.v==st[k]);
+ if($('q').value!==st.q)$('q').value=st.q}
+$('q').addEventListener('input',e=>{st.q=e.target.value;draw()});
+$('dep').addEventListener('click',e=>{const v=e.target.dataset.v;if(v){st.d=+v;draw()}});
+$('fil').addEventListener('click',e=>{const v=e.target.dataset.v;if(v){st.f=v;draw()}});
+const start=d=>{if(d&&typeof d==='object')st={...st,...d};draw();const h=location.hash.slice(1);if(h&&$(h))$(h).scrollIntoView()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>st);
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script></body></html>
