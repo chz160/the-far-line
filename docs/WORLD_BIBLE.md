@@ -66,10 +66,10 @@ A mining boom run by crooks. Everyone starts here, and everyone owes somebody.
 |---|---|---|---|
 | **The Leaning Headframe** | A mine tower tilted over the valley | What is it leaning away from? | The Bottomless Claim |
 | **The Bottomless Claim** | A shaft with no sound of landing | Who keeps lowering lamps into it? | The Far Line |
-| **Gallows Bridge** | A bridge built from an old scaffold | Whose names are cut into the planks? | Gallows Ferry |
+| **Gallows Bridge** | A bridge the town built from its own scaffold, the day it swore off hanging | Whose names are cut into the planks? | Gallows Ferry |
 | **The Stuck Dredge** | A river machine sunk to its roof | Why does it still turn at night? | Assay |
 | **Paymaster's Rock** | A boulder split by dynamite | Where did the payroll go? | No Name |
-| **Settlers' Oak** | A tree hung with hundreds of keys | Which doors do they open? | Every faded town |
+| **The Key Oak** | A tree hung with hundreds of keys | Which doors do they open? | Every faded town |
 
 ## 2. Big Grass
 
@@ -109,7 +109,7 @@ Heat, silence and close-ups. Three people want the same grave.
 | Town | What it is | Keepers |
 |---|---|---|
 | **San Perdido** | A bounty town of white walls and closed shutters. | Inés Calavera, bell-ringer; Brother Tomás, who hears confessions and sells them |
-| **Mercy** | A well, a hotel and a hanging judge. | Judge Amity Crane; Dell, the hotel clerk who recalls every guest |
+| **Mercy** | A well, a hotel and a judge who has never once been appealed. | Judge Amity Crane; Dell, the hotel clerk who recalls every guest |
 | **Two Graves** | A crossroads named for a promise. | Sexton Vale, who tends the great graveyard; a widow waiting on the second grave |
 
 | Landmark | What you see | The question | Connects to |
@@ -117,7 +117,7 @@ Heat, silence and close-ups. Three people want the same grave.
 | **The Round Yard** | A stone circle ringed by thousands of graves | Whose names are they? | The three-way standoff |
 | **The Stranded Riverboat** | A paddle steamer in dry sand | Where did the river go? | Gallows Ferry |
 | **The Hand** | A mesa like an open palm | What was it holding? | The Far Line |
-| **Hanging Tree** | One dead tree, visible for miles | Why is one rope always new? | Mercy |
+| **The Witness Tree** | One dead tree, visible for miles, with initials cut in the bark | Who swore an oath here, and broke it? | Mercy |
 | **The Unfinished Mission** | An arch with no church behind it | Who stopped building? | Dos Campanas |
 | **Mirror Flats** | Salt so bright it reflects riders who aren't there | Are they ahead of you or behind? | No Name |
 
@@ -173,27 +173,27 @@ Snowbound and mean. Warmth is worth more than gold.
 
 ## 6. Dry Gulch
 
-The comic country. Animals talk, bandits are useless, and the water is a mystery.
+The comic country. Animals talk, bandits are useless, and somebody is stealing the punchlines.
 
 - **Look:** Sun-bleached toy colours
 - **Sound:** Kazoo, jug band, slide whistle
-- **Work:** Odd jobs, water carrying, terrible heists
+- **Work:** Odd jobs, show business, terrible heists
 - **Danger:** Embarrassment, mostly. Then, once, something real
 - **The forgetting:** It is funny until you notice who has stopped appearing in the jokes.
 
 | Town | What it is | Keepers |
 |---|---|---|
-| **Dry Gulch** | A town of tortoises, lizards and one very tired mule. | Mayor Clementine, a tortoise; Deputy Biscuit, a prairie dog |
-| **Tortoise** | A settlement on the back of something very slow. | Gramma Shell, who steers; a hen who sells maps that go out of date |
+| **Dry Gulch** | A theatre town of crows, badgers and one very tired mule. | Clementine, a mule who has run every show for thirty years; Deputy Biscuit, a prairie dog afraid of holes |
+| **Slowly** | A settlement on the back of something that takes a year to cross the valley. | Gramma Oakum, a badger who steers; a hen who sells maps that go out of date |
 | **Plumb Broke** | A bank town with no money. | Mr. Pinch, a pack rat banker; the bank's only robber, who is on staff |
 
 | Landmark | What you see | The question | Connects to |
 |---|---|---|---|
 | **The Big Boot** | A boot the size of a barn | Who is missing one? | The Hand |
-| **Echo Post Office** | Letters delivered by shouting | Why do some answers come first? | Tortoise |
+| **Echo Post Office** | Letters delivered by shouting | Why do some answers come first? | Slowly |
 | **The Worst Hideout** | A gang's den with a sign outside | Who keeps leaving them real gold? | Plumb Broke |
 | **Tumbleweed Pound** | A jail for tumbleweeds | What did they do? | Dry Gulch |
-| **The Last Tap** | One dripping tap in open desert | Where does the pipe lead? | The Stranded Riverboat |
+| **The Prop Yard** | Painted scenery standing in open desert | Why does one door open? | The Sunken Stage |
 | **Punchline Rock** | A cliff carved with a joke, half worn away | How did it end? | The Far Line |
 
 ## 7. The Hollow
@@ -208,7 +208,7 @@ Swamp and pinewood where the dead keep their appointments.
 
 | Town | What it is | Keepers |
 |---|---|---|
-| **Gallows Ferry** | A river crossing that takes the living one way and the dead the other. | Mother Quill, the ferrywoman; Silas, who has been hanged twice |
+| **Gallows Ferry** | A river crossing that takes the living one way and the dead the other. | Mother Quill, the ferrywoman; Silas, who has drowned twice |
 | **Saint Nobody** | A parish whose saint has no name. | Father Orrin, who prays anyway; a choir of three, heard as thirty |
 | **Candlewick** | A town that must never go dark. | Nettie Bright, the candlemaker; Jory, who counts the flames |
 
@@ -218,7 +218,7 @@ Swamp and pinewood where the dead keep their appointments.
 | **Upside-Down House** | A house hanging from its own roots | Who is still home? | Candlewick |
 | **The Ghost Cavalry Road** | Hoofprints that fill with water | What order are they still following? | Thunder Hollow |
 | **The Talking Well** | It answers in the voices of people you've met | Is it remembering, or listening? | Saint Nobody |
-| **Hangman's Garden** | Roses grown on old rope | Who waters it? | Gallows Bridge |
+| **Hangman's Garden** | White flowers grown over a pulled-down scaffold | Who tends it, and for whom? | Gallows Bridge |
 | **The Sunken Stage** | A flooded opera house | Who is the audience? | The Storyteller quests |
 
 ## 8. The Far Line
@@ -242,7 +242,7 @@ The railroad runs on past the map, to where forgotten things go.
 | **The Unlaid Track** | Rails that appear just ahead of the train | Who is laying them? | The season's railroad vote |
 | **The Lost Property Office** | Shelves of everything players have lost | What is yours doing here? | Every region |
 | **The White Prairie** | Land with no detail drawn in | What happens if you name it? | Builders |
-| **The Quiet Engine** | A locomotive that makes no sound, and leaves none | What does it carry? | The antagonist |
+| **The Quiet Engine** | A locomotive that makes no sound, and leaves none | What does it carry? | Cornelius Thrale |
 | **Graveyard of Songs** | Instruments standing in rows | Which one is yours? | Player themes |
 | **The First Signpost** | A sign reading only HERE | Who put it up? | The world's beginning |
 
@@ -275,6 +275,7 @@ No law, the best loot, and the short way to everywhere.
 
 - **Pim** is a boy at Sweetwater Junction and an old man at Terminus.
 - **The Hand** and **The Big Boot** suggest something enormous once walked here.
-- **The missing river** links the Stranded Riverboat, the Last Tap and Gallows Ferry.
+- **The missing river** links the Stranded Riverboat, the Drowned Church and Gallows Ferry.
+- **The two stages**, the Prop Yard and the Sunken Stage, are the same theatre.
 - **The Lost Tunnel** enters at White Pass and comes out at Terminus.
 - **The payroll** went from Paymaster's Rock to the Counting House, and then somewhere else.
