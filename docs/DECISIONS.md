@@ -99,4 +99,4 @@ Issues are written against these. Say so if you want one changed, and the issues
 | D60 | The outlaw camp No Name is not in version 1 |
 
 ## What only the owner can do
-31 issues labelled [`needs-owner`](https://github.com/chz160/the-far-line/issues?q=is%3Aissue+is%3Aopen+label%3Aneeds-owner): money, accounts, legal papers, public steps and taste. Each says how long it takes, what the options are, what is recommended, and what happens without an answer. The first ones are the accounts and test phones, because the standoff can't be tested without them.
+32 issues labelled [`needs-owner`](https://github.com/chz160/the-far-line/issues?q=is%3Aissue+is%3Aopen+label%3Aneeds-owner): money, accounts, legal papers, public steps and taste. Each says how long it takes, what the options are, what is recommended, and what happens without an answer. The first ones are the accounts and test phones, because the standoff can't be tested without them.
