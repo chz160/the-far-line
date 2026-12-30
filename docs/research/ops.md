@@ -32,7 +32,7 @@ Researched 30 December 2026. Pages could not be opened, so facts come from searc
 ### AI-made art
 
 - **Ownership.** The US Copyright Office says [prompts alone do not give enough human control](https://ipwatchdog.com/2025/01/29/part-two-copyright-office-ai-report-says-creative-prompting-doesnt-constitute-authorship/) for authorship. On 2 March 2026 the Supreme Court [declined to hear](https://www.mayerbrown.com/en/insights/publications/2026/03/supreme-court-denies-review-in-ai-authorship-case) a challenge to a ruling that a work needs a human author. That is not a ruling of its own, and how much human input is enough stays open. Work made purely by agents may have weak protection. Record human choices and edits.
-- **Disclosure.** Steam asks about [AI content that players see](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/), not behind-the-scenes tools. EU labelling duties [began on 2 August 2026](https://www.cookiebot.com/en/eu-ai-act-article-50-transparency-compliance/), with lighter terms for clearly artistic work. Machine-readable marking is a duty on makers of AI systems. In a December 2025 survey [85% of players were negative, 63% as negative as the form allowed](https://quanticfoundry.com/2025/12/18/gen-ai/); the people chose to take part. Say plainly in the credits how the game is made.
+- **Disclosure.** Steam asks about [AI content that players see](https://www.pcgamer.com/software/ai/steam-updates-ai-disclosure-form-to-specify-that-its-focused-on-ai-generated-content-that-is-consumed-by-players-not-efficiency-tools-used-behind-the-scenes/), not behind-the-scenes tools. EU labelling duties [began on 2 August 2026](https://www.cookiebot.com/en/eu-ai-act-article-50-transparency-compliance/), with lighter terms for clearly artistic work. Machine-readable marking is a duty on makers of AI systems, and the extra time for older tools ended on 2 December 2026. The lighter terms still ask for disclosure. See [legal.md](legal.md#eu-ai-act). In a December 2025 survey [85% of players were negative, 63% as negative as the form allowed](https://quanticfoundry.com/2025/12/18/gen-ai/); the people chose to take part. Say plainly in the credits how the game is made.
 
 ### Maps
 
@@ -158,12 +158,12 @@ Say before each step whether progress will be wiped.
 ## Not confirmed
 
 - GitHub's own statement that the December block is fully in force. The changelog says it starts on 2 December and maintainers report blocked jobs.
-- Whether GitHub can sign in to Cloudflare without a stored token. I found no way to.
+- Any way for GitHub to sign in to Cloudflare without a stored token. Cloudflare's [own guide](https://developers.cloudflare.com/workers/ci-cd/external-cicd/github-actions/) asks for one, and a [request to change that](https://github.com/cloudflare/wrangler-action/discussions/435) has no answer. Limit the token to our own Workers and give it an end date. Cloudflare's December 2026 sign-in feature works the other way round, from a Worker to other services.
 - Meshopt against Draco at 3.7 ms and 169 ms for a million triangles. The cited page could not be checked, so the figures were removed.
-- The 6.2 million bot bans (one news site, no publisher statement); and the exact scope of the EU's grace period for AI marking, which sources describe differently.
+- The 6.2 million bot bans (one news site, no publisher statement).
 - That the AGPL never covers art. The only source was a comment in another project, so it was removed.
 - Whether this repository is public now, or has been.
-- Flagship's price and final release date.
+- Flagship's price and final release date. Cloudflare says [prices come later](https://blog.cloudflare.com/flagship/).
 - Any classifier's error rate on game chat, and whether Cloudflare would raise its call limits for us. We must measure it.
 - How many simulated players fit on one free runner.
 - Four minor points were not rechecked: Tiled's format page, KTX2 against JPEG download size, the comment-started job warning, and the Blender link reports.

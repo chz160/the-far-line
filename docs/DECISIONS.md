@@ -43,7 +43,7 @@
 | # | Decision | Why |
 |---|---|---|
 | D24 | 16 and over. Under 18: stranger chat, private messages and card tables off, profile private | [legal](research/legal.md). Needs a lawyer |
-| D25 | Opens in the United States first, then country by country | |
+| D25 | Opens in the United States first, then country by country. New York stays closed, tests included, until a lawyer says what its Safe by Design Act needs | That law doesn't accept a typed birthday, even for adults. [legal](research/legal.md) |
 | D26 | Text only: no player images, links, uploads or voice | |
 | D27 | Card games use game money that can't be bought, sold or cashed out, and are for 18+ | |
 | D28 | Guests play at once. They need an email or passkey before trade, market or free chat | |

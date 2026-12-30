@@ -46,7 +46,7 @@ Accounts and characters; zones with handoff and copies; quests; skills; items, t
 | Frame rate | 60 target, 30 floor, on a mid-range phone |
 | First load | Under 6 MB compressed to walk in the first town |
 | Running cost | A monthly ceiling, alarmed *(owner sets the figure)*. Estimates: about $30 at 10 online all month, $125 to $306 at 300, $402 to $1,007 at 1,000 |
-| Who and where | 16 and over, United States first *(owner)* |
+| Who and where | 16 and over, United States first, without New York until a lawyer clears it *(owner)* |
 
 ## Not in v1
 Payments, shops for real money or paid membership; app stores; the other six regions; Acts 2 and 3; player-owned land and housing; posse wars over territory; raids; seasons; voice chat; free-form player building; languages other than English, though text must be ready to translate; controllers.

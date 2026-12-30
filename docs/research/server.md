@@ -161,12 +161,12 @@ In a standoff, the server sends the draw time and an estimated clock offset. Tar
 
 | | Durable Objects | One Node machine | Colyseus on that machine |
 |---|---|---|---|
-| Cost | $30 / $306 / $1,007 with the ledger; $30 / $125 / $402 if lean | About [$42 for 2 dedicated CPUs, 4 GB](https://www.digitalocean.com/pricing/droplets) (2026, second-hand), plus backups and a spare. Its own database has no charge per row | Same machine. Hosted: [from $15 a month per location](https://colyseus.io/pricing/); each tier's price not seen |
+| Cost | $30 / $306 / $1,007 with the ledger; $30 / $125 / $402 if lean | About [$42 for 2 dedicated CPUs, 4 GB](https://www.digitalocean.com/pricing/droplets) (seen 30 December 2026), plus backups and a spare. Its own database has no charge per row | Same machine. Hosted: [from $15 a month per location](https://colyseus.io/pricing/). Its [price feed](https://cloud-prod.colyseus.io/api/prices) lists 2 dedicated CPUs with 4 GB at $120 |
 | Failure | One zone at a time | Everyone at once | Everyone on that process |
 | Upkeep | Little | Updates, security, database, monitoring | Same |
 | Networking | We build it | We build it | Rooms, [change syncing](https://docs.colyseus.io/faq) and [reconnects](https://docs.colyseus.io/room/reconnection) included |
 
-One machine would probably be cheaper at 300 and above, mainly because a database there has no charge per row. Rented prices move too: [Hetzner raised new orders sharply from 15 June 2026](https://wz-it.com/en/blog/hetzner-price-increase-june-2026-cpx-ccx-alternatives/), with some plans reported at more than double. For one owner, $100 to $150 a month is less than the time spent running machines. If the bill nears $300, first cut rows per change. Next, consider moving only the Bank to a rented database. Reconsider everything if the load test fails.
+One machine would probably be cheaper at 300 and above, mainly because a database there has no charge per row. Rented prices move too: [Hetzner raised new orders sharply from 15 June 2026](https://wz-it.com/en/blog/hetzner-price-increase-june-2026-cpx-ccx-alternatives/), with some plans reported at more than double, after [an earlier rise in April](https://www.hetzner.com/pressroom/statement-price-adjustment/) that also hit existing servers. Its [US plan with 2 dedicated CPUs and 8 GB](https://www.hetzner.com/cloud/general-purpose/) is €43.99 before tax. For one owner, $100 to $150 a month is less than the time spent running machines. If the bill nears $300, first cut rows per change. Next, consider moving only the Bank to a rented database. Reconsider everything if the load test fails.
 
 There may be a later way out: on 3 December 2026 Cloudflare announced experimental support for self-hosting objects across several machines with its open-source runtime, `workerd`. Do not plan v1 on it.
 
@@ -212,8 +212,7 @@ There may be a later way out: on 3 December 2026 Cloudflare announced experiment
 - Whether a zone with sockets really sleeps during a drain.
 - Whether each socket message makes its own log entry, and how large it is.
 - The "about 28 ms" idle delay in the first version, and that the stealth game was not limited by CPU. Neither was found.
-- Colyseus prices above the starting tier, and an official players-per-process figure. It says to load-test.
-- Current DigitalOcean and Hetzner prices from their own pages.
-- Non-Cloudflare pages were seen only as search extracts; page fetches were blocked.
+- An official Colyseus players-per-process figure. It says to load-test.
+- Non-Cloudflare pages other than the price pages were seen only as search extracts.
 
 Checked: 2026-12-30, 62 claims checked, 16 corrected
